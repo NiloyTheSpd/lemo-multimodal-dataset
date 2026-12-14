@@ -144,14 +144,15 @@ def build_original_records(style: dict, code_files: list[dict], frames: list[dic
     # shrink an over-budget window instead of silently dropping images later.
     fitted = []
     for win in picks[:n_visual_records]:
-        w = win
-        while len(w.frames) > 1:
+        cand = win
+        while len(cand.frames) > 1:
             try:
-                assert_budget(w, 20000)
+                assert_budget(cand, 20000)
                 break
             except ValueError:
-                w = make_windows(w.frames, size=max(1, len(w.frames) // 2), stride=max(1, len(w.frames) // 2))[0]
-        fitted.append(w)
+                cand = make_windows(cand.frames, size=max(1, len(cand.frames) // 2),
+                                    stride=max(1, len(cand.frames) // 2))[0]
+        fitted.append(cand)
     picks = fitted
     for i, win in enumerate(picks[:n_visual_records], start=1):
         r = _base_record(style, "multimodal_visual_reconstruction", i, "original_demo",

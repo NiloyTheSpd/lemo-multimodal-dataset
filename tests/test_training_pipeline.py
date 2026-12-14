@@ -109,6 +109,17 @@ def test_quant_bpw_table():
         assert q in names
 
 
+def test_ensure_fonts_no_crash_on_missing(tmp_path):
+    # Regression: precedence bug in the return expression crashed 13 styles.
+    from lemo_dataset.validate import _ensure_fonts
+    demo = tmp_path / "demo"; demo.mkdir()
+    assert _ensure_fonts(demo) is None  # no scripts, no fonts dir
+    (demo / "tools").mkdir(); (demo / "fonts").mkdir()
+    (demo / "tools" / "fonts.py").write_text("raise SystemExit(3)\n")
+    out = _ensure_fonts(demo)
+    assert out is None or isinstance(out, str)  # must not raise
+
+
 def test_hf_sha256sums_and_verify_logic(tmp_path):
     from hf_publish import sha256_file, verify_remote
     f = tmp_path / "model-Q8_0.gguf"; f.write_bytes(b"hello world")

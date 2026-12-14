@@ -102,15 +102,20 @@ def _ensure_demo_assets(demo: Path) -> str | None:
 
 
 def _ensure_fonts(demo: Path) -> str | None:
+    """Run the demo's OWN font-fetch step (patterns verified across the
+    library's build.sh files): tools/fonts.sh, fetch_fonts.mjs,
+    tools/fetch_fonts.py, tools/fonts.py. Always cwd=demo (several scripts
+    use relative paths; running from repo root broke two demos)."""
+    import sys
+    errs = []
     fonts_sh = demo / "tools" / "fonts.sh"
     if fonts_sh.exists():
         try:
-            r = _run(["sh", str(fonts_sh)], timeout=300)
+            r = _run(["sh", str(fonts_sh)], cwd=str(demo), timeout=300)
             if r.returncode != 0:
-                return (r.stderr or r.stdout)[-800:]
+                errs.append((r.stderr or r.stdout)[-300:])
         except Exception as e:  # noqa: BLE001
-            return str(e)[:800]
-    # Subset-font demos (e.g. watercolor): fetch_fonts.mjs downloads woff2 slices.
+            errs.append(str(e)[:300])
     ff = demo / "fetch_fonts.mjs"
     if ff.exists() and not (demo / "fonts" / "f0.woff2").exists():
         node = shutil.which("node")
@@ -118,9 +123,28 @@ def _ensure_fonts(demo: Path) -> str | None:
             try:
                 r = _run([node, str(ff)], cwd=str(demo), timeout=600)
                 if r.returncode != 0:
-                    return (r.stderr or r.stdout)[-800:]
+                    errs.append((r.stderr or r.stdout)[-300:])
             except Exception as e:  # noqa: BLE001
-                return str(e)[:800]
+                errs.append(str(e)[:300])
+    for cand in ["tools/fetch_fonts.py", "tools/fonts.py"]:
+        p = demo / cand
+        if p.exists():
+            # Only when fonts look missing (build.sh guards similarly): the
+            # fonts/ dir holds only css/license files.
+            fdir = demo / "fonts"
+            have = [x for x in fdir.iterdir() if x.suffix.lower() in (".ttf", ".woff2", ".otf")] if fdir.exists() else []
+            if not have:
+                try:
+                    r = _run([sys.executable, str(p)], cwd=str(demo), timeout=600)
+                    if r.returncode != 0:
+                        errs.append((r.stderr or r.stdout)[-300:])
+                except Exception as e:  # noqa: BLE001
+                    errs.append(str(e)[:300])
+            break
+    fonts_ok = (demo / "fonts").exists() and any(
+        x.suffix.lower() in (".ttf", ".woff2", ".otf") for x in (demo / "fonts").iterdir())
+    if errs and not fonts_ok:
+        return "; ".join(errs)[:800]
     return None
 
 

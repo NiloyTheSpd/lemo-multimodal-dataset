@@ -52,7 +52,19 @@ def audit(paths, repo):
                 license_counter[d.spdx] += 1
                 if not d.commercial:
                     commercial_excluded[d.spdx] += 1
+        # Browser report lives in the RECORDS (canonical); manifest entries for
+        # checkpoint-skipped styles don't repeat it. Read from validated records.
         bv = m.get("browser_validation") or {}
+        if not bv:
+            vf = paths.validated / f"{slug}.jsonl"
+            if vf.exists():
+                for ln in vf.read_text(encoding="utf-8").splitlines():
+                    if not ln.strip():
+                        continue
+                    r0 = json.loads(ln)
+                    if (r0.get("validation") or {}).get("browser"):
+                        bv = r0["validation"]["browser"]
+                        break
         rows.append({
             "slug": slug, "name": entry.get("name", ""),
             "status": m.get("status", "not_processed"),

@@ -26,6 +26,14 @@ def test_original_records_cover_tasks(tmp_path):
     transfer=[r for r in recs if r["task_type"]=="style_transfer_new_subject"][0]
     assert transfer["provenance"]["origin"]=="original_demo_derived_new_subject"
 
+def test_records_json_serializable(tmp_path):
+    # Regression: budget-shrink loop once shadowed spec width with a Window.
+    import json as _json
+    recs = build_original_records(STYLE, FILES, fake_frames(tmp_path), commit="abc123", new_subject="X")
+    for r in recs:
+        _json.dumps(r)  # must not raise
+        assert isinstance(r["spec"]["width"], int)
+
 def test_hf_messages_have_real_image_parts(tmp_path):
     recs = build_original_records(STYLE, FILES, fake_frames(tmp_path), commit="abc123", new_subject="The Lighthouse Keeper")
     mm = [r for r in recs if r["task_type"]=="multimodal_visual_reconstruction"][0]

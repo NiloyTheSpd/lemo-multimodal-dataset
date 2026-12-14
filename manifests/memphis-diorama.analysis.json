@@ -1,0 +1,1217 @@
+{
+  "stats": {
+    "memphis-diorama_000001": {
+      "mean_rgb": [
+        0.853,
+        0.9052,
+        0.8575
+      ],
+      "brightness": 0.8719,
+      "std": 0.163,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.535
+        },
+        {
+          "#BFEAC2": 0.237
+        },
+        {
+          "#97ABB1": 0.124
+        },
+        {
+          "#FEFEED": 0.052
+        }
+      ]
+    },
+    "memphis-diorama_000002": {
+      "mean_rgb": [
+        0.803,
+        0.8829,
+        0.8263
+      ],
+      "brightness": 0.8374,
+      "std": 0.17,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.406
+        },
+        {
+          "#B0E1C6": 0.286
+        },
+        {
+          "#919CAA": 0.131
+        },
+        {
+          "#FEF7E2": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000003": {
+      "mean_rgb": [
+        0.8032,
+        0.8829,
+        0.8265
+      ],
+      "brightness": 0.8375,
+      "std": 0.17,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.406
+        },
+        {
+          "#B0E1C6": 0.286
+        },
+        {
+          "#919CA9": 0.131
+        },
+        {
+          "#FEF7E3": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000004": {
+      "mean_rgb": [
+        0.8036,
+        0.8827,
+        0.8268
+      ],
+      "brightness": 0.8377,
+      "std": 0.1701,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.409
+        },
+        {
+          "#AFE0C8": 0.292
+        },
+        {
+          "#8F94A4": 0.122
+        },
+        {
+          "#FEF7E3": 0.078
+        }
+      ]
+    },
+    "memphis-diorama_000005": {
+      "mean_rgb": [
+        0.804,
+        0.8826,
+        0.8269
+      ],
+      "brightness": 0.8378,
+      "std": 0.1704,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.407
+        },
+        {
+          "#AFE0C8": 0.292
+        },
+        {
+          "#8F94A4": 0.123
+        },
+        {
+          "#FEF7E4": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000006": {
+      "mean_rgb": [
+        0.8046,
+        0.8825,
+        0.827
+      ],
+      "brightness": 0.838,
+      "std": 0.1705,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.407
+        },
+        {
+          "#AFE0C8": 0.29
+        },
+        {
+          "#9095A4": 0.124
+        },
+        {
+          "#FEF7E4": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000007": {
+      "mean_rgb": [
+        0.8049,
+        0.8823,
+        0.8268
+      ],
+      "brightness": 0.838,
+      "std": 0.1708,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.409
+        },
+        {
+          "#AFE0C8": 0.288
+        },
+        {
+          "#9095A4": 0.125
+        },
+        {
+          "#FEF7E3": 0.078
+        }
+      ]
+    },
+    "memphis-diorama_000008": {
+      "mean_rgb": [
+        0.8054,
+        0.8821,
+        0.8267
+      ],
+      "brightness": 0.8381,
+      "std": 0.1711,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.41
+        },
+        {
+          "#AFE0C8": 0.287
+        },
+        {
+          "#9095A3": 0.126
+        },
+        {
+          "#FEF7E2": 0.078
+        }
+      ]
+    },
+    "memphis-diorama_000009": {
+      "mean_rgb": [
+        0.8055,
+        0.8817,
+        0.8263
+      ],
+      "brightness": 0.8378,
+      "std": 0.1715,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.408
+        },
+        {
+          "#AFE0C8": 0.285
+        },
+        {
+          "#9195A3": 0.127
+        },
+        {
+          "#FEF7E3": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000010": {
+      "mean_rgb": [
+        0.8056,
+        0.8815,
+        0.8256
+      ],
+      "brightness": 0.8376,
+      "std": 0.1717,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.408
+        },
+        {
+          "#B0E0C8": 0.283
+        },
+        {
+          "#9196A3": 0.13
+        },
+        {
+          "#FEF7E3": 0.079
+        }
+      ]
+    },
+    "memphis-diorama_000011": {
+      "mean_rgb": [
+        0.7349,
+        0.8609,
+        0.7586
+      ],
+      "brightness": 0.7848,
+      "std": 0.2233,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.414
+        },
+        {
+          "#85D695": 0.289
+        },
+        {
+          "#679792": 0.157
+        },
+        {
+          "#FEF0D3": 0.053
+        }
+      ]
+    },
+    "memphis-diorama_000012": {
+      "mean_rgb": [
+        0.7345,
+        0.86,
+        0.7577
+      ],
+      "brightness": 0.784,
+      "std": 0.2224,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.413
+        },
+        {
+          "#85D695": 0.29
+        },
+        {
+          "#689792": 0.158
+        },
+        {
+          "#FEF0D4": 0.053
+        }
+      ]
+    },
+    "memphis-diorama_000013": {
+      "mean_rgb": [
+        0.734,
+        0.8599,
+        0.7564
+      ],
+      "brightness": 0.7834,
+      "std": 0.2225,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.417
+        },
+        {
+          "#85D694": 0.291
+        },
+        {
+          "#689791": 0.157
+        },
+        {
+          "#FEEED3": 0.053
+        }
+      ]
+    },
+    "memphis-diorama_000014": {
+      "mean_rgb": [
+        0.7346,
+        0.8596,
+        0.7563
+      ],
+      "brightness": 0.7835,
+      "std": 0.2222,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.415
+        },
+        {
+          "#85D694": 0.291
+        },
+        {
+          "#699791": 0.158
+        },
+        {
+          "#FEEED4": 0.052
+        }
+      ]
+    },
+    "memphis-diorama_000015": {
+      "mean_rgb": [
+        0.7378,
+        0.8561,
+        0.7631
+      ],
+      "brightness": 0.7857,
+      "std": 0.2212,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.427
+        },
+        {
+          "#8AD796": 0.268
+        },
+        {
+          "#699696": 0.173
+        },
+        {
+          "#FEEFD6": 0.05
+        }
+      ]
+    },
+    "memphis-diorama_000016": {
+      "mean_rgb": [
+        0.7518,
+        0.8581,
+        0.7682
+      ],
+      "brightness": 0.7927,
+      "std": 0.2162,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.407
+        },
+        {
+          "#97D8A0": 0.245
+        },
+        {
+          "#709994": 0.179
+        },
+        {
+          "#FEFAF7": 0.082
+        }
+      ]
+    },
+    "memphis-diorama_000017": {
+      "mean_rgb": [
+        0.7566,
+        0.8611,
+        0.7819
+      ],
+      "brightness": 0.7999,
+      "std": 0.2123,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.408
+        },
+        {
+          "#9FDAA4": 0.242
+        },
+        {
+          "#6F9D9E": 0.178
+        },
+        {
+          "#FEFAF8": 0.097
+        }
+      ]
+    },
+    "memphis-diorama_000018": {
+      "mean_rgb": [
+        0.7439,
+        0.8599,
+        0.7608
+      ],
+      "brightness": 0.7882,
+      "std": 0.2205,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.412
+        },
+        {
+          "#8CD798": 0.277
+        },
+        {
+          "#6B9692": 0.158
+        },
+        {
+          "#FEFAF8": 0.055
+        }
+      ]
+    },
+    "memphis-diorama_000019": {
+      "mean_rgb": [
+        0.7375,
+        0.8597,
+        0.7541
+      ],
+      "brightness": 0.7838,
+      "std": 0.222,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.41
+        },
+        {
+          "#85D793": 0.293
+        },
+        {
+          "#6B9690": 0.153
+        },
+        {
+          "#FEF0D4": 0.053
+        }
+      ]
+    },
+    "memphis-diorama_000020": {
+      "mean_rgb": [
+        0.7377,
+        0.8598,
+        0.7537
+      ],
+      "brightness": 0.7837,
+      "std": 0.2222,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.414
+        },
+        {
+          "#85D793": 0.293
+        },
+        {
+          "#6C9690": 0.153
+        },
+        {
+          "#FEF0D4": 0.053
+        }
+      ]
+    },
+    "memphis-diorama_000021": {
+      "mean_rgb": [
+        0.8755,
+        0.8561,
+        0.7435
+      ],
+      "brightness": 0.8251,
+      "std": 0.1976,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.399
+        },
+        {
+          "#DDDB93": 0.295
+        },
+        {
+          "#A19086": 0.169
+        },
+        {
+          "#E8F1C3": 0.067
+        }
+      ]
+    },
+    "memphis-diorama_000022": {
+      "mean_rgb": [
+        0.875,
+        0.8554,
+        0.7421
+      ],
+      "brightness": 0.8242,
+      "std": 0.1972,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DDDB92": 0.298
+        },
+        {
+          "#A19087": 0.169
+        },
+        {
+          "#E7F1C3": 0.068
+        }
+      ]
+    },
+    "memphis-diorama_000023": {
+      "mean_rgb": [
+        0.8744,
+        0.8551,
+        0.7409
+      ],
+      "brightness": 0.8235,
+      "std": 0.1978,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.394
+        },
+        {
+          "#DCDB92": 0.297
+        },
+        {
+          "#A18F86": 0.169
+        },
+        {
+          "#E7F1C3": 0.068
+        }
+      ]
+    },
+    "memphis-diorama_000024": {
+      "mean_rgb": [
+        0.8741,
+        0.8545,
+        0.741
+      ],
+      "brightness": 0.8232,
+      "std": 0.1976,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.394
+        },
+        {
+          "#DDDB93": 0.296
+        },
+        {
+          "#A18F85": 0.171
+        },
+        {
+          "#E7F1C3": 0.068
+        }
+      ]
+    },
+    "memphis-diorama_000025": {
+      "mean_rgb": [
+        0.8726,
+        0.8534,
+        0.7407
+      ],
+      "brightness": 0.8222,
+      "std": 0.1981,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DCDC93": 0.295
+        },
+        {
+          "#A08E85": 0.172
+        },
+        {
+          "#E7F1C2": 0.069
+        }
+      ]
+    },
+    "memphis-diorama_000026": {
+      "mean_rgb": [
+        0.8727,
+        0.8532,
+        0.7402
+      ],
+      "brightness": 0.822,
+      "std": 0.1982,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DDDC93": 0.295
+        },
+        {
+          "#A08D84": 0.172
+        },
+        {
+          "#E7F1C3": 0.069
+        }
+      ]
+    },
+    "memphis-diorama_000027": {
+      "mean_rgb": [
+        0.8732,
+        0.8533,
+        0.7396
+      ],
+      "brightness": 0.822,
+      "std": 0.1981,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DDDC94": 0.295
+        },
+        {
+          "#A08D83": 0.172
+        },
+        {
+          "#E7F1C3": 0.069
+        }
+      ]
+    },
+    "memphis-diorama_000028": {
+      "mean_rgb": [
+        0.8731,
+        0.8535,
+        0.74
+      ],
+      "brightness": 0.8222,
+      "std": 0.1979,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.392
+        },
+        {
+          "#DDDC93": 0.294
+        },
+        {
+          "#A08D84": 0.173
+        },
+        {
+          "#E7F1C3": 0.069
+        }
+      ]
+    },
+    "memphis-diorama_000029": {
+      "mean_rgb": [
+        0.8735,
+        0.8537,
+        0.7402
+      ],
+      "brightness": 0.8225,
+      "std": 0.1978,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DCDC94": 0.293
+        },
+        {
+          "#A18E84": 0.174
+        },
+        {
+          "#E7F1C3": 0.068
+        }
+      ]
+    },
+    "memphis-diorama_000030": {
+      "mean_rgb": [
+        0.8735,
+        0.8539,
+        0.7402
+      ],
+      "brightness": 0.8225,
+      "std": 0.198,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.393
+        },
+        {
+          "#DDDC93": 0.294
+        },
+        {
+          "#A08E84": 0.173
+        },
+        {
+          "#E8F1C4": 0.068
+        }
+      ]
+    },
+    "memphis-diorama_000031": {
+      "mean_rgb": [
+        0.923,
+        0.918,
+        0.9232
+      ],
+      "brightness": 0.9214,
+      "std": 0.1094,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.428
+        },
+        {
+          "#FAFCFF": 0.196
+        },
+        {
+          "#F5F2F0": 0.158
+        },
+        {
+          "#A8A9BF": 0.136
+        }
+      ]
+    },
+    "memphis-diorama_000032": {
+      "mean_rgb": [
+        0.9227,
+        0.9171,
+        0.9224
+      ],
+      "brightness": 0.9207,
+      "std": 0.109,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.42
+        },
+        {
+          "#FAFCFF": 0.197
+        },
+        {
+          "#F4F2F0": 0.157
+        },
+        {
+          "#A9A9BF": 0.137
+        }
+      ]
+    },
+    "memphis-diorama_000033": {
+      "mean_rgb": [
+        0.9224,
+        0.9171,
+        0.9225
+      ],
+      "brightness": 0.9207,
+      "std": 0.1091,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.419
+        },
+        {
+          "#FAFCFF": 0.195
+        },
+        {
+          "#F4F2F0": 0.158
+        },
+        {
+          "#A9A9BF": 0.138
+        }
+      ]
+    },
+    "memphis-diorama_000034": {
+      "mean_rgb": [
+        0.9222,
+        0.9172,
+        0.9228
+      ],
+      "brightness": 0.9207,
+      "std": 0.1089,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.42
+        },
+        {
+          "#FAFCFF": 0.196
+        },
+        {
+          "#F4F2F0": 0.157
+        },
+        {
+          "#A8A9BF": 0.138
+        }
+      ]
+    },
+    "memphis-diorama_000035": {
+      "mean_rgb": [
+        0.9228,
+        0.9121,
+        0.9191
+      ],
+      "brightness": 0.918,
+      "std": 0.1096,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.413
+        },
+        {
+          "#FAF9FC": 0.251
+        },
+        {
+          "#C7C3D0": 0.182
+        },
+        {
+          "#FEFDFC": 0.071
+        }
+      ]
+    },
+    "memphis-diorama_000036": {
+      "mean_rgb": [
+        0.9227,
+        0.889,
+        0.9015
+      ],
+      "brightness": 0.9044,
+      "std": 0.1139,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.405
+        },
+        {
+          "#F9EEF4": 0.272
+        },
+        {
+          "#C8BAC9": 0.203
+        },
+        {
+          "#FEF2F1": 0.05
+        }
+      ]
+    },
+    "memphis-diorama_000037": {
+      "mean_rgb": [
+        0.9169,
+        0.862,
+        0.8794
+      ],
+      "brightness": 0.8861,
+      "std": 0.122,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.416
+        },
+        {
+          "#F2DAE3": 0.332
+        },
+        {
+          "#B39CB0": 0.151
+        },
+        {
+          "#F6E8ED": 0.061
+        }
+      ]
+    },
+    "memphis-diorama_000038": {
+      "mean_rgb": [
+        0.9029,
+        0.8468,
+        0.869
+      ],
+      "brightness": 0.8729,
+      "std": 0.1282,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.403
+        },
+        {
+          "#EBD2DD": 0.358
+        },
+        {
+          "#AD96AC": 0.151
+        },
+        {
+          "#FEF7F6": 0.043
+        }
+      ]
+    },
+    "memphis-diorama_000039": {
+      "mean_rgb": [
+        0.8908,
+        0.8412,
+        0.8651
+      ],
+      "brightness": 0.8657,
+      "std": 0.1305,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.407
+        },
+        {
+          "#E4CEDA": 0.357
+        },
+        {
+          "#A591A9": 0.144
+        },
+        {
+          "#FEF7F5": 0.043
+        }
+      ]
+    },
+    "memphis-diorama_000040": {
+      "mean_rgb": [
+        0.8897,
+        0.8406,
+        0.8647
+      ],
+      "brightness": 0.865,
+      "std": 0.1313,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.432
+        },
+        {
+          "#E4CEDA": 0.385
+        },
+        {
+          "#A692AA": 0.147
+        },
+        {
+          "#F4EAEC": 0.014
+        }
+      ]
+    },
+    "memphis-diorama_000041": {
+      "mean_rgb": [
+        0.8892,
+        0.84,
+        0.8642
+      ],
+      "brightness": 0.8645,
+      "std": 0.1311,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.424
+        },
+        {
+          "#E3CEDA": 0.386
+        },
+        {
+          "#A692A9": 0.146
+        },
+        {
+          "#FFFCF2": 0.017
+        }
+      ]
+    },
+    "memphis-diorama_000042": {
+      "mean_rgb": [
+        0.8893,
+        0.8399,
+        0.8641
+      ],
+      "brightness": 0.8645,
+      "std": 0.1311,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.412
+        },
+        {
+          "#E4CEDA": 0.372
+        },
+        {
+          "#A692A9": 0.146
+        },
+        {
+          "#FEF7F5": 0.042
+        }
+      ]
+    },
+    "memphis-diorama_000043": {
+      "mean_rgb": [
+        0.8897,
+        0.8401,
+        0.8646
+      ],
+      "brightness": 0.8648,
+      "std": 0.1309,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.41
+        },
+        {
+          "#E4CEDB": 0.374
+        },
+        {
+          "#A692A9": 0.146
+        },
+        {
+          "#FEF7F5": 0.041
+        }
+      ]
+    },
+    "memphis-diorama_000044": {
+      "mean_rgb": [
+        0.8898,
+        0.8404,
+        0.8645
+      ],
+      "brightness": 0.8649,
+      "std": 0.131,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.41
+        },
+        {
+          "#E4CEDA": 0.371
+        },
+        {
+          "#A692A9": 0.145
+        },
+        {
+          "#FEF7F5": 0.042
+        }
+      ]
+    },
+    "memphis-diorama_000045": {
+      "mean_rgb": [
+        0.9167,
+        0.8774,
+        0.8887
+      ],
+      "brightness": 0.8942,
+      "std": 0.1253,
+      "dominant_colors": [
+        {
+          "#FFFCF5": 0.535
+        },
+        {
+          "#ECDBE3": 0.257
+        },
+        {
+          "#B39FB4": 0.151
+        },
+        {
+          "#FFFEFA": 0.029
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.037
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0076
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0079
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0453
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0102
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0093
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0097
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0129
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0248
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0362
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0289
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0118
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0414
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.005
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0038
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0041
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0049
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0056
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0051
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0044
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0041
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.0039
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.074
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0051
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0042
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0046
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0057
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0161
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.0205
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.015
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0092
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0059
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.0061
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.0051
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.0049
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.005
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.036
+    }
+  ]
+}

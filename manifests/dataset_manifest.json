@@ -2,42 +2,1172 @@
   "repository_commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
   "repo_mode": "existing",
   "styles": {
+    "caption-news": {
+      "slug": "caption-news",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.5,
+      "text_files": 29,
+      "binaries": 8
+    },
+    "newsreel": {
+      "slug": "newsreel",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 55,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.583333,
+      "text_files": 22,
+      "binaries": 4
+    },
+    "countdown": {
+      "slug": "countdown",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.5,
+      "text_files": 20,
+      "binaries": 11
+    },
+    "city-symphony": {
+      "slug": "city-symphony",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 28,
+      "binaries": 3
+    },
+    "visual-investigation": {
+      "slug": "visual-investigation",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 60.0,
+      "text_files": 17,
+      "binaries": 11
+    },
+    "kino-montage": {
+      "slug": "kino-montage",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 60.0,
+      "text_files": 27,
+      "binaries": 7
+    },
+    "telestrator": {
+      "slug": "telestrator",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 54,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.4,
+      "text_files": 23,
+      "binaries": 9
+    },
+    "news-package": {
+      "slug": "news-package",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 54,
+      "film_tier": "release_1080p",
+      "probe_duration": 53.5,
+      "text_files": 23,
+      "binaries": 10
+    },
+    "crayon-book": {
+      "slug": "crayon-book",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 33,
+      "binaries": 9
+    },
     "watercolor": {
       "slug": "watercolor",
       "status": "ok",
       "errors": [],
-      "browser_validation": {
-        "tier": "L1_browser",
-        "status": "ran",
-        "method": "upstream_one_session",
-        "deterministic": true,
-        "stills": [
-          {
-            "t": 5.0,
-            "pixel_sha256": "0ca387e5ebf3968a8e173dc4c7f5e00467105ca46c347925cf4fd6a8f7aeac03",
-            "source_compare": {
-              "tier": "L2_source_vs_render",
-              "mse_320x180": 6.862,
-              "psnr_approx_db": 39.77
-            },
-            "source_frame": "frame_000006.jpg"
-          },
-          {
-            "t": 2.0,
-            "pixel_sha256": "d222a3d801473b05577ea059c0b43ec269cd5be5a63bbad770c012e7ff973475"
-          },
-          {
-            "t": 5.0,
-            "pixel_sha256": "0ca387e5ebf3968a8e173dc4c7f5e00467105ca46c347925cf4fd6a8f7aeac03"
-          }
-        ]
-      },
-      "records": 12,
+      "records": 14,
       "frames": 114,
       "film_tier": "release_1080p",
       "probe_duration": 113.6,
       "text_files": 31,
+      "binaries": 26
+    },
+    "impasto": {
+      "slug": "impasto",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 39.666667,
+      "text_files": 24,
+      "binaries": 4
+    },
+    "urban-sketch": {
+      "slug": "urban-sketch",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 33,
+      "film_tier": "release_1080p",
+      "probe_duration": 33.416667,
+      "text_files": 23,
+      "binaries": 4
+    },
+    "colored-pencil": {
+      "slug": "colored-pencil",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.791667,
+      "text_files": 15,
+      "binaries": 2
+    },
+    "one-line": {
+      "slug": "one-line",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 48,
+      "film_tier": "release_1080p",
+      "probe_duration": 47.5,
+      "text_files": 27,
+      "binaries": 4
+    },
+    "whiteboard": {
+      "slug": "whiteboard",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 111,
+      "film_tier": "release_1080p",
+      "probe_duration": 111.0,
+      "text_files": 22,
+      "binaries": 3
+    },
+    "chalkboard": {
+      "slug": "chalkboard",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 49,
+      "film_tier": "release_1080p",
+      "probe_duration": 49.258,
+      "text_files": 29,
+      "binaries": 2
+    },
+    "sketchnote": {
+      "slug": "sketchnote",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: mkdir: cannot create directory ‘/fonts’: Permission denied\n"
+      },
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.0,
+      "text_files": 18,
+      "binaries": 2
+    },
+    "stick-explainer": {
+      "slug": "stick-explainer",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 16,
       "binaries": 5
+    },
+    "ipad-sketch": {
+      "slug": "ipad-sketch",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: mkdir: cannot create directory ‘/fonts’: Permission denied\n"
+      },
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.0,
+      "text_files": 21,
+      "binaries": 5
+    },
+    "marker-paper": {
+      "slug": "marker-paper",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 18,
+      "binaries": 2
+    },
+    "ink-wash": {
+      "slug": "ink-wash",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 48,
+      "film_tier": "release_1080p",
+      "probe_duration": 48.0,
+      "text_files": 37,
+      "binaries": 8
+    },
+    "shadow-puppet": {
+      "slug": "shadow-puppet",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 54,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.4,
+      "text_files": 31,
+      "binaries": 7
+    },
+    "ukiyoe": {
+      "slug": "ukiyoe",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 44,
+      "film_tier": "release_1080p",
+      "probe_duration": 44.0,
+      "text_files": 22,
+      "binaries": 6
+    },
+    "papercut-red": {
+      "slug": "papercut-red",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 49,
+      "film_tier": "release_1080p",
+      "probe_duration": 49.0,
+      "text_files": 34,
+      "binaries": 4
+    },
+    "paper-lantern": {
+      "slug": "paper-lantern",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.0,
+      "text_files": 22,
+      "binaries": 4
+    },
+    "stained-glass": {
+      "slug": "stained-glass",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 57,
+      "film_tier": "release_1080p",
+      "probe_duration": 56.5,
+      "text_files": 31,
+      "binaries": 6
+    },
+    "gilded-illumination": {
+      "slug": "gilded-illumination",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 47,
+      "film_tier": "release_1080p",
+      "probe_duration": 46.8,
+      "text_files": 16,
+      "binaries": 2
+    },
+    "risograph": {
+      "slug": "risograph",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 27,
+      "binaries": 4
+    },
+    "halftone-dossier": {
+      "slug": "halftone-dossier",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 30,
+      "film_tier": "release_1080p",
+      "probe_duration": 30.0,
+      "text_files": 10,
+      "binaries": 395
+    },
+    "woodcut": {
+      "slug": "woodcut",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 59,
+      "film_tier": "release_1080p",
+      "probe_duration": 58.5,
+      "text_files": 40,
+      "binaries": 7
+    },
+    "engraving": {
+      "slug": "engraving",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 34,
+      "binaries": 7
+    },
+    "silkscreen-poster": {
+      "slug": "silkscreen-poster",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.0,
+      "text_files": 22,
+      "binaries": 2
+    },
+    "printed-long-take": {
+      "slug": "printed-long-take",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 60.0,
+      "text_files": 22,
+      "binaries": 2
+    },
+    "pop-art": {
+      "slug": "pop-art",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 19,
+      "binaries": 2
+    },
+    "vintage-collage": {
+      "slug": "vintage-collage",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 21,
+      "binaries": 3
+    },
+    "swiss-motion": {
+      "slug": "swiss-motion",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 44,
+      "film_tier": "release_1080p",
+      "probe_duration": 44.0,
+      "text_files": 23,
+      "binaries": 5
+    },
+    "spy-titles": {
+      "slug": "spy-titles",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 44,
+      "film_tier": "release_1080p",
+      "probe_duration": 44.074,
+      "text_files": 30,
+      "binaries": 4
+    },
+    "art-deco": {
+      "slug": "art-deco",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 58,
+      "film_tier": "release_1080p",
+      "probe_duration": 58.375,
+      "text_files": 41,
+      "binaries": 9
+    },
+    "pictogram-motion": {
+      "slug": "pictogram-motion",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.0,
+      "text_files": 16,
+      "binaries": 2
+    },
+    "bauhaus-shapes": {
+      "slug": "bauhaus-shapes",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 15,
+      "binaries": 2
+    },
+    "flat-space-explainer": {
+      "slug": "flat-space-explainer",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 19,
+      "binaries": 4
+    },
+    "text-flash-cuts": {
+      "slug": "text-flash-cuts",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 46,
+      "film_tier": "release_1080p",
+      "probe_duration": 46.2,
+      "text_files": 13,
+      "binaries": 5
+    },
+    "silhouette-rhythm": {
+      "slug": "silhouette-rhythm",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 49,
+      "film_tier": "release_1080p",
+      "probe_duration": 49.0,
+      "text_files": 12,
+      "binaries": 2
+    },
+    "blueprint": {
+      "slug": "blueprint",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 47,
+      "film_tier": "release_1080p",
+      "probe_duration": 46.666667,
+      "text_files": 23,
+      "binaries": 7
+    },
+    "iso-infographic": {
+      "slug": "iso-infographic",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 59,
+      "film_tier": "release_1080p",
+      "probe_duration": 58.791667,
+      "text_files": 25,
+      "binaries": 5
+    },
+    "teardown": {
+      "slug": "teardown",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 39,
+      "film_tier": "release_1080p",
+      "probe_duration": 38.75,
+      "text_files": 31,
+      "binaries": 6
+    },
+    "hardcore-info": {
+      "slug": "hardcore-info",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 21,
+      "binaries": 2
+    },
+    "precise-mechanism": {
+      "slug": "precise-mechanism",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 23,
+      "binaries": 5
+    },
+    "instruction-manual": {
+      "slug": "instruction-manual",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.6,
+      "text_files": 23,
+      "binaries": 3
+    },
+    "pen-plotter": {
+      "slug": "pen-plotter",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: y\", line 11, in <module>\n    P = json.load(open(os.path.join(ROOT, 'plot.json')))\n                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/pen-plotter/demo/tools/../plot.json'\n"
+      },
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 49.9,
+      "text_files": 25,
+      "binaries": 3
+    },
+    "assembly-line-diagram": {
+      "slug": "assembly-line-diagram",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 55,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.9,
+      "text_files": 18,
+      "binaries": 10
+    },
+    "rubber-hose": {
+      "slug": "rubber-hose",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.0,
+      "text_files": 30,
+      "binaries": 5
+    },
+    "cel-anime-80s": {
+      "slug": "cel-anime-80s",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 59,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.0,
+      "text_files": 35,
+      "binaries": 2
+    },
+    "scifi-toon": {
+      "slug": "scifi-toon",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 58,
+      "film_tier": "release_1080p",
+      "probe_duration": 57.5,
+      "text_files": 24,
+      "binaries": 6
+    },
+    "midcentury-toon": {
+      "slug": "midcentury-toon",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 28,
+      "binaries": 10
+    },
+    "comic-history": {
+      "slug": "comic-history",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.0,
+      "text_files": 20,
+      "binaries": 2
+    },
+    "manga-panels": {
+      "slug": "manga-panels",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 48,
+      "film_tier": "release_1080p",
+      "probe_duration": 48.0,
+      "text_files": 34,
+      "binaries": 7
+    },
+    "pixel-rpg": {
+      "slug": "pixel-rpg",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 55,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.5,
+      "text_files": 24,
+      "binaries": 2
+    },
+    "hd-2d": {
+      "slug": "hd-2d",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 77,
+      "film_tier": "release_1080p",
+      "probe_duration": 76.5,
+      "text_files": 32,
+      "binaries": 2
+    },
+    "microgame": {
+      "slug": "microgame",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.828,
+      "text_files": 47,
+      "binaries": 10
+    },
+    "game-show": {
+      "slug": "game-show",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 149,
+      "film_tier": "release_1080p",
+      "probe_duration": 148.8,
+      "text_files": 22,
+      "binaries": 398
+    },
+    "ascii-crt": {
+      "slug": "ascii-crt",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.791667,
+      "text_files": 21,
+      "binaries": 3
+    },
+    "silent-film": {
+      "slug": "silent-film",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 54,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.208333,
+      "text_files": 34,
+      "binaries": 12
+    },
+    "backrooms": {
+      "slug": "backrooms",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.7,
+      "text_files": 24,
+      "binaries": 9
+    },
+    "scratch-film": {
+      "slug": "scratch-film",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 18,
+      "binaries": 2
+    },
+    "double-exposure": {
+      "slug": "double-exposure",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.5,
+      "text_files": 13,
+      "binaries": 4
+    },
+    "dark-keynote": {
+      "slug": "dark-keynote",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 42,
+      "film_tier": "release_1080p",
+      "probe_duration": 42.0,
+      "text_files": 28,
+      "binaries": 5
+    },
+    "living-screencast": {
+      "slug": "living-screencast",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 59,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.4,
+      "text_files": 21,
+      "binaries": 6
+    },
+    "hologram-hud": {
+      "slug": "hologram-hud",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 39,
+      "film_tier": "release_1080p",
+      "probe_duration": 39.0,
+      "text_files": 34,
+      "binaries": 10
+    },
+    "desktop-flythrough": {
+      "slug": "desktop-flythrough",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.966667,
+      "text_files": 32,
+      "binaries": 2
+    },
+    "spreadsheet": {
+      "slug": "spreadsheet",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: :;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×·≥≤<>…—–’‘“”Σ→←↑↓▲▼%°‰•', '--flavor=woff2', '--layout-features=*', '--output-file=/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/spreadsheet/demo/fonts/NotoSansSC-sub.woff2'] returned non-zero exit status 1.\n"
+      },
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 16,
+      "binaries": 2
+    },
+    "one-bit-dither": {
+      "slug": "one-bit-dither",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.0,
+      "text_files": 30,
+      "binaries": 2
+    },
+    "circuit-board": {
+      "slug": "circuit-board",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 60.0,
+      "text_files": 31,
+      "binaries": 2
+    },
+    "firefly-pointillism": {
+      "slug": "firefly-pointillism",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.6,
+      "text_files": 14,
+      "binaries": 2
+    },
+    "flow-field": {
+      "slug": "flow-field",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 32,
+      "binaries": 2
+    },
+    "oscilloscope-math": {
+      "slug": "oscilloscope-math",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 51,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.083008,
+      "text_files": 19,
+      "binaries": 2
+    },
+    "neon-tubes": {
+      "slug": "neon-tubes",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: -tubes/demo/tools/../fonts/src/NotoSansSC-VF.ttf', '--text=夜宵霓虹灯管 ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-+×.', '--output-file=/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/neon-tubes/demo/tools/../fonts/NotoSansSC-sub.ttf', '--layout-features=*'] returned non-zero exit status 1.\n"
+      },
+      "records": 14,
+      "frames": 48,
+      "film_tier": "release_1080p",
+      "probe_duration": 48.0,
+      "text_files": 19,
+      "binaries": 2
+    },
+    "brick-toy": {
+      "slug": "brick-toy",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 54,
+      "film_tier": "release_1080p",
+      "probe_duration": 54.0,
+      "text_files": 16,
+      "binaries": 2
+    },
+    "paper-popup": {
+      "slug": "paper-popup",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 133,
+      "film_tier": "release_1080p",
+      "probe_duration": 133.0,
+      "text_files": 42,
+      "binaries": 10
+    },
+    "tilt-shift": {
+      "slug": "tilt-shift",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 38,
+      "film_tier": "release_1080p",
+      "probe_duration": 38.0,
+      "text_files": 26,
+      "binaries": 4
+    },
+    "lowpoly-island": {
+      "slug": "lowpoly-island",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 53,
+      "film_tier": "release_1080p",
+      "probe_duration": 53.0,
+      "text_files": 21,
+      "binaries": 4
+    },
+    "glass-product": {
+      "slug": "glass-product",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 32,
+      "film_tier": "release_1080p",
+      "probe_duration": 32.0,
+      "text_files": 20,
+      "binaries": 3
+    },
+    "memphis-diorama": {
+      "slug": "memphis-diorama",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/memphis-diorama/demo/tools/fonts.py\", line 4, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 45,
+      "film_tier": "release_1080p",
+      "probe_duration": 45.0,
+      "text_files": 12,
+      "binaries": 6
+    },
+    "isometric-picture-book": {
+      "slug": "isometric-picture-book",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 60,
+      "film_tier": "release_1080p",
+      "probe_duration": 59.833333,
+      "text_files": 21,
+      "binaries": 2
+    },
+    "crayon-world": {
+      "slug": "crayon-world",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/crayon-world/demo/tools/fonts.py\", line 4, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 65,
+      "film_tier": "release_1080p",
+      "probe_duration": 64.5,
+      "text_files": 13,
+      "binaries": 6
+    },
+    "satellite-briefing": {
+      "slug": "satellite-briefing",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/satellite-briefing/demo/tools/fonts.py\", line 9, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 38,
+      "film_tier": "release_1080p",
+      "probe_duration": 37.791667,
+      "text_files": 40,
+      "binaries": 2
+    },
+    "briefing-board": {
+      "slug": "briefing-board",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 55,
+      "binaries": 3
+    },
+    "lidar-survey": {
+      "slug": "lidar-survey",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/lidar-survey/demo/tools/fonts.py\", line 6, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 36,
+      "binaries": 2
+    },
+    "microscope": {
+      "slug": "microscope",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/microscope/demo/tools/fonts.py\", line 6, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 39.5,
+      "text_files": 28,
+      "binaries": 2
+    },
+    "archive-lighttable": {
+      "slug": "archive-lighttable",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/archive-lighttable/demo/tools/fonts.py\", line 6, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 27,
+      "binaries": 2
+    },
+    "security-xray": {
+      "slug": "security-xray",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 51.9,
+      "text_files": 16,
+      "binaries": 2
+    },
+    "dark-documentary": {
+      "slug": "dark-documentary",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 18,
+      "binaries": 2
+    },
+    "thermal-camera": {
+      "slug": "thermal-camera",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 49,
+      "film_tier": "release_1080p",
+      "probe_duration": 49.002,
+      "text_files": 24,
+      "binaries": 2
+    },
+    "dataviz": {
+      "slug": "dataviz",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 50,
+      "film_tier": "release_1080p",
+      "probe_duration": 50.0,
+      "text_files": 28,
+      "binaries": 8
+    },
+    "white-model": {
+      "slug": "white-model",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: Traceback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/white-model/demo/tools/fonts.py\", line 4, in <module>\n    D = sys.argv[1]\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 40,
+      "film_tier": "release_1080p",
+      "probe_duration": 40.0,
+      "text_files": 32,
+      "binaries": 2
+    },
+    "data-physical": {
+      "slug": "data-physical",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 39,
+      "film_tier": "release_1080p",
+      "probe_duration": 39.375,
+      "text_files": 24,
+      "binaries": 2
+    },
+    "transit-map": {
+      "slug": "transit-map",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 47,
+      "film_tier": "release_1080p",
+      "probe_duration": 47.0,
+      "text_files": 15,
+      "binaries": 2
+    },
+    "map-explainer": {
+      "slug": "map-explainer",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "failed",
+        "method": "upstream_still_mjs",
+        "reason": "fonts.sh failed: eback (most recent call last):\n  File \"/home/thespd/Documents/Default Project/data/raw/lemo-opuscar/styles/map-explainer/demo/tools/fonts.py\", line 8, in <module>\n    D = sys.argv[1]; F = os.path.join(D, 'fonts'); os.makedirs(F, exist_ok=True)\n        ~~~~~~~~^^^\nIndexError: list index out of range\n"
+      },
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 23,
+      "binaries": 2
+    },
+    "pip-simulation": {
+      "slug": "pip-simulation",
+      "status": "ok",
+      "errors": [],
+      "records": 14,
+      "frames": 52,
+      "film_tier": "release_1080p",
+      "probe_duration": 52.0,
+      "text_files": 20,
+      "binaries": 2
     }
   }
 }

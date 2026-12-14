@@ -1,0 +1,1082 @@
+{
+  "stats": {
+    "microscope_000001": {
+      "mean_rgb": [
+        0.602,
+        0.5981,
+        0.5915
+      ],
+      "brightness": 0.5972,
+      "std": 0.3732,
+      "dominant_colors": [
+        {
+          "#131619": 0.245
+        },
+        {
+          "#E9E6E1": 0.225
+        },
+        {
+          "#F3F0EB": 0.222
+        },
+        {
+          "#24272B": 0.129
+        }
+      ]
+    },
+    "microscope_000002": {
+      "mean_rgb": [
+        0.6207,
+        0.6162,
+        0.6094
+      ],
+      "brightness": 0.6154,
+      "std": 0.3636,
+      "dominant_colors": [
+        {
+          "#131619": 0.273
+        },
+        {
+          "#EAE7E2": 0.237
+        },
+        {
+          "#F3F0EB": 0.194
+        },
+        {
+          "#F4F1EC": 0.145
+        }
+      ]
+    },
+    "microscope_000003": {
+      "mean_rgb": [
+        0.6375,
+        0.6321,
+        0.6244
+      ],
+      "brightness": 0.6313,
+      "std": 0.3581,
+      "dominant_colors": [
+        {
+          "#131619": 0.312
+        },
+        {
+          "#EBE8E3": 0.201
+        },
+        {
+          "#F3F0EB": 0.182
+        },
+        {
+          "#F4F1EC": 0.153
+        }
+      ]
+    },
+    "microscope_000004": {
+      "mean_rgb": [
+        0.7361,
+        0.7271,
+        0.7146
+      ],
+      "brightness": 0.726,
+      "std": 0.3049,
+      "dominant_colors": [
+        {
+          "#292A2C": 0.229
+        },
+        {
+          "#F3F0EB": 0.189
+        },
+        {
+          "#E4E1DC": 0.18
+        },
+        {
+          "#F4F1EC": 0.164
+        }
+      ]
+    },
+    "microscope_000005": {
+      "mean_rgb": [
+        0.8364,
+        0.81,
+        0.8044
+      ],
+      "brightness": 0.817,
+      "std": 0.1985,
+      "dominant_colors": [
+        {
+          "#E2DFDA": 0.283
+        },
+        {
+          "#F4F1EC": 0.199
+        },
+        {
+          "#8B7882": 0.16
+        },
+        {
+          "#EBE8E3": 0.154
+        }
+      ]
+    },
+    "microscope_000006": {
+      "mean_rgb": [
+        0.7898,
+        0.7516,
+        0.7562
+      ],
+      "brightness": 0.7659,
+      "std": 0.2286,
+      "dominant_colors": [
+        {
+          "#6A4D60": 0.233
+        },
+        {
+          "#EAE7E2": 0.176
+        },
+        {
+          "#E1DED9": 0.175
+        },
+        {
+          "#F4F1EC": 0.174
+        }
+      ]
+    },
+    "microscope_000007": {
+      "mean_rgb": [
+        0.7676,
+        0.7291,
+        0.7353
+      ],
+      "brightness": 0.744,
+      "std": 0.2347,
+      "dominant_colors": [
+        {
+          "#5E4455": 0.253
+        },
+        {
+          "#DFDBD7": 0.225
+        },
+        {
+          "#E8E5E0": 0.191
+        },
+        {
+          "#F4F1EC": 0.147
+        }
+      ]
+    },
+    "microscope_000008": {
+      "mean_rgb": [
+        0.7632,
+        0.7238,
+        0.7308
+      ],
+      "brightness": 0.7393,
+      "std": 0.2362,
+      "dominant_colors": [
+        {
+          "#593F51": 0.242
+        },
+        {
+          "#DED9D5": 0.19
+        },
+        {
+          "#F3F0EB": 0.19
+        },
+        {
+          "#E6E3DE": 0.185
+        }
+      ]
+    },
+    "microscope_000009": {
+      "mean_rgb": [
+        0.7586,
+        0.7182,
+        0.7262
+      ],
+      "brightness": 0.7343,
+      "std": 0.2379,
+      "dominant_colors": [
+        {
+          "#593F51": 0.249
+        },
+        {
+          "#DED9D5": 0.19
+        },
+        {
+          "#E6E3DE": 0.185
+        },
+        {
+          "#F3F0EB": 0.183
+        }
+      ]
+    },
+    "microscope_000010": {
+      "mean_rgb": [
+        0.7545,
+        0.7129,
+        0.7215
+      ],
+      "brightness": 0.7296,
+      "std": 0.2403,
+      "dominant_colors": [
+        {
+          "#593F50": 0.251
+        },
+        {
+          "#DDDAD5": 0.191
+        },
+        {
+          "#E6E3DE": 0.186
+        },
+        {
+          "#F3F0EB": 0.174
+        }
+      ]
+    },
+    "microscope_000011": {
+      "mean_rgb": [
+        0.503,
+        0.3938,
+        0.4534
+      ],
+      "brightness": 0.4501,
+      "std": 0.1799,
+      "dominant_colors": [
+        {
+          "#744252": 0.242
+        },
+        {
+          "#41334A": 0.203
+        },
+        {
+          "#746078": 0.156
+        },
+        {
+          "#936673": 0.154
+        }
+      ]
+    },
+    "microscope_000012": {
+      "mean_rgb": [
+        0.4966,
+        0.3898,
+        0.4482
+      ],
+      "brightness": 0.4449,
+      "std": 0.1811,
+      "dominant_colors": [
+        {
+          "#312439": 0.23
+        },
+        {
+          "#633242": 0.229
+        },
+        {
+          "#E2DDDB": 0.18
+        },
+        {
+          "#6D5972": 0.145
+        }
+      ]
+    },
+    "microscope_000013": {
+      "mean_rgb": [
+        0.4983,
+        0.3936,
+        0.4501
+      ],
+      "brightness": 0.4473,
+      "std": 0.1786,
+      "dominant_colors": [
+        {
+          "#322439": 0.239
+        },
+        {
+          "#663443": 0.234
+        },
+        {
+          "#E2DDDB": 0.175
+        },
+        {
+          "#705F76": 0.145
+        }
+      ]
+    },
+    "microscope_000014": {
+      "mean_rgb": [
+        0.4955,
+        0.3881,
+        0.4463
+      ],
+      "brightness": 0.4433,
+      "std": 0.1761,
+      "dominant_colors": [
+        {
+          "#322439": 0.216
+        },
+        {
+          "#6C4051": 0.202
+        },
+        {
+          "#88687B": 0.196
+        },
+        {
+          "#E2DDDB": 0.171
+        }
+      ]
+    },
+    "microscope_000015": {
+      "mean_rgb": [
+        0.4941,
+        0.386,
+        0.4443
+      ],
+      "brightness": 0.4415,
+      "std": 0.174,
+      "dominant_colors": [
+        {
+          "#322439": 0.215
+        },
+        {
+          "#6C4051": 0.2
+        },
+        {
+          "#87677A": 0.196
+        },
+        {
+          "#E2DDDB": 0.169
+        }
+      ]
+    },
+    "microscope_000016": {
+      "mean_rgb": [
+        0.4918,
+        0.383,
+        0.4418
+      ],
+      "brightness": 0.4389,
+      "std": 0.1715,
+      "dominant_colors": [
+        {
+          "#633141": 0.234
+        },
+        {
+          "#302338": 0.225
+        },
+        {
+          "#E2DDDB": 0.165
+        },
+        {
+          "#6D5A72": 0.147
+        }
+      ]
+    },
+    "microscope_000017": {
+      "mean_rgb": [
+        0.4092,
+        0.2884,
+        0.3656
+      ],
+      "brightness": 0.3544,
+      "std": 0.1035,
+      "dominant_colors": [
+        {
+          "#2B1C37": 0.214
+        },
+        {
+          "#69475E": 0.207
+        },
+        {
+          "#5C3040": 0.176
+        },
+        {
+          "#8C6D81": 0.16
+        }
+      ]
+    },
+    "microscope_000018": {
+      "mean_rgb": [
+        0.4082,
+        0.2996,
+        0.368
+      ],
+      "brightness": 0.3586,
+      "std": 0.1143,
+      "dominant_colors": [
+        {
+          "#562634": 0.233
+        },
+        {
+          "#271B32": 0.224
+        },
+        {
+          "#8D7788": 0.143
+        },
+        {
+          "#554763": 0.142
+        }
+      ]
+    },
+    "microscope_000019": {
+      "mean_rgb": [
+        0.4081,
+        0.2985,
+        0.3673
+      ],
+      "brightness": 0.358,
+      "std": 0.1116,
+      "dominant_colors": [
+        {
+          "#291C32": 0.226
+        },
+        {
+          "#582634": 0.221
+        },
+        {
+          "#8B7385": 0.154
+        },
+        {
+          "#7C4B59": 0.14
+        }
+      ]
+    },
+    "microscope_000020": {
+      "mean_rgb": [
+        0.4079,
+        0.2978,
+        0.3671
+      ],
+      "brightness": 0.3576,
+      "std": 0.1115,
+      "dominant_colors": [
+        {
+          "#291C32": 0.226
+        },
+        {
+          "#582634": 0.222
+        },
+        {
+          "#8B7386": 0.153
+        },
+        {
+          "#7C4B5A": 0.141
+        }
+      ]
+    },
+    "microscope_000021": {
+      "mean_rgb": [
+        0.4094,
+        0.298,
+        0.369
+      ],
+      "brightness": 0.3588,
+      "std": 0.112,
+      "dominant_colors": [
+        {
+          "#582634": 0.223
+        },
+        {
+          "#291C32": 0.222
+        },
+        {
+          "#8C7386": 0.153
+        },
+        {
+          "#7C4B5A": 0.142
+        }
+      ]
+    },
+    "microscope_000022": {
+      "mean_rgb": [
+        0.4516,
+        0.3468,
+        0.4132
+      ],
+      "brightness": 0.4039,
+      "std": 0.1525,
+      "dominant_colors": [
+        {
+          "#75576B": 0.214
+        },
+        {
+          "#613A4C": 0.205
+        },
+        {
+          "#2F2238": 0.197
+        },
+        {
+          "#A08596": 0.145
+        }
+      ]
+    },
+    "microscope_000023": {
+      "mean_rgb": [
+        0.4608,
+        0.3545,
+        0.4231
+      ],
+      "brightness": 0.4128,
+      "std": 0.158,
+      "dominant_colors": [
+        {
+          "#31243B": 0.205
+        },
+        {
+          "#663E51": 0.203
+        },
+        {
+          "#795B70": 0.203
+        },
+        {
+          "#DFD6D9": 0.133
+        }
+      ]
+    },
+    "microscope_000024": {
+      "mean_rgb": [
+        0.4415,
+        0.3382,
+        0.4044
+      ],
+      "brightness": 0.3947,
+      "std": 0.1437,
+      "dominant_colors": [
+        {
+          "#2E2336": 0.238
+        },
+        {
+          "#5E3142": 0.23
+        },
+        {
+          "#875B6B": 0.146
+        },
+        {
+          "#5F526B": 0.135
+        }
+      ]
+    },
+    "microscope_000025": {
+      "mean_rgb": [
+        0.4388,
+        0.335,
+        0.4018
+      ],
+      "brightness": 0.3919,
+      "std": 0.1404,
+      "dominant_colors": [
+        {
+          "#2E2336": 0.222
+        },
+        {
+          "#735569": 0.2
+        },
+        {
+          "#623A4D": 0.196
+        },
+        {
+          "#9B8091": 0.15
+        }
+      ]
+    },
+    "microscope_000026": {
+      "mean_rgb": [
+        0.4368,
+        0.3323,
+        0.3998
+      ],
+      "brightness": 0.3896,
+      "std": 0.1384,
+      "dominant_colors": [
+        {
+          "#2E2236": 0.225
+        },
+        {
+          "#73556A": 0.199
+        },
+        {
+          "#623A4D": 0.196
+        },
+        {
+          "#9B8092": 0.15
+        }
+      ]
+    },
+    "microscope_000027": {
+      "mean_rgb": [
+        0.435,
+        0.3303,
+        0.3978
+      ],
+      "brightness": 0.3877,
+      "std": 0.1364,
+      "dominant_colors": [
+        {
+          "#2D2236": 0.225
+        },
+        {
+          "#623A4D": 0.197
+        },
+        {
+          "#73556A": 0.196
+        },
+        {
+          "#9A7E90": 0.15
+        }
+      ]
+    },
+    "microscope_000028": {
+      "mean_rgb": [
+        0.4268,
+        0.3043,
+        0.3786
+      ],
+      "brightness": 0.3699,
+      "std": 0.1031,
+      "dominant_colors": [
+        {
+          "#32223B": 0.21
+        },
+        {
+          "#6F4E63": 0.202
+        },
+        {
+          "#643849": 0.182
+        },
+        {
+          "#8F6F82": 0.165
+        }
+      ]
+    },
+    "microscope_000029": {
+      "mean_rgb": [
+        0.4933,
+        0.3569,
+        0.4184
+      ],
+      "brightness": 0.4228,
+      "std": 0.1699,
+      "dominant_colors": [
+        {
+          "#895E71": 0.204
+        },
+        {
+          "#34223B": 0.201
+        },
+        {
+          "#743B49": 0.179
+        },
+        {
+          "#632530": 0.146
+        }
+      ]
+    },
+    "microscope_000030": {
+      "mean_rgb": [
+        0.492,
+        0.3526,
+        0.4147
+      ],
+      "brightness": 0.4198,
+      "std": 0.1865,
+      "dominant_colors": [
+        {
+          "#875B6E": 0.202
+        },
+        {
+          "#35253F": 0.196
+        },
+        {
+          "#773D4C": 0.177
+        },
+        {
+          "#AA8997": 0.151
+        }
+      ]
+    },
+    "microscope_000031": {
+      "mean_rgb": [
+        0.489,
+        0.3515,
+        0.4151
+      ],
+      "brightness": 0.4185,
+      "std": 0.1917,
+      "dominant_colors": [
+        {
+          "#2F213A": 0.209
+        },
+        {
+          "#885A6E": 0.205
+        },
+        {
+          "#723746": 0.181
+        },
+        {
+          "#B391A0": 0.141
+        }
+      ]
+    },
+    "microscope_000032": {
+      "mean_rgb": [
+        0.491,
+        0.3539,
+        0.4172
+      ],
+      "brightness": 0.4207,
+      "std": 0.193,
+      "dominant_colors": [
+        {
+          "#6B2F3C": 0.241
+        },
+        {
+          "#2F2139": 0.227
+        },
+        {
+          "#9C616F": 0.137
+        },
+        {
+          "#DFD6D8": 0.134
+        }
+      ]
+    },
+    "microscope_000033": {
+      "mean_rgb": [
+        0.4912,
+        0.3541,
+        0.4167
+      ],
+      "brightness": 0.4207,
+      "std": 0.194,
+      "dominant_colors": [
+        {
+          "#2F2139": 0.209
+        },
+        {
+          "#885A6E": 0.2
+        },
+        {
+          "#733948": 0.173
+        },
+        {
+          "#B391A0": 0.144
+        }
+      ]
+    },
+    "microscope_000034": {
+      "mean_rgb": [
+        0.4868,
+        0.357,
+        0.4192
+      ],
+      "brightness": 0.421,
+      "std": 0.1639,
+      "dominant_colors": [
+        {
+          "#2F213A": 0.202
+        },
+        {
+          "#875F71": 0.201
+        },
+        {
+          "#703B4A": 0.182
+        },
+        {
+          "#B293A1": 0.143
+        }
+      ]
+    },
+    "microscope_000035": {
+      "mean_rgb": [
+        0.8672,
+        0.8523,
+        0.8378
+      ],
+      "brightness": 0.8524,
+      "std": 0.1663,
+      "dominant_colors": [
+        {
+          "#E5E2DD": 0.366
+        },
+        {
+          "#F4F1EC": 0.364
+        },
+        {
+          "#F0EDE8": 0.168
+        },
+        {
+          "#A29C9C": 0.097
+        }
+      ]
+    },
+    "microscope_000036": {
+      "mean_rgb": [
+        0.8107,
+        0.7995,
+        0.7848
+      ],
+      "brightness": 0.7983,
+      "std": 0.2635,
+      "dominant_colors": [
+        {
+          "#E0DDD8": 0.216
+        },
+        {
+          "#F4F1EC": 0.189
+        },
+        {
+          "#F3F0EB": 0.177
+        },
+        {
+          "#6F6D6E": 0.145
+        }
+      ]
+    },
+    "microscope_000037": {
+      "mean_rgb": [
+        0.8067,
+        0.7956,
+        0.7811
+      ],
+      "brightness": 0.7945,
+      "std": 0.2641,
+      "dominant_colors": [
+        {
+          "#E0DDD8": 0.22
+        },
+        {
+          "#F4F1EC": 0.203
+        },
+        {
+          "#F3F0EB": 0.164
+        },
+        {
+          "#6D6B6B": 0.144
+        }
+      ]
+    },
+    "microscope_000038": {
+      "mean_rgb": [
+        0.8084,
+        0.7973,
+        0.7828
+      ],
+      "brightness": 0.7962,
+      "std": 0.267,
+      "dominant_colors": [
+        {
+          "#E0DDD8": 0.219
+        },
+        {
+          "#F4F1EC": 0.2
+        },
+        {
+          "#F3F0EB": 0.165
+        },
+        {
+          "#6D6B6B": 0.141
+        }
+      ]
+    },
+    "microscope_000039": {
+      "mean_rgb": [
+        0.8101,
+        0.7989,
+        0.7843
+      ],
+      "brightness": 0.7977,
+      "std": 0.2652,
+      "dominant_colors": [
+        {
+          "#E0DDD8": 0.22
+        },
+        {
+          "#F4F1EC": 0.201
+        },
+        {
+          "#F3F0EB": 0.165
+        },
+        {
+          "#EFECE7": 0.14
+        }
+      ]
+    },
+    "microscope_000040": {
+      "mean_rgb": [
+        0.8116,
+        0.8003,
+        0.7856
+      ],
+      "brightness": 0.7992,
+      "std": 0.2633,
+      "dominant_colors": [
+        {
+          "#E0DDD8": 0.222
+        },
+        {
+          "#F4F1EC": 0.193
+        },
+        {
+          "#F3F0EB": 0.172
+        },
+        {
+          "#EFECE7": 0.141
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0361
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0322
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.1429
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.2291
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0624
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0242
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0073
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0077
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0092
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.3247
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0332
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0143
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.012
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0091
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0109
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.1247
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0353
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0148
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0083
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.008
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0974
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0267
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0241
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0087
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0084
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0079
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0783
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.1137
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.1504
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.063
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.059
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0595
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.1555
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.4554
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0924
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.0142
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.0094
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0035
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0035
+    }
+  ]
+}

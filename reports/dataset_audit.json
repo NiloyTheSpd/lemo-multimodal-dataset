@@ -1,0 +1,2163 @@
+{
+  "rows": [
+    {
+      "slug": "caption-news",
+      "name": "Caption News",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 29,
+        "CC-BY-NC-4.0": 4,
+        "LicenseRef-PublicDomain": 1,
+        "OFL-1.1": 2,
+        "CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/caption-news/demo/FACTS.md",
+        "styles/caption-news/demo/SOURCES.md",
+        "styles/caption-news/demo/assets/states.json"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "newsreel",
+      "name": "1920s Newsreel",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 55,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 4,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/newsreel/demo/FACTS.md",
+        "styles/newsreel/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "countdown",
+      "name": "Live Countdown Split-screen",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 24,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 2,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/countdown/demo/FACTS.md",
+        "styles/countdown/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "city-symphony",
+      "name": "City Symphony",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 24,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 2,
+        "CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/city-symphony/demo/FACTS.md",
+        "styles/city-symphony/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "visual-investigation",
+      "name": "Visual Investigation",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 23,
+        "CC-BY-NC-4.0": 4,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/visual-investigation/demo/FACTS.md",
+        "styles/visual-investigation/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "kino-montage",
+      "name": "Constructivist Montage",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/kino-montage/demo/FACTS.md",
+        "styles/kino-montage/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "telestrator",
+      "name": "Sports Telestrator",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 54,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 27,
+        "CC-BY-NC-4.0": 4,
+        "CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/telestrator/demo/FACTS.md",
+        "styles/telestrator/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "news-package",
+      "name": "Broadcast News Package",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 54,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 24,
+        "CC-BY-NC-4.0": 7,
+        "LicenseRef-PublicDomain AND ISC": 1,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/news-package/demo/FACTS.md",
+        "styles/news-package/demo/SOURCES.md",
+        "styles/news-package/demo/assets/europe.json"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "crayon-book",
+      "name": "Crayon Picture Book",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 33,
+        "OFL-1.1": 6,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "watercolor",
+      "name": "Watercolor Brush",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 114,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 49,
+        "CC-BY-NC-4.0": 3,
+        "LicenseRef-PublicDomain AND ISC": 1,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1,
+        "ISC": 3
+      },
+      "commercial_excluded_examples": [
+        "styles/watercolor/demo/FACTS.md",
+        "styles/watercolor/demo/aus.js"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "impasto",
+      "name": "Impasto Oil Painting",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 25,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "urban-sketch",
+      "name": "Urban Sketch · Pen & Wash",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 33,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 22,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "colored-pencil",
+      "name": "Colored-Pencil Science Illustration",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/colored-pencil/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "one-line",
+      "name": "One-line Drawing",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 48,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "whiteboard",
+      "name": "Whiteboard Explainer",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 111,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 19,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/whiteboard/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "chalkboard",
+      "name": "Chalkboard",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 49,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 25,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/chalkboard/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "sketchnote",
+      "name": "Sketchnote",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 4,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/sketchnote/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "stick-explainer",
+      "name": "Stick-figure Explainer",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 4
+      },
+      "commercial_excluded_examples": [
+        "styles/stick-explainer/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "ipad-sketch",
+      "name": "Tablet Sketch Explainer",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 15,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 4,
+        "CC-BY-4.0": 4
+      },
+      "commercial_excluded_examples": [
+        "styles/ipad-sketch/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "marker-paper",
+      "name": "Marker on Paper",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 13,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/marker-paper/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "ink-wash",
+      "name": "Chinese Ink Wash",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 48,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 39,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "shadow-puppet",
+      "name": "Shadow Puppetry",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 54,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 33,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "ukiyoe",
+      "name": "Ukiyo-e",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 44,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 25,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "papercut-red",
+      "name": "Red Paper-cut",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 49,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 33,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "paper-lantern",
+      "name": "Paper-cut Lightbox",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 20,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/paper-lantern/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "stained-glass",
+      "name": "Stained Glass",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 57,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 30,
+        "OFL-1.1": 4,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "gilded-illumination",
+      "name": "Gilded Illumination",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 47,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "OFL-1.1": 4,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "risograph",
+      "name": "Risograph Print",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "halftone-dossier",
+      "name": "Halftone Dossier",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 30,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 402,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "woodcut",
+      "name": "Woodcut Print",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 59,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 41,
+        "OFL-1.1": 1,
+        "CC-BY-4.0 AND CC0-1.0": 3,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "engraving",
+      "name": "Copperplate Engraving",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 35,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 2
+      },
+      "commercial_excluded_examples": [
+        "styles/engraving/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "silkscreen-poster",
+      "name": "Silkscreen Travel Poster",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/silkscreen-poster/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "printed-long-take",
+      "name": "Scratchboard Long Take",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 19,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/printed-long-take/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "pop-art",
+      "name": "Pop Art",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 14,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/pop-art/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "vintage-collage",
+      "name": "Vintage Engraving Collage",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/vintage-collage/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "swiss-motion",
+      "name": "Swiss Motion Graphics",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 44,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 22,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "spy-titles",
+      "name": "60s Spy Title Sequence",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 44,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 29,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "art-deco",
+      "name": "Art Deco",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 58,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 40,
+        "OFL-1.1": 4,
+        "CC-BY-4.0": 4,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "pictogram-motion",
+      "name": "Pictogram Motion",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "bauhaus-shapes",
+      "name": "Bauhaus Shapes",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/bauhaus-shapes/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "flat-space-explainer",
+      "name": "Scale Zoom Explainer",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/flat-space-explainer/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "text-flash-cuts",
+      "name": "Text Flash Cuts",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 46,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 14,
+        "CC-BY-NC-4.0": 4,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/text-flash-cuts/demo/prompts/README.md",
+        "styles/text-flash-cuts/demo/prompts/prompts.json"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "silhouette-rhythm",
+      "name": "Silhouette Rhythm",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 49,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 9,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "blueprint",
+      "name": "Blueprint",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 47,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "iso-infographic",
+      "name": "Isometric Infographic",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 59,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 23,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 3
+      },
+      "commercial_excluded_examples": [
+        "styles/iso-infographic/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "teardown",
+      "name": "Exploded Teardown",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 39,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 29,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 2,
+        "OFL-1.1": 3
+      },
+      "commercial_excluded_examples": [
+        "styles/teardown/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "hardcore-info",
+      "name": "Line-Art Cutaway",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 16,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/hardcore-info/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "precise-mechanism",
+      "name": "Color-Coded Mechanism",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 20,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 4
+      },
+      "commercial_excluded_examples": [
+        "styles/precise-mechanism/demo/FACTS.md",
+        "styles/precise-mechanism/demo/fonts/OFL.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "instruction-manual",
+      "name": "Instruction Manual Art",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 22,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "pen-plotter",
+      "name": "Pen Plotter",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 21,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/pen-plotter/demo/FACTS.md",
+        "styles/pen-plotter/demo/SOURCES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "assembly-line-diagram",
+      "name": "Assembly-Line Diagram",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 55,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 24,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/assembly-line-diagram/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "rubber-hose",
+      "name": "1930s Rubber Hose Cartoon",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 29,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "cel-anime-80s",
+      "name": "80s Cel Anime",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 59,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 31,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "scifi-toon",
+      "name": "Sci-Fi Sitcom Toon",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 58,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 27,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "midcentury-toon",
+      "name": "Mid-century Cartoon",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 28,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 5,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "comic-history",
+      "name": "Comic History Cartoon",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "CC-BY-NC-4.0": 4,
+        "LicenseRef-PublicDomain AND ISC": 1,
+        "OFL-1.1": 5,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/comic-history/demo/FACTS.md",
+        "styles/comic-history/demo/europe.json",
+        "styles/comic-history/demo/tools/sheets.json"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "manga-panels",
+      "name": "Manga Panels",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 48,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 18,
+        "CC-BY-NC-4.0": 23,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/manga-panels/demo/prompts/README.md",
+        "styles/manga-panels/demo/prompts/_camswap.txt",
+        "styles/manga-panels/demo/prompts/_camswap_list.txt"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "pixel-rpg",
+      "name": "16-bit Pixel RPG",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 55,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 23,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "hd-2d",
+      "name": "2.5D Pixel Art",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 77,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 28,
+        "OFL-1.1": 2,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/hd-2d/demo/music/CUES.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "microgame",
+      "name": "Microgame Frenzy",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 47,
+        "OFL-1.1": 7,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "game-show",
+      "name": "Rhythm Game Show",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 149,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 416,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/game-show/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "ascii-crt",
+      "name": "CRT ASCII Terminal",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 20,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "silent-film",
+      "name": "1920s Silent Film",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 54,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 38,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 3,
+        "CC-BY-4.0 AND CC0-1.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "backrooms",
+      "name": "Liminal Found Footage",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 30,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "scratch-film",
+      "name": "Scratch Film",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 13,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/scratch-film/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "double-exposure",
+      "name": "Double Exposure",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "OFL-1.1": 2,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain AND CC0-1.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "dark-keynote",
+      "name": "Dark Tech Keynote",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 42,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 28,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "living-screencast",
+      "name": "Mascot Screencast",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 59,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 3,
+        "MIT AND LicenseRef-Clawd": 1,
+        "OFL-1.1": 3,
+        "MIT AND LicenseRef-ThirdPartyMarks": 1,
+        "CC-BY-4.0 AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1,
+        "MIT AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/living-screencast/demo/FACTS.md",
+        "styles/living-screencast/demo/clawd.js",
+        "styles/living-screencast/demo/stills/styleframe.jpg"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "hologram-hud",
+      "name": "Sci-fi Hologram HUD",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 39,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 36,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 4,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "desktop-flythrough",
+      "name": "Tabletop App Flythrough",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 27,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/desktop-flythrough/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "spreadsheet",
+      "name": "Spreadsheet Film",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/spreadsheet/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "one-bit-dither",
+      "name": "1-bit Dither",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 23,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 6,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/one-bit-dither/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "circuit-board",
+      "name": "Circuit Board",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 28,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/circuit-board/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "firefly-pointillism",
+      "name": "Firefly Pointillism",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "skipped",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/firefly-pointillism/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "flow-field",
+      "name": "Flow-field Wind Lines",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 25,
+        "CC-BY-NC-4.0": 3,
+        "LicenseRef-IBTrACS": 1,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND LicenseRef-IBTrACS AND LicenseRef-PublicDomain AND CC0-1.0": 1,
+        "MIT AND LicenseRef-IBTrACS": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/flow-field/demo/FACTS.md",
+        "styles/flow-field/demo/data/yagi_cma_track.csv"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "oscilloscope-math",
+      "name": "Oscilloscope Math",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 51,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "skipped",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 14,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/oscilloscope-math/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "neon-tubes",
+      "name": "Neon Tubes",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 48,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 15,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/neon-tubes/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "brick-toy",
+      "name": "Brick Toy",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 54,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 15,
+        "CC-BY-4.0 AND CC0-1.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "paper-popup",
+      "name": "Paper Pop-up Book",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 133,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 49,
+        "CC-BY-4.0 AND CC0-1.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "tilt-shift",
+      "name": "Tilt-Shift Miniature",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 38,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "OFL-1.1": 1,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "lowpoly-island",
+      "name": "Low-poly Isometric Island",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 53,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 22,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "glass-product",
+      "name": "Glass Product Render",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 32,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 20,
+        "CC-BY-4.0": 1,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "memphis-diorama",
+      "name": "Memphis Diorama",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 45,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 9,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 5,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "isometric-picture-book",
+      "name": "Isometric People Scene",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 60,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": true,
+      "license_mix": {
+        "MIT": 17,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/isometric-picture-book/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "crayon-world",
+      "name": "Crayon World 3D",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 65,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 11,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 5,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [],
+      "errors": []
+    },
+    {
+      "slug": "satellite-briefing",
+      "name": "Satellite Briefing",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 38,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 33,
+        "CC-BY-NC-4.0": 3,
+        "MIT AND LicenseRef-PublicDomain": 1,
+        "OFL-1.1": 4,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/satellite-briefing/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "briefing-board",
+      "name": "Engineering Briefing Board",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 49,
+        "CC-BY-NC-4.0": 4,
+        "OFL-1.1": 4,
+        "CC-BY-4.0 AND CC-BY-2.0 AND CC0-1.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/briefing-board/demo/FACTS.md",
+        "styles/briefing-board/demo/kit/README.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "lidar-survey",
+      "name": "LiDAR Survey",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 31,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/lidar-survey/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "microscope",
+      "name": "Under the Microscope",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 22,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 4,
+        "CC-BY-4.0 AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/microscope/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "archive-lighttable",
+      "name": "Archive Light Table",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 16,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 4,
+        "LicenseRef-PublicDomain": 5,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/archive-lighttable/demo/FACTS.md",
+        "styles/archive-lighttable/demo/sources/sru_cph.3b12982.xml",
+        "styles/archive-lighttable/demo/sources/sru_cph.3b18080.xml"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "security-xray",
+      "name": "Security X-ray",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/security-xray/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "dark-documentary",
+      "name": "Radar Sweep Documentary",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 13,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/dark-documentary/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "thermal-camera",
+      "name": "Thermal Camera",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 49,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 20,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/thermal-camera/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "dataviz",
+      "name": "Data Storytelling",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 50,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "ran",
+      "deterministic": true,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 27,
+        "LicenseRef-PublicDomain": 2,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 2,
+        "CC-BY-NC-4.0": 2
+      },
+      "commercial_excluded_examples": [
+        "styles/dataviz/demo/data/GLB.Ts+dSST.csv",
+        "styles/dataviz/demo/data/jja.json"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "white-model",
+      "name": "Projection-Mapped Model",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 40,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 26,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 1,
+        "OFL-1.1": 3,
+        "CC-BY-4.0 AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/white-model/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "data-physical",
+      "name": "Data Physicalization",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 39,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 18,
+        "CC-BY-NC-4.0": 3,
+        "CC-BY-4.0": 4,
+        "CC-BY-4.0 AND CC0-1.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/data-physical/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "transit-map",
+      "name": "Transit Map",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 47,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 12,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/transit-map/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "map-explainer",
+      "name": "3D Map Explainer",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 18,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 2,
+        "MIT AND ODbL-1.0": 1,
+        "CC-BY-4.0 AND LicenseRef-PublicDomain": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/map-explainer/demo/FACTS.md"
+      ],
+      "errors": []
+    },
+    {
+      "slug": "pip-simulation",
+      "name": "Blob Simulation",
+      "status": "ok",
+      "film_tier": "release_1080p",
+      "frames": 52,
+      "frame_count_ok": null,
+      "records": 14,
+      "browser": "failed",
+      "deterministic": null,
+      "voice_track_excluded": false,
+      "license_mix": {
+        "MIT": 15,
+        "CC-BY-NC-4.0": 3,
+        "OFL-1.1": 3,
+        "CC-BY-4.0": 1
+      },
+      "commercial_excluded_examples": [
+        "styles/pip-simulation/demo/FACTS.md"
+      ],
+      "errors": []
+    }
+  ],
+  "license_counter": {
+    "MIT": 3041,
+    "CC-BY-NC-4.0": 292,
+    "LicenseRef-PublicDomain": 8,
+    "OFL-1.1": 214,
+    "CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND LicenseRef-PublicDomain": 2,
+    "CC-BY-4.0 AND LicenseRef-PublicDomain": 13,
+    "CC-BY-4.0 AND LicenseRef-PublicDomain AND CC0-1.0": 2,
+    "CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND CC0-1.0": 1,
+    "LicenseRef-PublicDomain AND ISC": 3,
+    "CC-BY-4.0": 110,
+    "ISC": 3,
+    "CC-BY-4.0 AND CC0-1.0": 10,
+    "MIT AND LicenseRef-Clawd": 1,
+    "MIT AND LicenseRef-ThirdPartyMarks": 1,
+    "CC-BY-4.0 AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1,
+    "MIT AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1,
+    "LicenseRef-IBTrACS": 1,
+    "CC-BY-4.0 AND LicenseRef-IBTrACS AND LicenseRef-PublicDomain AND CC0-1.0": 1,
+    "MIT AND LicenseRef-IBTrACS": 1,
+    "MIT AND LicenseRef-PublicDomain": 1,
+    "CC-BY-4.0 AND CC-BY-2.0 AND CC0-1.0 AND LicenseRef-PublicDomain": 1,
+    "MIT AND ODbL-1.0": 1
+  },
+  "commercial_excluded_counter": {
+    "CC-BY-NC-4.0": 292,
+    "LicenseRef-PublicDomain": 8,
+    "LicenseRef-PublicDomain AND ISC": 3,
+    "OFL-1.1": 1,
+    "MIT AND LicenseRef-Clawd": 1,
+    "CC-BY-4.0 AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1,
+    "MIT AND LicenseRef-Clawd AND LicenseRef-ThirdPartyMarks": 1,
+    "LicenseRef-IBTrACS": 1
+  },
+  "repository_commit": null
+}
