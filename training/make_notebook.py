@@ -56,7 +56,7 @@ cells = [
          "        os.symlink(target, link); print('linked', link, '->', target)"),
     code("# 2) Get THIS project (code only — dataset is NOT in git; see 2b). Replace YOUR_GITHUB_USERNAME.\n"
          "# You only upload THIS notebook to Colab; everything else downloads from the internet.\n"
-         "REPO_URL = 'https://github.com/YOUR_GITHUB_USERNAME/lemo-multimodal-dataset.git'  # <-- EDIT ME\n"
+         "REPO_URL = 'https://github.com/NiloyTheSpd/lemo-multimodal-dataset.git'\n"
          "!git clone $REPO_URL /content/lemo-multimodal-dataset\n"
          "PROJECT = '/content/lemo-multimodal-dataset'\n"
          "import os, sys; os.chdir(PROJECT); sys.path.insert(0, PROJECT); sys.path.insert(0, PROJECT + '/training')"),
