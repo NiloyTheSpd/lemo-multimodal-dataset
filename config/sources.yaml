@@ -1,0 +1,12 @@
+repository: lemomo-ai/lemo-opuscar
+repository_url: https://github.com/lemomo-ai/lemo-opuscar.git
+catalog_path: styleboard/catalog.json
+films_repo_path: styleboard/films_repo.json
+full_film_url: "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/{slug}.mp4"
+pages_film_url: "https://lemomo-ai.github.io/lemo-opuscar-films/{slug}.mp4"
+prefer_tier: release_1080p
+target_model:
+  hf_safetensors: OpenUncensored/Qwen4-35B-A3B-Uncensored
+  hf_gguf: OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
+  main_gguf: Qwen4-35B-A3B-Uncensored-Q8_0.gguf
+  mmproj_gguf: mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf

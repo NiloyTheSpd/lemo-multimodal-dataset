@@ -1,0 +1,19 @@
+{
+  "installed_unsloth": "not installed (ModuleNotFoundError)",
+  "upstream_ref": "main",
+  "fetch_errors": {},
+  "checks": {
+    "gguf_packed_qwen4exp": true,
+    "gguf_frozen_engram_hook": true,
+    "vision_qwen4_moe": true,
+    "vision_tokenizer_compat_qwen4": true,
+    "save_mmproj_gguf": true,
+    "save_qwen4_moe": true
+  },
+  "verdict": {
+    "gguf_packed_text_training_qwen4exp": true,
+    "safetensors_vision_training_qwen4_moe": true,
+    "selected_workflow": "HF safetensors + Unsloth FastVisionModel (multimodal; freeze vision blocks + engram; LoRA LM (+optional merger)) -> merge to standalone HF checkpoint -> llama.cpp convert (arch qwen4exp) -> quantize variants -> mmproj from same checkpoint.",
+    "gguf_direct_training_note": "Packed GGUF training exists for arch qwen4exp (text only, engram frozen via FrozenTableStore) but has no vision-tower handling \u2014 unsuitable alone for multimodal SFT. It remains a valid fallback for a text-only LoRA stage."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "vocab_size": 248320,
+  "images_in_record": 5,
+  "image_segments": 5,
+  "image_pad_token_count": 5,
+  "image_segments_all_masked": true,
+  "assistant_content_trainable": true,
+  "total_tokens_placeholder_stage": 123062,
+  "note": "One placeholder per image at encoder stage; processor expands via grid_thw.",
+  "processor": {
+    "status": "ran",
+    "images_in_record": 5,
+    "image_pad_tokens_after_expansion": 2880,
+    "pixel_values_shape": [
+      11520,
+      1536
+    ],
+    "grid_thw": [
+      [
+        1,
+        36,
+        64
+      ],
+      [
+        1,
+        36,
+        64
+      ],
+      [
+        1,
+        36,
+        64
+      ],
+      [
+        1,
+        36,
+        64
+      ],
+      [
+        1,
+        36,
+        64
+      ]
+    ],
+    "note": "apply_chat_template(tokenize=True, return_dict=True) is the trainer entry point; legacy text= path re-tokenizes and loses anti-injection guarantee."
+  },
+  "ok": true
+}

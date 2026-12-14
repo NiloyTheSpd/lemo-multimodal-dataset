@@ -1,0 +1,1622 @@
+{
+  "stats": {
+    "desktop-flythrough_000001": {
+      "mean_rgb": [
+        0.8245,
+        0.8,
+        0.8255
+      ],
+      "brightness": 0.8167,
+      "std": 0.1225,
+      "dominant_colors": [
+        {
+          "#D9D2D9": 0.324
+        },
+        {
+          "#ECE2E1": 0.182
+        },
+        {
+          "#DCD6DD": 0.168
+        },
+        {
+          "#E0D9E0": 0.12
+        }
+      ]
+    },
+    "desktop-flythrough_000002": {
+      "mean_rgb": [
+        0.784,
+        0.7631,
+        0.7917
+      ],
+      "brightness": 0.7796,
+      "std": 0.1623,
+      "dominant_colors": [
+        {
+          "#D9D2D8": 0.219
+        },
+        {
+          "#DDD7DD": 0.202
+        },
+        {
+          "#C9C7D0": 0.177
+        },
+        {
+          "#EDE3E2": 0.158
+        }
+      ]
+    },
+    "desktop-flythrough_000003": {
+      "mean_rgb": [
+        0.7751,
+        0.7549,
+        0.7848
+      ],
+      "brightness": 0.7716,
+      "std": 0.1687,
+      "dominant_colors": [
+        {
+          "#DAD4DB": 0.252
+        },
+        {
+          "#CECBD3": 0.213
+        },
+        {
+          "#ECE3E3": 0.147
+        },
+        {
+          "#7A7A8A": 0.139
+        }
+      ]
+    },
+    "desktop-flythrough_000004": {
+      "mean_rgb": [
+        0.761,
+        0.7401,
+        0.769
+      ],
+      "brightness": 0.7567,
+      "std": 0.1978,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.235
+        },
+        {
+          "#D0CDD3": 0.214
+        },
+        {
+          "#EDE3E1": 0.204
+        },
+        {
+          "#69687B": 0.151
+        }
+      ]
+    },
+    "desktop-flythrough_000005": {
+      "mean_rgb": [
+        0.7545,
+        0.7344,
+        0.7656
+      ],
+      "brightness": 0.7515,
+      "std": 0.2036,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.274
+        },
+        {
+          "#EADFDF": 0.173
+        },
+        {
+          "#CECBD2": 0.172
+        },
+        {
+          "#646378": 0.156
+        }
+      ]
+    },
+    "desktop-flythrough_000006": {
+      "mean_rgb": [
+        0.8288,
+        0.8062,
+        0.8315
+      ],
+      "brightness": 0.8222,
+      "std": 0.112,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.217
+        },
+        {
+          "#DFD8DE": 0.175
+        },
+        {
+          "#E9E0E1": 0.162
+        },
+        {
+          "#D9D3DA": 0.16
+        }
+      ]
+    },
+    "desktop-flythrough_000007": {
+      "mean_rgb": [
+        0.8289,
+        0.8055,
+        0.83
+      ],
+      "brightness": 0.8215,
+      "std": 0.1047,
+      "dominant_colors": [
+        {
+          "#DCD6DD": 0.217
+        },
+        {
+          "#D7D2D9": 0.215
+        },
+        {
+          "#D4D0D6": 0.172
+        },
+        {
+          "#EDE4E5": 0.15
+        }
+      ]
+    },
+    "desktop-flythrough_000008": {
+      "mean_rgb": [
+        0.8277,
+        0.8052,
+        0.8312
+      ],
+      "brightness": 0.8214,
+      "std": 0.1095,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.197
+        },
+        {
+          "#D9D3DA": 0.193
+        },
+        {
+          "#E9E0E2": 0.182
+        },
+        {
+          "#DFD8DE": 0.156
+        }
+      ]
+    },
+    "desktop-flythrough_000009": {
+      "mean_rgb": [
+        0.7987,
+        0.7636,
+        0.7739
+      ],
+      "brightness": 0.7787,
+      "std": 0.161,
+      "dominant_colors": [
+        {
+          "#DCD6DD": 0.197
+        },
+        {
+          "#ECE1DF": 0.187
+        },
+        {
+          "#DFD9E0": 0.172
+        },
+        {
+          "#D9D1D5": 0.165
+        }
+      ]
+    },
+    "desktop-flythrough_000010": {
+      "mean_rgb": [
+        0.8052,
+        0.7815,
+        0.8042
+      ],
+      "brightness": 0.797,
+      "std": 0.1475,
+      "dominant_colors": [
+        {
+          "#D5CFD6": 0.31
+        },
+        {
+          "#D7D3DA": 0.166
+        },
+        {
+          "#EEE3E0": 0.163
+        },
+        {
+          "#90909F": 0.141
+        }
+      ]
+    },
+    "desktop-flythrough_000011": {
+      "mean_rgb": [
+        0.7992,
+        0.7748,
+        0.7967
+      ],
+      "brightness": 0.7902,
+      "std": 0.1508,
+      "dominant_colors": [
+        {
+          "#D6D2D9": 0.308
+        },
+        {
+          "#CFCCD4": 0.182
+        },
+        {
+          "#EEE3E0": 0.168
+        },
+        {
+          "#EDE1DE": 0.156
+        }
+      ]
+    },
+    "desktop-flythrough_000012": {
+      "mean_rgb": [
+        0.8068,
+        0.7829,
+        0.8087
+      ],
+      "brightness": 0.7995,
+      "std": 0.1485,
+      "dominant_colors": [
+        {
+          "#D6D1D7": 0.391
+        },
+        {
+          "#EEE2DF": 0.241
+        },
+        {
+          "#8F8FA2": 0.142
+        },
+        {
+          "#DCD6DC": 0.127
+        }
+      ]
+    },
+    "desktop-flythrough_000013": {
+      "mean_rgb": [
+        0.8109,
+        0.7859,
+        0.8081
+      ],
+      "brightness": 0.8017,
+      "std": 0.1451,
+      "dominant_colors": [
+        {
+          "#D6D1D7": 0.395
+        },
+        {
+          "#EEE2DF": 0.243
+        },
+        {
+          "#9190A0": 0.138
+        },
+        {
+          "#DCD6DC": 0.121
+        }
+      ]
+    },
+    "desktop-flythrough_000014": {
+      "mean_rgb": [
+        0.8113,
+        0.7861,
+        0.8081
+      ],
+      "brightness": 0.8018,
+      "std": 0.1451,
+      "dominant_colors": [
+        {
+          "#D6D1D7": 0.396
+        },
+        {
+          "#EEE2DF": 0.242
+        },
+        {
+          "#9190A0": 0.138
+        },
+        {
+          "#DDD6DC": 0.118
+        }
+      ]
+    },
+    "desktop-flythrough_000015": {
+      "mean_rgb": [
+        0.8115,
+        0.7861,
+        0.8082
+      ],
+      "brightness": 0.8019,
+      "std": 0.1453,
+      "dominant_colors": [
+        {
+          "#D6D1D7": 0.393
+        },
+        {
+          "#EEE2DF": 0.245
+        },
+        {
+          "#9290A0": 0.138
+        },
+        {
+          "#DDD6DC": 0.117
+        }
+      ]
+    },
+    "desktop-flythrough_000016": {
+      "mean_rgb": [
+        0.8114,
+        0.7859,
+        0.8075
+      ],
+      "brightness": 0.8016,
+      "std": 0.1462,
+      "dominant_colors": [
+        {
+          "#D6D1D7": 0.331
+        },
+        {
+          "#EEE2DF": 0.308
+        },
+        {
+          "#D9D4DB": 0.167
+        },
+        {
+          "#9290A0": 0.14
+        }
+      ]
+    },
+    "desktop-flythrough_000017": {
+      "mean_rgb": [
+        0.8115,
+        0.7854,
+        0.8067
+      ],
+      "brightness": 0.8012,
+      "std": 0.1472,
+      "dominant_colors": [
+        {
+          "#EDE2DF": 0.325
+        },
+        {
+          "#D6D1D8": 0.28
+        },
+        {
+          "#D3CFD6": 0.186
+        },
+        {
+          "#888799": 0.132
+        }
+      ]
+    },
+    "desktop-flythrough_000018": {
+      "mean_rgb": [
+        0.8331,
+        0.7997,
+        0.8108
+      ],
+      "brightness": 0.8145,
+      "std": 0.1222,
+      "dominant_colors": [
+        {
+          "#D9D2D9": 0.292
+        },
+        {
+          "#EEE4E0": 0.207
+        },
+        {
+          "#ABA2A5": 0.167
+        },
+        {
+          "#DBD6DD": 0.163
+        }
+      ]
+    },
+    "desktop-flythrough_000019": {
+      "mean_rgb": [
+        0.8122,
+        0.792,
+        0.8171
+      ],
+      "brightness": 0.8071,
+      "std": 0.1227,
+      "dominant_colors": [
+        {
+          "#E1DAE0": 0.214
+        },
+        {
+          "#EBE1E1": 0.181
+        },
+        {
+          "#C5C3C8": 0.174
+        },
+        {
+          "#DBD3D7": 0.148
+        }
+      ]
+    },
+    "desktop-flythrough_000020": {
+      "mean_rgb": [
+        0.7918,
+        0.751,
+        0.7463
+      ],
+      "brightness": 0.763,
+      "std": 0.1311,
+      "dominant_colors": [
+        {
+          "#D7B999": 0.284
+        },
+        {
+          "#DCD7DE": 0.217
+        },
+        {
+          "#EEE3E0": 0.149
+        },
+        {
+          "#C1B8B4": 0.144
+        }
+      ]
+    },
+    "desktop-flythrough_000021": {
+      "mean_rgb": [
+        0.7857,
+        0.7503,
+        0.7545
+      ],
+      "brightness": 0.7635,
+      "std": 0.1339,
+      "dominant_colors": [
+        {
+          "#D6B999": 0.224
+        },
+        {
+          "#B9B9C1": 0.223
+        },
+        {
+          "#DED8DE": 0.204
+        },
+        {
+          "#EFE3E0": 0.14
+        }
+      ]
+    },
+    "desktop-flythrough_000022": {
+      "mean_rgb": [
+        0.7664,
+        0.7379,
+        0.7481
+      ],
+      "brightness": 0.7508,
+      "std": 0.1445,
+      "dominant_colors": [
+        {
+          "#B2B5C2": 0.268
+        },
+        {
+          "#E2D9DB": 0.217
+        },
+        {
+          "#C8B7A9": 0.139
+        },
+        {
+          "#F0E4DF": 0.135
+        }
+      ]
+    },
+    "desktop-flythrough_000023": {
+      "mean_rgb": [
+        0.7675,
+        0.7394,
+        0.7522
+      ],
+      "brightness": 0.753,
+      "std": 0.1385,
+      "dominant_colors": [
+        {
+          "#B8B8C0": 0.266
+        },
+        {
+          "#DDD7DE": 0.256
+        },
+        {
+          "#D3B697": 0.184
+        },
+        {
+          "#ECE2E1": 0.123
+        }
+      ]
+    },
+    "desktop-flythrough_000024": {
+      "mean_rgb": [
+        0.7414,
+        0.7193,
+        0.744
+      ],
+      "brightness": 0.7349,
+      "std": 0.1542,
+      "dominant_colors": [
+        {
+          "#DCD6DD": 0.281
+        },
+        {
+          "#B9B1B1": 0.264
+        },
+        {
+          "#D2B597": 0.191
+        },
+        {
+          "#EBE2E1": 0.108
+        }
+      ]
+    },
+    "desktop-flythrough_000025": {
+      "mean_rgb": [
+        0.7505,
+        0.725,
+        0.7396
+      ],
+      "brightness": 0.7383,
+      "std": 0.1393,
+      "dominant_colors": [
+        {
+          "#DAD4DB": 0.284
+        },
+        {
+          "#BDB3B0": 0.283
+        },
+        {
+          "#D2B597": 0.202
+        },
+        {
+          "#E7E0E1": 0.1
+        }
+      ]
+    },
+    "desktop-flythrough_000026": {
+      "mean_rgb": [
+        0.765,
+        0.7274,
+        0.7232
+      ],
+      "brightness": 0.7385,
+      "std": 0.1387,
+      "dominant_colors": [
+        {
+          "#D3B698": 0.29
+        },
+        {
+          "#DBD5DB": 0.253
+        },
+        {
+          "#CCC4C3": 0.135
+        },
+        {
+          "#EBE2E2": 0.117
+        }
+      ]
+    },
+    "desktop-flythrough_000027": {
+      "mean_rgb": [
+        0.7902,
+        0.7421,
+        0.7195
+      ],
+      "brightness": 0.7506,
+      "std": 0.1243,
+      "dominant_colors": [
+        {
+          "#D3B698": 0.35
+        },
+        {
+          "#DBD5DB": 0.241
+        },
+        {
+          "#EDE2E1": 0.128
+        },
+        {
+          "#A19A9C": 0.121
+        }
+      ]
+    },
+    "desktop-flythrough_000028": {
+      "mean_rgb": [
+        0.804,
+        0.7359,
+        0.6891
+      ],
+      "brightness": 0.743,
+      "std": 0.1349,
+      "dominant_colors": [
+        {
+          "#D3B697": 0.477
+        },
+        {
+          "#DBD5DB": 0.217
+        },
+        {
+          "#EFE2E0": 0.128
+        },
+        {
+          "#A59893": 0.089
+        }
+      ]
+    },
+    "desktop-flythrough_000029": {
+      "mean_rgb": [
+        0.7998,
+        0.7366,
+        0.6953
+      ],
+      "brightness": 0.7439,
+      "std": 0.1406,
+      "dominant_colors": [
+        {
+          "#D0B59A": 0.476
+        },
+        {
+          "#DED8DE": 0.21
+        },
+        {
+          "#EDE3E2": 0.144
+        },
+        {
+          "#A09491": 0.084
+        }
+      ]
+    },
+    "desktop-flythrough_000030": {
+      "mean_rgb": [
+        0.7771,
+        0.7625,
+        0.8002
+      ],
+      "brightness": 0.7799,
+      "std": 0.1574,
+      "dominant_colors": [
+        {
+          "#D1CDD5": 0.25
+        },
+        {
+          "#EDE3E1": 0.238
+        },
+        {
+          "#D8D3DA": 0.218
+        },
+        {
+          "#DBD6DD": 0.151
+        }
+      ]
+    },
+    "desktop-flythrough_000031": {
+      "mean_rgb": [
+        0.7732,
+        0.7582,
+        0.7952
+      ],
+      "brightness": 0.7756,
+      "std": 0.1641,
+      "dominant_colors": [
+        {
+          "#D1CDD5": 0.268
+        },
+        {
+          "#D8D3DA": 0.244
+        },
+        {
+          "#EBDFDF": 0.153
+        },
+        {
+          "#EDE3E1": 0.132
+        }
+      ]
+    },
+    "desktop-flythrough_000032": {
+      "mean_rgb": [
+        0.7429,
+        0.7293,
+        0.7709
+      ],
+      "brightness": 0.7477,
+      "std": 0.2063,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.249
+        },
+        {
+          "#DAD5DC": 0.201
+        },
+        {
+          "#5A607D": 0.145
+        },
+        {
+          "#C1C1CE": 0.139
+        }
+      ]
+    },
+    "desktop-flythrough_000033": {
+      "mean_rgb": [
+        0.7512,
+        0.7362,
+        0.7768
+      ],
+      "brightness": 0.7547,
+      "std": 0.2055,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.267
+        },
+        {
+          "#CFCBD4": 0.227
+        },
+        {
+          "#EDE2E0": 0.184
+        },
+        {
+          "#5D6381": 0.134
+        }
+      ]
+    },
+    "desktop-flythrough_000034": {
+      "mean_rgb": [
+        0.7495,
+        0.7347,
+        0.7751
+      ],
+      "brightness": 0.7531,
+      "std": 0.2077,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.264
+        },
+        {
+          "#CFCCD4": 0.227
+        },
+        {
+          "#EDE2E0": 0.185
+        },
+        {
+          "#5B6280": 0.137
+        }
+      ]
+    },
+    "desktop-flythrough_000035": {
+      "mean_rgb": [
+        0.743,
+        0.7297,
+        0.7748
+      ],
+      "brightness": 0.7491,
+      "std": 0.2108,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.301
+        },
+        {
+          "#CDCAD4": 0.189
+        },
+        {
+          "#EBE0DF": 0.158
+        },
+        {
+          "#565E80": 0.144
+        }
+      ]
+    },
+    "desktop-flythrough_000036": {
+      "mean_rgb": [
+        0.7979,
+        0.7802,
+        0.8137
+      ],
+      "brightness": 0.7973,
+      "std": 0.151,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.26
+        },
+        {
+          "#E1DAE0": 0.205
+        },
+        {
+          "#E9DFE0": 0.193
+        },
+        {
+          "#ECE3E3": 0.137
+        }
+      ]
+    },
+    "desktop-flythrough_000037": {
+      "mean_rgb": [
+        0.8094,
+        0.7907,
+        0.8225
+      ],
+      "brightness": 0.8075,
+      "std": 0.1323,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.204
+        },
+        {
+          "#E1DAE0": 0.202
+        },
+        {
+          "#E9DFE0": 0.194
+        },
+        {
+          "#8E91A6": 0.164
+        }
+      ]
+    },
+    "desktop-flythrough_000038": {
+      "mean_rgb": [
+        0.8013,
+        0.7845,
+        0.8192
+      ],
+      "brightness": 0.8017,
+      "std": 0.1351,
+      "dominant_colors": [
+        {
+          "#D6D1D8": 0.229
+        },
+        {
+          "#DDD8E0": 0.196
+        },
+        {
+          "#E8DEE0": 0.185
+        },
+        {
+          "#898EA5": 0.177
+        }
+      ]
+    },
+    "desktop-flythrough_000039": {
+      "mean_rgb": [
+        0.7404,
+        0.7353,
+        0.7806
+      ],
+      "brightness": 0.7521,
+      "std": 0.1443,
+      "dominant_colors": [
+        {
+          "#A8B0C7": 0.263
+        },
+        {
+          "#D7D2D9": 0.219
+        },
+        {
+          "#E0D9DE": 0.164
+        },
+        {
+          "#BCB9BE": 0.13
+        }
+      ]
+    },
+    "desktop-flythrough_000040": {
+      "mean_rgb": [
+        0.7684,
+        0.7521,
+        0.7896
+      ],
+      "brightness": 0.77,
+      "std": 0.1732,
+      "dominant_colors": [
+        {
+          "#D2CDD4": 0.286
+        },
+        {
+          "#D7D2D9": 0.188
+        },
+        {
+          "#EDE3E1": 0.187
+        },
+        {
+          "#DBD5DC": 0.144
+        }
+      ]
+    },
+    "desktop-flythrough_000041": {
+      "mean_rgb": [
+        0.7756,
+        0.7485,
+        0.769
+      ],
+      "brightness": 0.7644,
+      "std": 0.1891,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.253
+        },
+        {
+          "#D0CDD2": 0.214
+        },
+        {
+          "#EDE2E1": 0.175
+        },
+        {
+          "#746E7A": 0.148
+        }
+      ]
+    },
+    "desktop-flythrough_000042": {
+      "mean_rgb": [
+        0.7749,
+        0.7471,
+        0.7667
+      ],
+      "brightness": 0.7629,
+      "std": 0.1926,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.244
+        },
+        {
+          "#CFCDD2": 0.206
+        },
+        {
+          "#EDE2E1": 0.169
+        },
+        {
+          "#736C78": 0.152
+        }
+      ]
+    },
+    "desktop-flythrough_000043": {
+      "mean_rgb": [
+        0.7749,
+        0.7467,
+        0.766
+      ],
+      "brightness": 0.7625,
+      "std": 0.1935,
+      "dominant_colors": [
+        {
+          "#D8D3DA": 0.245
+        },
+        {
+          "#D0CDD2": 0.206
+        },
+        {
+          "#EDE2E1": 0.17
+        },
+        {
+          "#736B77": 0.154
+        }
+      ]
+    },
+    "desktop-flythrough_000044": {
+      "mean_rgb": [
+        0.7845,
+        0.7549,
+        0.7717
+      ],
+      "brightness": 0.7704,
+      "std": 0.1926,
+      "dominant_colors": [
+        {
+          "#EBE0DF": 0.264
+        },
+        {
+          "#D6D1D8": 0.217
+        },
+        {
+          "#D3CED5": 0.178
+        },
+        {
+          "#79737B": 0.152
+        }
+      ]
+    },
+    "desktop-flythrough_000045": {
+      "mean_rgb": [
+        0.7855,
+        0.7559,
+        0.7722
+      ],
+      "brightness": 0.7712,
+      "std": 0.1925,
+      "dominant_colors": [
+        {
+          "#EBE0DF": 0.266
+        },
+        {
+          "#D6D1D8": 0.217
+        },
+        {
+          "#D3CED5": 0.178
+        },
+        {
+          "#78737B": 0.151
+        }
+      ]
+    },
+    "desktop-flythrough_000046": {
+      "mean_rgb": [
+        0.8028,
+        0.7808,
+        0.8104
+      ],
+      "brightness": 0.798,
+      "std": 0.1565,
+      "dominant_colors": [
+        {
+          "#E0D9DF": 0.225
+        },
+        {
+          "#898A9C": 0.177
+        },
+        {
+          "#E7DDDE": 0.175
+        },
+        {
+          "#DAD4DB": 0.161
+        }
+      ]
+    },
+    "desktop-flythrough_000047": {
+      "mean_rgb": [
+        0.8258,
+        0.801,
+        0.8237
+      ],
+      "brightness": 0.8168,
+      "std": 0.1123,
+      "dominant_colors": [
+        {
+          "#D7D2D9": 0.214
+        },
+        {
+          "#DCD7DE": 0.206
+        },
+        {
+          "#D4D0D6": 0.173
+        },
+        {
+          "#E9DFE1": 0.155
+        }
+      ]
+    },
+    "desktop-flythrough_000048": {
+      "mean_rgb": [
+        0.8252,
+        0.7999,
+        0.8217
+      ],
+      "brightness": 0.8156,
+      "std": 0.1136,
+      "dominant_colors": [
+        {
+          "#D6D1D8": 0.318
+        },
+        {
+          "#E9DFE1": 0.148
+        },
+        {
+          "#A39EA5": 0.143
+        },
+        {
+          "#DED8DF": 0.14
+        }
+      ]
+    },
+    "desktop-flythrough_000049": {
+      "mean_rgb": [
+        0.8184,
+        0.7963,
+        0.8239
+      ],
+      "brightness": 0.8129,
+      "std": 0.1254,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.214
+        },
+        {
+          "#EAE1E3": 0.19
+        },
+        {
+          "#DAD4DB": 0.165
+        },
+        {
+          "#E2DBDF": 0.163
+        }
+      ]
+    },
+    "desktop-flythrough_000050": {
+      "mean_rgb": [
+        0.7875,
+        0.757,
+        0.771
+      ],
+      "brightness": 0.7718,
+      "std": 0.1938,
+      "dominant_colors": [
+        {
+          "#D6D1D8": 0.255
+        },
+        {
+          "#EBE0DF": 0.241
+        },
+        {
+          "#D3CED5": 0.168
+        },
+        {
+          "#787177": 0.155
+        }
+      ]
+    },
+    "desktop-flythrough_000051": {
+      "mean_rgb": [
+        0.7786,
+        0.7505,
+        0.7717
+      ],
+      "brightness": 0.7669,
+      "std": 0.1996,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.307
+        },
+        {
+          "#EBE0DE": 0.202
+        },
+        {
+          "#726E7C": 0.168
+        },
+        {
+          "#DAD5DC": 0.153
+        }
+      ]
+    },
+    "desktop-flythrough_000052": {
+      "mean_rgb": [
+        0.7748,
+        0.7467,
+        0.7675
+      ],
+      "brightness": 0.763,
+      "std": 0.2006,
+      "dominant_colors": [
+        {
+          "#D5D0D7": 0.296
+        },
+        {
+          "#EBE0DF": 0.252
+        },
+        {
+          "#6E6873": 0.169
+        },
+        {
+          "#DDD6DB": 0.11
+        }
+      ]
+    },
+    "desktop-flythrough_000053": {
+      "mean_rgb": [
+        0.7823,
+        0.7534,
+        0.774
+      ],
+      "brightness": 0.7699,
+      "std": 0.1982,
+      "dominant_colors": [
+        {
+          "#D6D1D8": 0.211
+        },
+        {
+          "#ECE2E0": 0.191
+        },
+        {
+          "#D3CED5": 0.174
+        },
+        {
+          "#EADFDE": 0.166
+        }
+      ]
+    },
+    "desktop-flythrough_000054": {
+      "mean_rgb": [
+        0.7998,
+        0.7617,
+        0.7529
+      ],
+      "brightness": 0.7715,
+      "std": 0.185,
+      "dominant_colors": [
+        {
+          "#D3CED4": 0.229
+        },
+        {
+          "#D8D4D8": 0.225
+        },
+        {
+          "#DFD8DD": 0.174
+        },
+        {
+          "#ECE1E0": 0.166
+        }
+      ]
+    },
+    "desktop-flythrough_000055": {
+      "mean_rgb": [
+        0.7989,
+        0.7608,
+        0.7513
+      ],
+      "brightness": 0.7703,
+      "std": 0.1855,
+      "dominant_colors": [
+        {
+          "#D9D3D8": 0.244
+        },
+        {
+          "#D4CFD5": 0.236
+        },
+        {
+          "#EDE2E0": 0.175
+        },
+        {
+          "#94826E": 0.153
+        }
+      ]
+    },
+    "desktop-flythrough_000056": {
+      "mean_rgb": [
+        0.8299,
+        0.7985,
+        0.8086
+      ],
+      "brightness": 0.8123,
+      "std": 0.1443,
+      "dominant_colors": [
+        {
+          "#DAD3D8": 0.305
+        },
+        {
+          "#DED9DE": 0.186
+        },
+        {
+          "#EAE0E0": 0.174
+        },
+        {
+          "#EDE4E4": 0.118
+        }
+      ]
+    },
+    "desktop-flythrough_000057": {
+      "mean_rgb": [
+        0.822,
+        0.79,
+        0.8007
+      ],
+      "brightness": 0.8042,
+      "std": 0.0966,
+      "dominant_colors": [
+        {
+          "#DAD5DB": 0.386
+        },
+        {
+          "#B1A5A4": 0.255
+        },
+        {
+          "#EDE3E2": 0.17
+        },
+        {
+          "#E4DBE0": 0.096
+        }
+      ]
+    },
+    "desktop-flythrough_000058": {
+      "mean_rgb": [
+        0.837,
+        0.8012,
+        0.8069
+      ],
+      "brightness": 0.815,
+      "std": 0.0978,
+      "dominant_colors": [
+        {
+          "#DCD6DD": 0.218
+        },
+        {
+          "#B6A69C": 0.211
+        },
+        {
+          "#D8D2D8": 0.198
+        },
+        {
+          "#EEE6E6": 0.132
+        }
+      ]
+    },
+    "desktop-flythrough_000059": {
+      "mean_rgb": [
+        0.8367,
+        0.7998,
+        0.8031
+      ],
+      "brightness": 0.8132,
+      "std": 0.0994,
+      "dominant_colors": [
+        {
+          "#B7A599": 0.223
+        },
+        {
+          "#DCD6DD": 0.22
+        },
+        {
+          "#D8D2D8": 0.193
+        },
+        {
+          "#EEE6E5": 0.15
+        }
+      ]
+    },
+    "desktop-flythrough_000060": {
+      "mean_rgb": [
+        0.8369,
+        0.799,
+        0.8018
+      ],
+      "brightness": 0.8126,
+      "std": 0.1001,
+      "dominant_colors": [
+        {
+          "#B7A497": 0.23
+        },
+        {
+          "#D6D0D7": 0.216
+        },
+        {
+          "#DAD5DC": 0.163
+        },
+        {
+          "#DED8DF": 0.147
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0744
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0348
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.1284
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0913
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.1251
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0386
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.039
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.097
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.1017
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0294
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0815
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0087
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.004
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0067
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0068
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0186
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0867
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0774
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.103
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0527
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.066
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0526
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0501
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0411
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.056
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0576
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0693
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0574
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.0982
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.051
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0558
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0321
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0194
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0144
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.1403
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.0421
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.0488
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.1153
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.1228
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.1087
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.0428
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.0193
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.0746
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.0103
+    },
+    {
+      "timestamp_sec": 45.0,
+      "mean_abs_change": 0.1244
+    },
+    {
+      "timestamp_sec": 46.0,
+      "mean_abs_change": 0.0861
+    },
+    {
+      "timestamp_sec": 47.0,
+      "mean_abs_change": 0.0202
+    },
+    {
+      "timestamp_sec": 48.0,
+      "mean_abs_change": 0.0545
+    },
+    {
+      "timestamp_sec": 49.0,
+      "mean_abs_change": 0.1004
+    },
+    {
+      "timestamp_sec": 50.0,
+      "mean_abs_change": 0.1029
+    },
+    {
+      "timestamp_sec": 51.0,
+      "mean_abs_change": 0.1111
+    },
+    {
+      "timestamp_sec": 52.0,
+      "mean_abs_change": 0.1189
+    },
+    {
+      "timestamp_sec": 53.0,
+      "mean_abs_change": 0.1206
+    },
+    {
+      "timestamp_sec": 54.0,
+      "mean_abs_change": 0.0853
+    },
+    {
+      "timestamp_sec": 55.0,
+      "mean_abs_change": 0.1005
+    },
+    {
+      "timestamp_sec": 56.0,
+      "mean_abs_change": 0.1011
+    },
+    {
+      "timestamp_sec": 57.0,
+      "mean_abs_change": 0.0393
+    },
+    {
+      "timestamp_sec": 58.0,
+      "mean_abs_change": 0.0196
+    },
+    {
+      "timestamp_sec": 59.0,
+      "mean_abs_change": 0.0215
+    }
+  ]
+}

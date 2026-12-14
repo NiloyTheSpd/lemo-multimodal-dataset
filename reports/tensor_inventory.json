@@ -1,0 +1,116 @@
+{
+  "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "total_tensors_index": 1466,
+  "total_size_bytes_index_metadata": 113646523896.0,
+  "total_size_gb": 113.65,
+  "categories": {
+    "engram_ngram_shards": {
+      "tensors": 128,
+      "elements": 20480458752,
+      "bytes_bf16equiv": 40960917504,
+      "missing_headers": 0,
+      "sample": [
+        "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_0.weight",
+        "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_1.weight",
+        "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_10.weight"
+      ]
+    },
+    "ple_other": {
+      "tensors": 9,
+      "elements": 21028899,
+      "bytes_bf16equiv": 42058008,
+      "missing_headers": 0,
+      "sample": [
+        "model.language_model.layers.1.ple.conv1d.weight",
+        "model.language_model.layers.1.ple.key_proj.weight",
+        "model.language_model.layers.1.ple.norm_conv.weight"
+      ]
+    },
+    "vision_blocks": {
+      "tensors": 324,
+      "elements": 411466608,
+      "bytes_bf16equiv": 822933216,
+      "missing_headers": 0,
+      "sample": [
+        "model.visual.blocks.0.attn.proj.bias",
+        "model.visual.blocks.0.attn.proj.weight",
+        "model.visual.blocks.0.attn.qkv.bias"
+      ]
+    },
+    "vision_merger_projector": {
+      "tensors": 6,
+      "elements": 30679808,
+      "bytes_bf16equiv": 61359616,
+      "missing_headers": 0,
+      "sample": [
+        "model.visual.merger.linear_fc1.bias",
+        "model.visual.merger.linear_fc1.weight",
+        "model.visual.merger.linear_fc2.bias"
+      ]
+    },
+    "vision_other": {
+      "tensors": 3,
+      "elements": 4424832,
+      "bytes_bf16equiv": 8849664,
+      "missing_headers": 0,
+      "sample": [
+        "model.visual.patch_embed.proj.bias",
+        "model.visual.patch_embed.proj.weight",
+        "model.visual.pos_embed.weight"
+      ]
+    },
+    "embed_tokens": {
+      "tensors": 1,
+      "elements": 508559360,
+      "bytes_bf16equiv": 1017118720,
+      "missing_headers": 0,
+      "sample": [
+        "model.language_model.embed_tokens.weight"
+      ]
+    },
+    "lm_head": {
+      "tensors": 1,
+      "elements": 508559360,
+      "bytes_bf16equiv": 1017118720,
+      "missing_headers": 0,
+      "sample": [
+        "lm_head.weight"
+      ]
+    },
+    "mtp": {
+      "tensors": 31,
+      "elements": 858624768,
+      "bytes_bf16equiv": 1717249536,
+      "missing_headers": 0,
+      "sample": [
+        "mtp.fc_embedding.weight",
+        "mtp.fc_hidden.weight",
+        "mtp.hyper_connection_mixer.hc_norm.weight"
+      ]
+    }
+  },
+  "engram": {
+    "shard_tensors": 128,
+    "elements": 20480458752,
+    "bytes": 40960917504,
+    "bytes_gib": 38.15,
+    "note": "128 shards [1250028,128] BF16 -> one GGUF tensor per_layer_token_embd.weight [128,160003584] (dims reversed), quantized per export variant."
+  },
+  "vision_merger_tensors": 6,
+  "shards_header_fetched": [
+    "model-00001-of-00033.safetensors",
+    "model-00002-of-00033.safetensors",
+    "model-00003-of-00033.safetensors",
+    "model-00004-of-00033.safetensors",
+    "model-00005-of-00033.safetensors",
+    "model-00006-of-00033.safetensors",
+    "model-00007-of-00033.safetensors",
+    "model-00008-of-00033.safetensors",
+    "model-00009-of-00033.safetensors",
+    "model-00010-of-00033.safetensors",
+    "model-00011-of-00033.safetensors",
+    "model-00031-of-00033.safetensors",
+    "model-00032-of-00033.safetensors",
+    "model-00033-of-00033.safetensors"
+  ]
+}

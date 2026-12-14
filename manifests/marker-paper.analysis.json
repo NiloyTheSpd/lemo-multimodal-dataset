@@ -1,0 +1,1406 @@
+{
+  "stats": {
+    "marker-paper_000001": {
+      "mean_rgb": [
+        0.9742,
+        0.9703,
+        0.9548
+      ],
+      "brightness": 0.9664,
+      "std": 0.0459,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.381
+        },
+        {
+          "#FAF9F4": 0.339
+        },
+        {
+          "#FBFAF6": 0.253
+        },
+        {
+          "#F5F4F0": 0.017
+        }
+      ]
+    },
+    "marker-paper_000002": {
+      "mean_rgb": [
+        0.9603,
+        0.9565,
+        0.9417
+      ],
+      "brightness": 0.9528,
+      "std": 0.0847,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.362
+        },
+        {
+          "#FBFAF6": 0.324
+        },
+        {
+          "#FAF9F4": 0.26
+        },
+        {
+          "#E7E6E3": 0.029
+        }
+      ]
+    },
+    "marker-paper_000003": {
+      "mean_rgb": [
+        0.9496,
+        0.9457,
+        0.9315
+      ],
+      "brightness": 0.9423,
+      "std": 0.1039,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.369
+        },
+        {
+          "#F9F8F4": 0.34
+        },
+        {
+          "#FBFAF6": 0.223
+        },
+        {
+          "#B5B4B2": 0.039
+        }
+      ]
+    },
+    "marker-paper_000004": {
+      "mean_rgb": [
+        0.9517,
+        0.9478,
+        0.9333
+      ],
+      "brightness": 0.9442,
+      "std": 0.0964,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.423
+        },
+        {
+          "#FAF9F5": 0.347
+        },
+        {
+          "#FBFAF6": 0.178
+        },
+        {
+          "#CAC9C7": 0.036
+        }
+      ]
+    },
+    "marker-paper_000005": {
+      "mean_rgb": [
+        0.953,
+        0.9492,
+        0.9346
+      ],
+      "brightness": 0.9456,
+      "std": 0.0918,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.349
+        },
+        {
+          "#F9F8F4": 0.314
+        },
+        {
+          "#FBFAF6": 0.271
+        },
+        {
+          "#C0BFBD": 0.035
+        }
+      ]
+    },
+    "marker-paper_000006": {
+      "mean_rgb": [
+        0.942,
+        0.9383,
+        0.9242
+      ],
+      "brightness": 0.9348,
+      "std": 0.1121,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.343
+        },
+        {
+          "#F9F8F4": 0.316
+        },
+        {
+          "#FBFAF6": 0.256
+        },
+        {
+          "#B2B1AF": 0.048
+        }
+      ]
+    },
+    "marker-paper_000007": {
+      "mean_rgb": [
+        0.9366,
+        0.9328,
+        0.9191
+      ],
+      "brightness": 0.9295,
+      "std": 0.1172,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.339
+        },
+        {
+          "#F9F8F4": 0.316
+        },
+        {
+          "#FBFAF6": 0.247
+        },
+        {
+          "#ADACAB": 0.055
+        }
+      ]
+    },
+    "marker-paper_000008": {
+      "mean_rgb": [
+        0.9386,
+        0.9348,
+        0.921
+      ],
+      "brightness": 0.9314,
+      "std": 0.1156,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.343
+        },
+        {
+          "#F9F8F4": 0.327
+        },
+        {
+          "#FBFAF6": 0.239
+        },
+        {
+          "#B2B1AF": 0.052
+        }
+      ]
+    },
+    "marker-paper_000009": {
+      "mean_rgb": [
+        0.9291,
+        0.9259,
+        0.9138
+      ],
+      "brightness": 0.9229,
+      "std": 0.1261,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.343
+        },
+        {
+          "#FBFAF6": 0.304
+        },
+        {
+          "#F9F8F4": 0.278
+        },
+        {
+          "#9A9A9C": 0.065
+        }
+      ]
+    },
+    "marker-paper_000010": {
+      "mean_rgb": [
+        0.9336,
+        0.9282,
+        0.9195
+      ],
+      "brightness": 0.9271,
+      "std": 0.1239,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.355
+        },
+        {
+          "#F9F8F4": 0.284
+        },
+        {
+          "#FBFAF6": 0.281
+        },
+        {
+          "#A29EA6": 0.066
+        }
+      ]
+    },
+    "marker-paper_000011": {
+      "mean_rgb": [
+        0.9331,
+        0.9243,
+        0.9155
+      ],
+      "brightness": 0.9243,
+      "std": 0.1275,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.351
+        },
+        {
+          "#FBFAF6": 0.283
+        },
+        {
+          "#F9F8F4": 0.274
+        },
+        {
+          "#A59BA2": 0.072
+        }
+      ]
+    },
+    "marker-paper_000012": {
+      "mean_rgb": [
+        0.9347,
+        0.9288,
+        0.9172
+      ],
+      "brightness": 0.9269,
+      "std": 0.1194,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.604
+        },
+        {
+          "#FBFAF6": 0.282
+        },
+        {
+          "#D6D4D2": 0.065
+        },
+        {
+          "#FCF9F9": 0.032
+        }
+      ]
+    },
+    "marker-paper_000013": {
+      "mean_rgb": [
+        0.9778,
+        0.9739,
+        0.9584
+      ],
+      "brightness": 0.97,
+      "std": 0.0356,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.385
+        },
+        {
+          "#FBFAF6": 0.293
+        },
+        {
+          "#FAF9F4": 0.24
+        },
+        {
+          "#F7F6F2": 0.081
+        }
+      ]
+    },
+    "marker-paper_000014": {
+      "mean_rgb": [
+        0.9741,
+        0.9702,
+        0.9548
+      ],
+      "brightness": 0.9664,
+      "std": 0.0405,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.366
+        },
+        {
+          "#FAF9F4": 0.311
+        },
+        {
+          "#FBFAF6": 0.295
+        },
+        {
+          "#F4F3EF": 0.013
+        }
+      ]
+    },
+    "marker-paper_000015": {
+      "mean_rgb": [
+        0.9696,
+        0.9655,
+        0.9503
+      ],
+      "brightness": 0.9618,
+      "std": 0.0563,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.361
+        },
+        {
+          "#FAF9F4": 0.311
+        },
+        {
+          "#FBFAF6": 0.294
+        },
+        {
+          "#F1EFEC": 0.018
+        }
+      ]
+    },
+    "marker-paper_000016": {
+      "mean_rgb": [
+        0.9659,
+        0.9611,
+        0.946
+      ],
+      "brightness": 0.9576,
+      "std": 0.0684,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.667
+        },
+        {
+          "#FBFAF6": 0.289
+        },
+        {
+          "#EEECE9": 0.024
+        },
+        {
+          "#FDF9F7": 0.014
+        }
+      ]
+    },
+    "marker-paper_000017": {
+      "mean_rgb": [
+        0.9632,
+        0.9585,
+        0.9435
+      ],
+      "brightness": 0.9551,
+      "std": 0.074,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.664
+        },
+        {
+          "#FBFAF6": 0.287
+        },
+        {
+          "#ECEBE7": 0.027
+        },
+        {
+          "#FDF9F7": 0.016
+        }
+      ]
+    },
+    "marker-paper_000018": {
+      "mean_rgb": [
+        0.9621,
+        0.9575,
+        0.9432
+      ],
+      "brightness": 0.9542,
+      "std": 0.075,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.661
+        },
+        {
+          "#FBFAF6": 0.286
+        },
+        {
+          "#EBEAE7": 0.029
+        },
+        {
+          "#FDF9F7": 0.016
+        }
+      ]
+    },
+    "marker-paper_000019": {
+      "mean_rgb": [
+        0.9644,
+        0.96,
+        0.9465
+      ],
+      "brightness": 0.957,
+      "std": 0.0704,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.688
+        },
+        {
+          "#FBFAF6": 0.266
+        },
+        {
+          "#EEECEA": 0.023
+        },
+        {
+          "#FDF9F8": 0.014
+        }
+      ]
+    },
+    "marker-paper_000020": {
+      "mean_rgb": [
+        0.9615,
+        0.9574,
+        0.9448
+      ],
+      "brightness": 0.9546,
+      "std": 0.0748,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.356
+        },
+        {
+          "#F9F8F4": 0.329
+        },
+        {
+          "#FBFAF6": 0.278
+        },
+        {
+          "#CFCED0": 0.026
+        }
+      ]
+    },
+    "marker-paper_000021": {
+      "mean_rgb": [
+        0.9613,
+        0.9571,
+        0.9451
+      ],
+      "brightness": 0.9545,
+      "std": 0.0784,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.734
+        },
+        {
+          "#FBFAF6": 0.218
+        },
+        {
+          "#EDEBEA": 0.029
+        },
+        {
+          "#FCF9F8": 0.012
+        }
+      ]
+    },
+    "marker-paper_000022": {
+      "mean_rgb": [
+        0.9585,
+        0.9548,
+        0.944
+      ],
+      "brightness": 0.9525,
+      "std": 0.0826,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.385
+        },
+        {
+          "#FAF9F5": 0.37
+        },
+        {
+          "#FBFAF6": 0.206
+        },
+        {
+          "#D0CFD4": 0.03
+        }
+      ]
+    },
+    "marker-paper_000023": {
+      "mean_rgb": [
+        0.9558,
+        0.952,
+        0.9412
+      ],
+      "brightness": 0.9497,
+      "std": 0.0919,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.381
+        },
+        {
+          "#FAF9F5": 0.37
+        },
+        {
+          "#FBFAF6": 0.206
+        },
+        {
+          "#CBCACF": 0.033
+        }
+      ]
+    },
+    "marker-paper_000024": {
+      "mean_rgb": [
+        0.9553,
+        0.945,
+        0.9338
+      ],
+      "brightness": 0.9447,
+      "std": 0.0994,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.407
+        },
+        {
+          "#FAF9F5": 0.358
+        },
+        {
+          "#FBFAF6": 0.177
+        },
+        {
+          "#D4C9CC": 0.045
+        }
+      ]
+    },
+    "marker-paper_000025": {
+      "mean_rgb": [
+        0.9493,
+        0.9394,
+        0.9303
+      ],
+      "brightness": 0.9397,
+      "std": 0.106,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.382
+        },
+        {
+          "#FAF9F5": 0.35
+        },
+        {
+          "#FBFAF6": 0.198
+        },
+        {
+          "#C9BFC5": 0.052
+        }
+      ]
+    },
+    "marker-paper_000026": {
+      "mean_rgb": [
+        0.9455,
+        0.9365,
+        0.9289
+      ],
+      "brightness": 0.937,
+      "std": 0.1086,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.406
+        },
+        {
+          "#FAF9F5": 0.337
+        },
+        {
+          "#FBFAF6": 0.179
+        },
+        {
+          "#CAC2C8": 0.057
+        }
+      ]
+    },
+    "marker-paper_000027": {
+      "mean_rgb": [
+        0.9447,
+        0.9313,
+        0.9236
+      ],
+      "brightness": 0.9332,
+      "std": 0.1149,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.371
+        },
+        {
+          "#FAF9F5": 0.342
+        },
+        {
+          "#FBFAF6": 0.198
+        },
+        {
+          "#C7B8BF": 0.065
+        }
+      ]
+    },
+    "marker-paper_000028": {
+      "mean_rgb": [
+        0.9398,
+        0.9182,
+        0.9109
+      ],
+      "brightness": 0.923,
+      "std": 0.1275,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.425
+        },
+        {
+          "#FAF9F5": 0.317
+        },
+        {
+          "#FBFAF6": 0.147
+        },
+        {
+          "#CDB7BC": 0.085
+        }
+      ]
+    },
+    "marker-paper_000029": {
+      "mean_rgb": [
+        0.9388,
+        0.9122,
+        0.9046
+      ],
+      "brightness": 0.9186,
+      "std": 0.1321,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.416
+        },
+        {
+          "#FAF9F5": 0.314
+        },
+        {
+          "#FBFAF6": 0.149
+        },
+        {
+          "#CEB4B8": 0.094
+        }
+      ]
+    },
+    "marker-paper_000030": {
+      "mean_rgb": [
+        0.9697,
+        0.9655,
+        0.949
+      ],
+      "brightness": 0.9614,
+      "std": 0.0262,
+      "dominant_colors": [
+        {
+          "#F9F8F4": 0.319
+        },
+        {
+          "#FAF9F5": 0.314
+        },
+        {
+          "#FBFAF6": 0.185
+        },
+        {
+          "#E8E7E2": 0.121
+        }
+      ]
+    },
+    "marker-paper_000031": {
+      "mean_rgb": [
+        0.9718,
+        0.9679,
+        0.9526
+      ],
+      "brightness": 0.9641,
+      "std": 0.0559,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.363
+        },
+        {
+          "#FAF9F4": 0.327
+        },
+        {
+          "#FBFAF6": 0.284
+        },
+        {
+          "#F3F2EE": 0.014
+        }
+      ]
+    },
+    "marker-paper_000032": {
+      "mean_rgb": [
+        0.9665,
+        0.9626,
+        0.9475
+      ],
+      "brightness": 0.9589,
+      "std": 0.0703,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.358
+        },
+        {
+          "#FAF9F4": 0.327
+        },
+        {
+          "#FBFAF6": 0.277
+        },
+        {
+          "#EFEEEA": 0.02
+        }
+      ]
+    },
+    "marker-paper_000033": {
+      "mean_rgb": [
+        0.9652,
+        0.9615,
+        0.9467
+      ],
+      "brightness": 0.9578,
+      "std": 0.0722,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.356
+        },
+        {
+          "#FAF9F4": 0.327
+        },
+        {
+          "#FBFAF6": 0.28
+        },
+        {
+          "#EEEDEA": 0.022
+        }
+      ]
+    },
+    "marker-paper_000034": {
+      "mean_rgb": [
+        0.9633,
+        0.9589,
+        0.9442
+      ],
+      "brightness": 0.9555,
+      "std": 0.0758,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.353
+        },
+        {
+          "#F9F8F4": 0.332
+        },
+        {
+          "#FBFAF6": 0.286
+        },
+        {
+          "#D0CECC": 0.024
+        }
+      ]
+    },
+    "marker-paper_000035": {
+      "mean_rgb": [
+        0.9649,
+        0.9604,
+        0.9491
+      ],
+      "brightness": 0.9581,
+      "std": 0.0695,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.582
+        },
+        {
+          "#FBFAF6": 0.367
+        },
+        {
+          "#E8E6E6": 0.028
+        },
+        {
+          "#FDF9F8": 0.015
+        }
+      ]
+    },
+    "marker-paper_000036": {
+      "mean_rgb": [
+        0.9641,
+        0.9542,
+        0.9428
+      ],
+      "brightness": 0.9537,
+      "std": 0.0809,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.564
+        },
+        {
+          "#FBFAF6": 0.37
+        },
+        {
+          "#E6DFDF": 0.037
+        },
+        {
+          "#FDF9F7": 0.018
+        }
+      ]
+    },
+    "marker-paper_000037": {
+      "mean_rgb": [
+        0.9663,
+        0.9585,
+        0.9455
+      ],
+      "brightness": 0.9568,
+      "std": 0.0702,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.619
+        },
+        {
+          "#FBFAF6": 0.327
+        },
+        {
+          "#EBE6E5": 0.03
+        },
+        {
+          "#FDF9F8": 0.014
+        }
+      ]
+    },
+    "marker-paper_000038": {
+      "mean_rgb": [
+        0.96,
+        0.9541,
+        0.9403
+      ],
+      "brightness": 0.9515,
+      "std": 0.0816,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.34
+        },
+        {
+          "#F9F8F4": 0.318
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#CCC6C6": 0.032
+        }
+      ]
+    },
+    "marker-paper_000039": {
+      "mean_rgb": [
+        0.9585,
+        0.9527,
+        0.9392
+      ],
+      "brightness": 0.9501,
+      "std": 0.0836,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.338
+        },
+        {
+          "#F9F8F4": 0.318
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#C9C4C4": 0.033
+        }
+      ]
+    },
+    "marker-paper_000040": {
+      "mean_rgb": [
+        0.9579,
+        0.9521,
+        0.9389
+      ],
+      "brightness": 0.9496,
+      "std": 0.0843,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.337
+        },
+        {
+          "#F9F8F4": 0.318
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#C9C4C4": 0.034
+        }
+      ]
+    },
+    "marker-paper_000041": {
+      "mean_rgb": [
+        0.957,
+        0.9466,
+        0.9332
+      ],
+      "brightness": 0.9456,
+      "std": 0.0938,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.334
+        },
+        {
+          "#F9F8F4": 0.311
+        },
+        {
+          "#FBFAF6": 0.299
+        },
+        {
+          "#CABCBC": 0.043
+        }
+      ]
+    },
+    "marker-paper_000042": {
+      "mean_rgb": [
+        0.9566,
+        0.9442,
+        0.9307
+      ],
+      "brightness": 0.9438,
+      "std": 0.0966,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.33
+        },
+        {
+          "#F9F8F4": 0.308
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#CBBAB9": 0.047
+        }
+      ]
+    },
+    "marker-paper_000043": {
+      "mean_rgb": [
+        0.9557,
+        0.9433,
+        0.9298
+      ],
+      "brightness": 0.9429,
+      "std": 0.0974,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.329
+        },
+        {
+          "#F9F8F4": 0.307
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#CAB9B8": 0.048
+        }
+      ]
+    },
+    "marker-paper_000044": {
+      "mean_rgb": [
+        0.9557,
+        0.9433,
+        0.9298
+      ],
+      "brightness": 0.9429,
+      "std": 0.0974,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.329
+        },
+        {
+          "#F9F8F4": 0.307
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#CAB9B8": 0.048
+        }
+      ]
+    },
+    "marker-paper_000045": {
+      "mean_rgb": [
+        0.9704,
+        0.9611,
+        0.9455
+      ],
+      "brightness": 0.959,
+      "std": 0.0664,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.69
+        },
+        {
+          "#FBFAF6": 0.263
+        },
+        {
+          "#F1ECE8": 0.026
+        },
+        {
+          "#FDF9F7": 0.01
+        }
+      ]
+    },
+    "marker-paper_000046": {
+      "mean_rgb": [
+        0.9705,
+        0.952,
+        0.9359
+      ],
+      "brightness": 0.9528,
+      "std": 0.0827,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.359
+        },
+        {
+          "#F9F8F4": 0.323
+        },
+        {
+          "#FBFAF6": 0.27
+        },
+        {
+          "#E3C1BB": 0.037
+        }
+      ]
+    },
+    "marker-paper_000047": {
+      "mean_rgb": [
+        0.9698,
+        0.9477,
+        0.9314
+      ],
+      "brightness": 0.9496,
+      "std": 0.0887,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.354
+        },
+        {
+          "#F9F8F4": 0.321
+        },
+        {
+          "#FBFAF6": 0.267
+        },
+        {
+          "#E3BCB6": 0.043
+        }
+      ]
+    },
+    "marker-paper_000048": {
+      "mean_rgb": [
+        0.9532,
+        0.9336,
+        0.9199
+      ],
+      "brightness": 0.9356,
+      "std": 0.1055,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.326
+        },
+        {
+          "#FBFAF6": 0.3
+        },
+        {
+          "#F9F8F4": 0.285
+        },
+        {
+          "#CAAEAD": 0.063
+        }
+      ]
+    },
+    "marker-paper_000049": {
+      "mean_rgb": [
+        0.9486,
+        0.9296,
+        0.916
+      ],
+      "brightness": 0.9314,
+      "std": 0.1088,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.32
+        },
+        {
+          "#FBFAF6": 0.297
+        },
+        {
+          "#F9F8F4": 0.285
+        },
+        {
+          "#C7AFAD": 0.07
+        }
+      ]
+    },
+    "marker-paper_000050": {
+      "mean_rgb": [
+        0.9514,
+        0.9324,
+        0.9187
+      ],
+      "brightness": 0.9342,
+      "std": 0.1074,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.328
+        },
+        {
+          "#F9F8F4": 0.303
+        },
+        {
+          "#FBFAF6": 0.277
+        },
+        {
+          "#CBB1B0": 0.064
+        }
+      ]
+    },
+    "marker-paper_000051": {
+      "mean_rgb": [
+        0.9514,
+        0.9324,
+        0.9187
+      ],
+      "brightness": 0.9342,
+      "std": 0.1074,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.328
+        },
+        {
+          "#F9F8F4": 0.303
+        },
+        {
+          "#FBFAF6": 0.277
+        },
+        {
+          "#CBB1B0": 0.064
+        }
+      ]
+    },
+    "marker-paper_000052": {
+      "mean_rgb": [
+        0.9514,
+        0.9324,
+        0.9187
+      ],
+      "brightness": 0.9342,
+      "std": 0.1074,
+      "dominant_colors": [
+        {
+          "#FAF9F5": 0.328
+        },
+        {
+          "#F9F8F4": 0.303
+        },
+        {
+          "#FBFAF6": 0.277
+        },
+        {
+          "#CAB1B0": 0.064
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0239
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0437
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0415
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0443
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0117
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0057
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0027
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0588
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0845
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0041
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0878
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0526
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0105
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0052
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0045
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0029
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0011
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0063
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0028
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0396
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0222
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0197
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.013
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0334
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0414
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0078
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0621
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0053
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.067
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.0171
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0058
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0013
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0033
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0298
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0286
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.0288
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.0346
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0016
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0007
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.0049
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.0019
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.001
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.0
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.0409
+    },
+    {
+      "timestamp_sec": 45.0,
+      "mean_abs_change": 0.0243
+    },
+    {
+      "timestamp_sec": 46.0,
+      "mean_abs_change": 0.0038
+    },
+    {
+      "timestamp_sec": 47.0,
+      "mean_abs_change": 0.0517
+    },
+    {
+      "timestamp_sec": 48.0,
+      "mean_abs_change": 0.0279
+    },
+    {
+      "timestamp_sec": 49.0,
+      "mean_abs_change": 0.0031
+    },
+    {
+      "timestamp_sec": 50.0,
+      "mean_abs_change": 0.0
+    },
+    {
+      "timestamp_sec": 51.0,
+      "mean_abs_change": 0.0
+    }
+  ]
+}

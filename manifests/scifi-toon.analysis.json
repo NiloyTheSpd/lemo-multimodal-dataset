@@ -1,0 +1,1568 @@
+{
+  "stats": {
+    "scifi-toon_000001": {
+      "mean_rgb": [
+        0.5556,
+        0.6105,
+        0.5658
+      ],
+      "brightness": 0.5773,
+      "std": 0.2109,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.491
+        },
+        {
+          "#293732": 0.219
+        },
+        {
+          "#CED3D3": 0.144
+        },
+        {
+          "#989083": 0.143
+        }
+      ]
+    },
+    "scifi-toon_000002": {
+      "mean_rgb": [
+        0.56,
+        0.6151,
+        0.5732
+      ],
+      "brightness": 0.5828,
+      "std": 0.2138,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.488
+        },
+        {
+          "#273530": 0.224
+        },
+        {
+          "#CDD2D3": 0.162
+        },
+        {
+          "#9A9488": 0.122
+        }
+      ]
+    },
+    "scifi-toon_000003": {
+      "mean_rgb": [
+        0.5125,
+        0.5719,
+        0.5278
+      ],
+      "brightness": 0.5374,
+      "std": 0.1944,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.421
+        },
+        {
+          "#707B75": 0.265
+        },
+        {
+          "#373A37": 0.211
+        },
+        {
+          "#E4E0D6": 0.049
+        }
+      ]
+    },
+    "scifi-toon_000004": {
+      "mean_rgb": [
+        0.5201,
+        0.5754,
+        0.5336
+      ],
+      "brightness": 0.543,
+      "std": 0.1926,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.415
+        },
+        {
+          "#717B74": 0.248
+        },
+        {
+          "#373836": 0.213
+        },
+        {
+          "#E6E3DC": 0.059
+        }
+      ]
+    },
+    "scifi-toon_000005": {
+      "mean_rgb": [
+        0.5198,
+        0.5747,
+        0.5334
+      ],
+      "brightness": 0.5426,
+      "std": 0.1928,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.413
+        },
+        {
+          "#717B74": 0.249
+        },
+        {
+          "#373836": 0.213
+        },
+        {
+          "#E5E3DC": 0.06
+        }
+      ]
+    },
+    "scifi-toon_000006": {
+      "mean_rgb": [
+        0.5188,
+        0.5738,
+        0.533
+      ],
+      "brightness": 0.5419,
+      "std": 0.193,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.412
+        },
+        {
+          "#717B74": 0.249
+        },
+        {
+          "#373836": 0.215
+        },
+        {
+          "#E5E3DC": 0.06
+        }
+      ]
+    },
+    "scifi-toon_000007": {
+      "mean_rgb": [
+        0.5175,
+        0.5969,
+        0.5345
+      ],
+      "brightness": 0.5496,
+      "std": 0.2171,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.488
+        },
+        {
+          "#495C50": 0.363
+        },
+        {
+          "#E8D5BA": 0.099
+        },
+        {
+          "#A7C4B0": 0.023
+        }
+      ]
+    },
+    "scifi-toon_000008": {
+      "mean_rgb": [
+        0.5021,
+        0.522,
+        0.4794
+      ],
+      "brightness": 0.5012,
+      "std": 0.2144,
+      "dominant_colors": [
+        {
+          "#B6CCBE": 0.358
+        },
+        {
+          "#2F4B3F": 0.244
+        },
+        {
+          "#8C6654": 0.193
+        },
+        {
+          "#9D9997": 0.11
+        }
+      ]
+    },
+    "scifi-toon_000009": {
+      "mean_rgb": [
+        0.5248,
+        0.6169,
+        0.5568
+      ],
+      "brightness": 0.5662,
+      "std": 0.2089,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.541
+        },
+        {
+          "#496056": 0.329
+        },
+        {
+          "#E8DBC2": 0.059
+        },
+        {
+          "#A7C4B0": 0.033
+        }
+      ]
+    },
+    "scifi-toon_000010": {
+      "mean_rgb": [
+        0.5251,
+        0.6174,
+        0.5572
+      ],
+      "brightness": 0.5666,
+      "std": 0.2085,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.54
+        },
+        {
+          "#4A6056": 0.329
+        },
+        {
+          "#E9DBC3": 0.059
+        },
+        {
+          "#B0C4B3": 0.033
+        }
+      ]
+    },
+    "scifi-toon_000011": {
+      "mean_rgb": [
+        0.4989,
+        0.6258,
+        0.4927
+      ],
+      "brightness": 0.5391,
+      "std": 0.1795,
+      "dominant_colors": [
+        {
+          "#A3C9A7": 0.368
+        },
+        {
+          "#708E71": 0.305
+        },
+        {
+          "#434940": 0.173
+        },
+        {
+          "#DEECC5": 0.072
+        }
+      ]
+    },
+    "scifi-toon_000012": {
+      "mean_rgb": [
+        0.5085,
+        0.6272,
+        0.5058
+      ],
+      "brightness": 0.5471,
+      "std": 0.1775,
+      "dominant_colors": [
+        {
+          "#A3C9A7": 0.384
+        },
+        {
+          "#729173": 0.304
+        },
+        {
+          "#454A41": 0.17
+        },
+        {
+          "#DFEBC9": 0.073
+        }
+      ]
+    },
+    "scifi-toon_000013": {
+      "mean_rgb": [
+        0.52,
+        0.649,
+        0.5119
+      ],
+      "brightness": 0.5603,
+      "std": 0.1705,
+      "dominant_colors": [
+        {
+          "#A1C9A7": 0.452
+        },
+        {
+          "#759372": 0.287
+        },
+        {
+          "#515947": 0.156
+        },
+        {
+          "#C1DEBB": 0.053
+        }
+      ]
+    },
+    "scifi-toon_000014": {
+      "mean_rgb": [
+        0.7048,
+        0.5027,
+        0.5684
+      ],
+      "brightness": 0.592,
+      "std": 0.2457,
+      "dominant_colors": [
+        {
+          "#FA8BC1": 0.367
+        },
+        {
+          "#B62B8C": 0.23
+        },
+        {
+          "#B2DC68": 0.171
+        },
+        {
+          "#55CC9F": 0.11
+        }
+      ]
+    },
+    "scifi-toon_000015": {
+      "mean_rgb": [
+        0.712,
+        0.5114,
+        0.5649
+      ],
+      "brightness": 0.5961,
+      "std": 0.2446,
+      "dominant_colors": [
+        {
+          "#FF8BC3": 0.371
+        },
+        {
+          "#C93C93": 0.244
+        },
+        {
+          "#B5DD6D": 0.176
+        },
+        {
+          "#56CE96": 0.097
+        }
+      ]
+    },
+    "scifi-toon_000016": {
+      "mean_rgb": [
+        0.7081,
+        0.5513,
+        0.5861
+      ],
+      "brightness": 0.6152,
+      "std": 0.2449,
+      "dominant_colors": [
+        {
+          "#FE9BCA": 0.231
+        },
+        {
+          "#8C2A6B": 0.22
+        },
+        {
+          "#EB78B2": 0.213
+        },
+        {
+          "#78E187": 0.176
+        }
+      ]
+    },
+    "scifi-toon_000017": {
+      "mean_rgb": [
+        0.7076,
+        0.5515,
+        0.5862
+      ],
+      "brightness": 0.6151,
+      "std": 0.2456,
+      "dominant_colors": [
+        {
+          "#FE9BCA": 0.234
+        },
+        {
+          "#8B296A": 0.22
+        },
+        {
+          "#EB78B2": 0.211
+        },
+        {
+          "#77E188": 0.173
+        }
+      ]
+    },
+    "scifi-toon_000018": {
+      "mean_rgb": [
+        0.7101,
+        0.5476,
+        0.5872
+      ],
+      "brightness": 0.615,
+      "std": 0.2452,
+      "dominant_colors": [
+        {
+          "#6CD383": 0.271
+        },
+        {
+          "#FF7ABB": 0.229
+        },
+        {
+          "#8E2A6D": 0.223
+        },
+        {
+          "#FE9BCA": 0.192
+        }
+      ]
+    },
+    "scifi-toon_000019": {
+      "mean_rgb": [
+        0.8492,
+        0.6613,
+        0.7973
+      ],
+      "brightness": 0.7693,
+      "std": 0.1959,
+      "dominant_colors": [
+        {
+          "#FE9BCA": 0.555
+        },
+        {
+          "#8BE6DA": 0.23
+        },
+        {
+          "#FF9BCC": 0.163
+        },
+        {
+          "#DE71B7": 0.03
+        }
+      ]
+    },
+    "scifi-toon_000020": {
+      "mean_rgb": [
+        0.7637,
+        0.5159,
+        0.5675
+      ],
+      "brightness": 0.6157,
+      "std": 0.2529,
+      "dominant_colors": [
+        {
+          "#FE9ECB": 0.341
+        },
+        {
+          "#B62C8C": 0.212
+        },
+        {
+          "#A2D35E": 0.18
+        },
+        {
+          "#F974AD": 0.144
+        }
+      ]
+    },
+    "scifi-toon_000021": {
+      "mean_rgb": [
+        0.744,
+        0.5301,
+        0.5492
+      ],
+      "brightness": 0.6078,
+      "std": 0.2522,
+      "dominant_colors": [
+        {
+          "#FCA3C9": 0.323
+        },
+        {
+          "#B62C8C": 0.205
+        },
+        {
+          "#97D557": 0.202
+        },
+        {
+          "#F974AB": 0.143
+        }
+      ]
+    },
+    "scifi-toon_000022": {
+      "mean_rgb": [
+        0.5621,
+        0.5523,
+        0.402
+      ],
+      "brightness": 0.5055,
+      "std": 0.2781,
+      "dominant_colors": [
+        {
+          "#2F716E": 0.361
+        },
+        {
+          "#FFA451": 0.228
+        },
+        {
+          "#FEBF6F": 0.2
+        },
+        {
+          "#263237": 0.109
+        }
+      ]
+    },
+    "scifi-toon_000023": {
+      "mean_rgb": [
+        0.6008,
+        0.558,
+        0.4048
+      ],
+      "brightness": 0.5212,
+      "std": 0.2815,
+      "dominant_colors": [
+        {
+          "#135E61": 0.27
+        },
+        {
+          "#FEBD6C": 0.251
+        },
+        {
+          "#FFA551": 0.235
+        },
+        {
+          "#4A867C": 0.095
+        }
+      ]
+    },
+    "scifi-toon_000024": {
+      "mean_rgb": [
+        0.4588,
+        0.5641,
+        0.4848
+      ],
+      "brightness": 0.5026,
+      "std": 0.2801,
+      "dominant_colors": [
+        {
+          "#FCC98F": 0.39
+        },
+        {
+          "#135E61": 0.272
+        },
+        {
+          "#4CA8A4": 0.195
+        },
+        {
+          "#115F61": 0.07
+        }
+      ]
+    },
+    "scifi-toon_000025": {
+      "mean_rgb": [
+        0.4427,
+        0.5348,
+        0.4459
+      ],
+      "brightness": 0.4745,
+      "std": 0.265,
+      "dominant_colors": [
+        {
+          "#FEBE6F": 0.339
+        },
+        {
+          "#135E61": 0.246
+        },
+        {
+          "#41A39D": 0.223
+        },
+        {
+          "#115F61": 0.098
+        }
+      ]
+    },
+    "scifi-toon_000026": {
+      "mean_rgb": [
+        0.442,
+        0.5349,
+        0.446
+      ],
+      "brightness": 0.4743,
+      "std": 0.2648,
+      "dominant_colors": [
+        {
+          "#FEBE6F": 0.338
+        },
+        {
+          "#135E61": 0.247
+        },
+        {
+          "#41A39D": 0.223
+        },
+        {
+          "#115F61": 0.098
+        }
+      ]
+    },
+    "scifi-toon_000027": {
+      "mean_rgb": [
+        0.4425,
+        0.5347,
+        0.4459
+      ],
+      "brightness": 0.4744,
+      "std": 0.2648,
+      "dominant_colors": [
+        {
+          "#FEBE6F": 0.338
+        },
+        {
+          "#135E61": 0.247
+        },
+        {
+          "#41A39D": 0.223
+        },
+        {
+          "#115F61": 0.098
+        }
+      ]
+    },
+    "scifi-toon_000028": {
+      "mean_rgb": [
+        0.7948,
+        0.6711,
+        0.4323
+      ],
+      "brightness": 0.6327,
+      "std": 0.2585,
+      "dominant_colors": [
+        {
+          "#FEB862": 0.528
+        },
+        {
+          "#7F9475": 0.238
+        },
+        {
+          "#FEB860": 0.13
+        },
+        {
+          "#F3CBA3": 0.082
+        }
+      ]
+    },
+    "scifi-toon_000029": {
+      "mean_rgb": [
+        0.4562,
+        0.89,
+        0.3484
+      ],
+      "brightness": 0.5648,
+      "std": 0.2977,
+      "dominant_colors": [
+        {
+          "#6EF34C": 0.468
+        },
+        {
+          "#3EB840": 0.265
+        },
+        {
+          "#D2FE99": 0.22
+        },
+        {
+          "#6EF34A": 0.017
+        }
+      ]
+    },
+    "scifi-toon_000030": {
+      "mean_rgb": [
+        0.4606,
+        0.8759,
+        0.3634
+      ],
+      "brightness": 0.5667,
+      "std": 0.2815,
+      "dominant_colors": [
+        {
+          "#6EF34C": 0.411
+        },
+        {
+          "#4BB654": 0.326
+        },
+        {
+          "#CAFE89": 0.22
+        },
+        {
+          "#6BF44E": 0.017
+        }
+      ]
+    },
+    "scifi-toon_000031": {
+      "mean_rgb": [
+        0.4738,
+        0.8739,
+        0.3479
+      ],
+      "brightness": 0.5652,
+      "std": 0.289,
+      "dominant_colors": [
+        {
+          "#6EF34C": 0.405
+        },
+        {
+          "#4BAF48": 0.281
+        },
+        {
+          "#C8FE83": 0.267
+        },
+        {
+          "#6EF34A": 0.019
+        }
+      ]
+    },
+    "scifi-toon_000032": {
+      "mean_rgb": [
+        0.5,
+        0.9295,
+        0.3617
+      ],
+      "brightness": 0.5971,
+      "std": 0.2959,
+      "dominant_colors": [
+        {
+          "#6EF34C": 0.495
+        },
+        {
+          "#CCFF8A": 0.296
+        },
+        {
+          "#36C33F": 0.166
+        },
+        {
+          "#6EF34A": 0.017
+        }
+      ]
+    },
+    "scifi-toon_000033": {
+      "mean_rgb": [
+        0.7182,
+        0.6467,
+        0.54
+      ],
+      "brightness": 0.635,
+      "std": 0.2358,
+      "dominant_colors": [
+        {
+          "#F1E3C6": 0.414
+        },
+        {
+          "#A5825B": 0.356
+        },
+        {
+          "#3B3534": 0.152
+        },
+        {
+          "#F3C6A5": 0.027
+        }
+      ]
+    },
+    "scifi-toon_000034": {
+      "mean_rgb": [
+        0.7174,
+        0.6466,
+        0.5396
+      ],
+      "brightness": 0.6346,
+      "std": 0.2358,
+      "dominant_colors": [
+        {
+          "#F1E3C6": 0.414
+        },
+        {
+          "#A5825B": 0.356
+        },
+        {
+          "#3B3534": 0.153
+        },
+        {
+          "#F3C7A5": 0.028
+        }
+      ]
+    },
+    "scifi-toon_000035": {
+      "mean_rgb": [
+        0.6952,
+        0.6442,
+        0.5506
+      ],
+      "brightness": 0.63,
+      "std": 0.2515,
+      "dominant_colors": [
+        {
+          "#F1E3C6": 0.379
+        },
+        {
+          "#908360": 0.307
+        },
+        {
+          "#433836": 0.163
+        },
+        {
+          "#DED5C6": 0.056
+        }
+      ]
+    },
+    "scifi-toon_000036": {
+      "mean_rgb": [
+        0.6953,
+        0.6443,
+        0.5505
+      ],
+      "brightness": 0.63,
+      "std": 0.2511,
+      "dominant_colors": [
+        {
+          "#F1E3C6": 0.379
+        },
+        {
+          "#908360": 0.307
+        },
+        {
+          "#433836": 0.164
+        },
+        {
+          "#F5F0E3": 0.055
+        }
+      ]
+    },
+    "scifi-toon_000037": {
+      "mean_rgb": [
+        0.5161,
+        0.6347,
+        0.5158
+      ],
+      "brightness": 0.5555,
+      "std": 0.1664,
+      "dominant_colors": [
+        {
+          "#A2C9A7": 0.441
+        },
+        {
+          "#729175": 0.327
+        },
+        {
+          "#4F5648": 0.141
+        },
+        {
+          "#D3E7C8": 0.055
+        }
+      ]
+    },
+    "scifi-toon_000038": {
+      "mean_rgb": [
+        0.5247,
+        0.5912,
+        0.5461
+      ],
+      "brightness": 0.554,
+      "std": 0.176,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.457
+        },
+        {
+          "#77847D": 0.3
+        },
+        {
+          "#454743": 0.164
+        },
+        {
+          "#DCDCD5": 0.05
+        }
+      ]
+    },
+    "scifi-toon_000039": {
+      "mean_rgb": [
+        0.5225,
+        0.6194,
+        0.5545
+      ],
+      "brightness": 0.5654,
+      "std": 0.2136,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.552
+        },
+        {
+          "#415C51": 0.329
+        },
+        {
+          "#EAD5B6": 0.073
+        },
+        {
+          "#B6C4B1": 0.02
+        }
+      ]
+    },
+    "scifi-toon_000040": {
+      "mean_rgb": [
+        0.521,
+        0.6146,
+        0.5502
+      ],
+      "brightness": 0.5619,
+      "std": 0.2146,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.54
+        },
+        {
+          "#425B50": 0.335
+        },
+        {
+          "#EBD6B9": 0.074
+        },
+        {
+          "#B5C4B1": 0.024
+        }
+      ]
+    },
+    "scifi-toon_000041": {
+      "mean_rgb": [
+        0.5215,
+        0.6148,
+        0.5503
+      ],
+      "brightness": 0.5622,
+      "std": 0.2144,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.54
+        },
+        {
+          "#425C50": 0.334
+        },
+        {
+          "#EBD7B9": 0.074
+        },
+        {
+          "#B4C4B2": 0.024
+        }
+      ]
+    },
+    "scifi-toon_000042": {
+      "mean_rgb": [
+        0.4276,
+        0.5723,
+        0.5139
+      ],
+      "brightness": 0.5046,
+      "std": 0.2205,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.35
+        },
+        {
+          "#3B6455": 0.285
+        },
+        {
+          "#2F9F8F": 0.174
+        },
+        {
+          "#CCAEA9": 0.076
+        }
+      ]
+    },
+    "scifi-toon_000043": {
+      "mean_rgb": [
+        0.4944,
+        0.5092,
+        0.4701
+      ],
+      "brightness": 0.4912,
+      "std": 0.2237,
+      "dominant_colors": [
+        {
+          "#BACFC1": 0.329
+        },
+        {
+          "#2F4B3F": 0.227
+        },
+        {
+          "#826454": 0.203
+        },
+        {
+          "#9D9591": 0.123
+        }
+      ]
+    },
+    "scifi-toon_000044": {
+      "mean_rgb": [
+        0.4955,
+        0.5094,
+        0.4714
+      ],
+      "brightness": 0.4921,
+      "std": 0.2248,
+      "dominant_colors": [
+        {
+          "#BACFC2": 0.328
+        },
+        {
+          "#2F4B3F": 0.223
+        },
+        {
+          "#806454": 0.205
+        },
+        {
+          "#9D9593": 0.126
+        }
+      ]
+    },
+    "scifi-toon_000045": {
+      "mean_rgb": [
+        0.4955,
+        0.5913,
+        0.5287
+      ],
+      "brightness": 0.5385,
+      "std": 0.2221,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.487
+        },
+        {
+          "#2C2F2F": 0.317
+        },
+        {
+          "#466658": 0.079
+        },
+        {
+          "#E0D5BB": 0.076
+        }
+      ]
+    },
+    "scifi-toon_000046": {
+      "mean_rgb": [
+        0.4845,
+        0.5739,
+        0.5112
+      ],
+      "brightness": 0.5232,
+      "std": 0.2251,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.448
+        },
+        {
+          "#2D302F": 0.346
+        },
+        {
+          "#DFD3B7": 0.111
+        },
+        {
+          "#278A7D": 0.061
+        }
+      ]
+    },
+    "scifi-toon_000047": {
+      "mean_rgb": [
+        0.5508,
+        0.6325,
+        0.566
+      ],
+      "brightness": 0.5831,
+      "std": 0.2105,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.532
+        },
+        {
+          "#4C6357": 0.306
+        },
+        {
+          "#E2D1B5": 0.131
+        },
+        {
+          "#BBC4B2": 0.015
+        }
+      ]
+    },
+    "scifi-toon_000048": {
+      "mean_rgb": [
+        0.5592,
+        0.6356,
+        0.5675
+      ],
+      "brightness": 0.5874,
+      "std": 0.2095,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.52
+        },
+        {
+          "#4E6357": 0.301
+        },
+        {
+          "#DFD0B5": 0.116
+        },
+        {
+          "#C2C4B0": 0.046
+        }
+      ]
+    },
+    "scifi-toon_000049": {
+      "mean_rgb": [
+        0.4314,
+        0.5695,
+        0.5098
+      ],
+      "brightness": 0.5036,
+      "std": 0.2202,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.352
+        },
+        {
+          "#3C6354": 0.285
+        },
+        {
+          "#309F90": 0.167
+        },
+        {
+          "#CDAEA7": 0.081
+        }
+      ]
+    },
+    "scifi-toon_000050": {
+      "mean_rgb": [
+        0.5169,
+        0.5799,
+        0.5372
+      ],
+      "brightness": 0.5446,
+      "std": 0.1888,
+      "dominant_colors": [
+        {
+          "#A7C4B2": 0.431
+        },
+        {
+          "#6F7B75": 0.274
+        },
+        {
+          "#373938": 0.19
+        },
+        {
+          "#E5E2D6": 0.045
+        }
+      ]
+    },
+    "scifi-toon_000051": {
+      "mean_rgb": [
+        0.5008,
+        0.6227,
+        0.4979
+      ],
+      "brightness": 0.5405,
+      "std": 0.1891,
+      "dominant_colors": [
+        {
+          "#A5C8A9": 0.396
+        },
+        {
+          "#768976": 0.273
+        },
+        {
+          "#38463A": 0.191
+        },
+        {
+          "#D7EBC4": 0.06
+        }
+      ]
+    },
+    "scifi-toon_000052": {
+      "mean_rgb": [
+        0.5012,
+        0.6226,
+        0.4985
+      ],
+      "brightness": 0.5408,
+      "std": 0.1896,
+      "dominant_colors": [
+        {
+          "#A5C8A9": 0.38
+        },
+        {
+          "#758B75": 0.258
+        },
+        {
+          "#374539": 0.194
+        },
+        {
+          "#CEE8C0": 0.065
+        }
+      ]
+    },
+    "scifi-toon_000053": {
+      "mean_rgb": [
+        0.5009,
+        0.6229,
+        0.4988
+      ],
+      "brightness": 0.5409,
+      "std": 0.1892,
+      "dominant_colors": [
+        {
+          "#A5C8A9": 0.381
+        },
+        {
+          "#758B75": 0.258
+        },
+        {
+          "#374539": 0.194
+        },
+        {
+          "#CEE8C0": 0.065
+        }
+      ]
+    },
+    "scifi-toon_000054": {
+      "mean_rgb": [
+        0.2222,
+        0.2548,
+        0.2671
+      ],
+      "brightness": 0.248,
+      "std": 0.1553,
+      "dominant_colors": [
+        {
+          "#231338": 0.325
+        },
+        {
+          "#5D8C5C": 0.263
+        },
+        {
+          "#302E3E": 0.22
+        },
+        {
+          "#2B1C39": 0.144
+        }
+      ]
+    },
+    "scifi-toon_000055": {
+      "mean_rgb": [
+        0.2307,
+        0.2543,
+        0.2729
+      ],
+      "brightness": 0.2526,
+      "std": 0.1597,
+      "dominant_colors": [
+        {
+          "#312E3E": 0.353
+        },
+        {
+          "#231338": 0.346
+        },
+        {
+          "#689364": 0.229
+        },
+        {
+          "#1B1624": 0.05
+        }
+      ]
+    },
+    "scifi-toon_000056": {
+      "mean_rgb": [
+        0.2302,
+        0.2523,
+        0.2725
+      ],
+      "brightness": 0.2517,
+      "std": 0.1592,
+      "dominant_colors": [
+        {
+          "#312E3E": 0.353
+        },
+        {
+          "#231338": 0.351
+        },
+        {
+          "#689365": 0.226
+        },
+        {
+          "#1A1624": 0.049
+        }
+      ]
+    },
+    "scifi-toon_000057": {
+      "mean_rgb": [
+        0.2295,
+        0.2518,
+        0.2722
+      ],
+      "brightness": 0.2512,
+      "std": 0.1589,
+      "dominant_colors": [
+        {
+          "#231338": 0.35
+        },
+        {
+          "#679264": 0.245
+        },
+        {
+          "#312E3E": 0.21
+        },
+        {
+          "#2A1B37": 0.14
+        }
+      ]
+    },
+    "scifi-toon_000058": {
+      "mean_rgb": [
+        0.2277,
+        0.2511,
+        0.2719
+      ],
+      "brightness": 0.2503,
+      "std": 0.1583,
+      "dominant_colors": [
+        {
+          "#231338": 0.351
+        },
+        {
+          "#669264": 0.245
+        },
+        {
+          "#302E3E": 0.208
+        },
+        {
+          "#2A1B37": 0.141
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0546
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.2073
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0313
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0126
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0122
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.18
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.2347
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.2434
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0013
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.1857
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0433
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0575
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.1347
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0461
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0898
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0079
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0124
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.1611
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.1646
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0311
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.1335
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0286
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.1634
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.1232
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0068
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0035
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.2137
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.1442
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.1192
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.1175
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0944
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.2366
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0038
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.1834
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0041
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.2016
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.0507
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.1862
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0074
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.0072
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.2514
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.2447
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.0146
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.2561
+    },
+    {
+      "timestamp_sec": 45.0,
+      "mean_abs_change": 0.0621
+    },
+    {
+      "timestamp_sec": 46.0,
+      "mean_abs_change": 0.1354
+    },
+    {
+      "timestamp_sec": 47.0,
+      "mean_abs_change": 0.0375
+    },
+    {
+      "timestamp_sec": 48.0,
+      "mean_abs_change": 0.2289
+    },
+    {
+      "timestamp_sec": 49.0,
+      "mean_abs_change": 0.2148
+    },
+    {
+      "timestamp_sec": 50.0,
+      "mean_abs_change": 0.0289
+    },
+    {
+      "timestamp_sec": 51.0,
+      "mean_abs_change": 0.0086
+    },
+    {
+      "timestamp_sec": 52.0,
+      "mean_abs_change": 0.0089
+    },
+    {
+      "timestamp_sec": 53.0,
+      "mean_abs_change": 0.3617
+    },
+    {
+      "timestamp_sec": 54.0,
+      "mean_abs_change": 0.0269
+    },
+    {
+      "timestamp_sec": 55.0,
+      "mean_abs_change": 0.0195
+    },
+    {
+      "timestamp_sec": 56.0,
+      "mean_abs_change": 0.0173
+    },
+    {
+      "timestamp_sec": 57.0,
+      "mean_abs_change": 0.019
+    }
+  ]
+}

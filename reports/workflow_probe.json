@@ -1,0 +1,19 @@
+{
+  "static": {
+    "A_gguf_packed_text": true,
+    "A_vision_attached": null,
+    "B_safetensors_vision": true,
+    "C_hybrid": "only if A trains LM AND mapping audit passes (see probe output)",
+    "bf16_needed_for": [
+      "B: vision tower + merger training (weights exist only in safetensors/mmproj)",
+      "B: merged standalone HF checkpoint (deliverable #1)",
+      "export --mmproj from merged checkpoint"
+    ],
+    "bf16_not_needed_for": [
+      "A: text-only LM LoRA stage (dequantized Q8_0 master weights; no precision recovery claimed)",
+      "quantization (llama-quantize works from BF16 GGUF master produced by converter)"
+    ],
+    "recommendation": "B primary (multimodal requirement). A only as an optional text pre-stage. C only with proven tensor mapping \u2014 otherwise rejected."
+  },
+  "load_test": null
+}

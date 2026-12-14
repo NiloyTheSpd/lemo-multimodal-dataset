@@ -1,0 +1,6 @@
+browser:
+  enabled: true
+  timeout_sec: 45
+determinism_times: [5.0, 2.0, 5.0]
+browser_validate_original_pilot_only: true
+browser_validate_synthetic_sample_per_style: 1

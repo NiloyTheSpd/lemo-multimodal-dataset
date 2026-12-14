@@ -1,0 +1,1190 @@
+{
+  "stats": {
+    "swiss-motion_000001": {
+      "mean_rgb": [
+        0.9174,
+        0.9115,
+        0.896
+      ],
+      "brightness": 0.9083,
+      "std": 0.0151,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.987
+        },
+        {
+          "#EBE9E4": 0.005
+        },
+        {
+          "#E9EAE6": 0.003
+        },
+        {
+          "#E08C8F": 0.003
+        }
+      ]
+    },
+    "swiss-motion_000002": {
+      "mean_rgb": [
+        0.9019,
+        0.8959,
+        0.8783
+      ],
+      "brightness": 0.892,
+      "std": 0.0217,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.5
+        },
+        {
+          "#EAE9E5": 0.474
+        },
+        {
+          "#EBEAE6": 0.02
+        },
+        {
+          "#DFA2A2": 0.003
+        }
+      ]
+    },
+    "swiss-motion_000003": {
+      "mean_rgb": [
+        0.8842,
+        0.8782,
+        0.8597
+      ],
+      "brightness": 0.874,
+      "std": 0.0663,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.72
+        },
+        {
+          "#E9E8E4": 0.235
+        },
+        {
+          "#E2E1DD": 0.022
+        },
+        {
+          "#887372": 0.015
+        }
+      ]
+    },
+    "swiss-motion_000004": {
+      "mean_rgb": [
+        0.9118,
+        0.9079,
+        0.896
+      ],
+      "brightness": 0.9052,
+      "std": 0.1116,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.441
+        },
+        {
+          "#FFFFFF": 0.337
+        },
+        {
+          "#EAE9E6": 0.186
+        },
+        {
+          "#655B59": 0.025
+        }
+      ]
+    },
+    "swiss-motion_000005": {
+      "mean_rgb": [
+        0.8745,
+        0.8721,
+        0.8612
+      ],
+      "brightness": 0.8692,
+      "std": 0.2164,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.397
+        },
+        {
+          "#FFFFFF": 0.342
+        },
+        {
+          "#EAE9E6": 0.179
+        },
+        {
+          "#2B2B2A": 0.069
+        }
+      ]
+    },
+    "swiss-motion_000006": {
+      "mean_rgb": [
+        0.867,
+        0.8646,
+        0.8539
+      ],
+      "brightness": 0.8618,
+      "std": 0.2246,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.386
+        },
+        {
+          "#FFFFFF": 0.34
+        },
+        {
+          "#EBEAE6": 0.178
+        },
+        {
+          "#2E2D2D": 0.078
+        }
+      ]
+    },
+    "swiss-motion_000007": {
+      "mean_rgb": [
+        0.8657,
+        0.8633,
+        0.8526
+      ],
+      "brightness": 0.8605,
+      "std": 0.225,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.397
+        },
+        {
+          "#FFFFFF": 0.336
+        },
+        {
+          "#EBEAE7": 0.177
+        },
+        {
+          "#313130": 0.079
+        }
+      ]
+    },
+    "swiss-motion_000008": {
+      "mean_rgb": [
+        0.8647,
+        0.8623,
+        0.8516
+      ],
+      "brightness": 0.8595,
+      "std": 0.2244,
+      "dominant_colors": [
+        {
+          "#E2E1DC": 0.401
+        },
+        {
+          "#FFFFFF": 0.332
+        },
+        {
+          "#ECEBE8": 0.177
+        },
+        {
+          "#383736": 0.079
+        }
+      ]
+    },
+    "swiss-motion_000009": {
+      "mean_rgb": [
+        0.8488,
+        0.8465,
+        0.8376
+      ],
+      "brightness": 0.8443,
+      "std": 0.251,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.54
+        },
+        {
+          "#FEFEFE": 0.312
+        },
+        {
+          "#383838": 0.11
+        },
+        {
+          "#EAE9E4": 0.019
+        }
+      ]
+    },
+    "swiss-motion_000010": {
+      "mean_rgb": [
+        0.8327,
+        0.8304,
+        0.8216
+      ],
+      "brightness": 0.8283,
+      "std": 0.2568,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.528
+        },
+        {
+          "#FEFEFE": 0.301
+        },
+        {
+          "#383838": 0.128
+        },
+        {
+          "#EAE9E4": 0.023
+        }
+      ]
+    },
+    "swiss-motion_000011": {
+      "mean_rgb": [
+        0.8254,
+        0.8232,
+        0.8144
+      ],
+      "brightness": 0.821,
+      "std": 0.2625,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.521
+        },
+        {
+          "#FEFEFE": 0.297
+        },
+        {
+          "#383737": 0.136
+        },
+        {
+          "#EAE9E4": 0.024
+        }
+      ]
+    },
+    "swiss-motion_000012": {
+      "mean_rgb": [
+        0.8254,
+        0.8231,
+        0.8144
+      ],
+      "brightness": 0.821,
+      "std": 0.2625,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.521
+        },
+        {
+          "#FEFEFE": 0.297
+        },
+        {
+          "#383737": 0.136
+        },
+        {
+          "#EAE9E4": 0.024
+        }
+      ]
+    },
+    "swiss-motion_000013": {
+      "mean_rgb": [
+        0.8385,
+        0.8362,
+        0.8272
+      ],
+      "brightness": 0.834,
+      "std": 0.2511,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.546
+        },
+        {
+          "#FEFEFE": 0.297
+        },
+        {
+          "#363535": 0.121
+        },
+        {
+          "#EAE9E4": 0.02
+        }
+      ]
+    },
+    "swiss-motion_000014": {
+      "mean_rgb": [
+        0.837,
+        0.8347,
+        0.8259
+      ],
+      "brightness": 0.8325,
+      "std": 0.2551,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.532
+        },
+        {
+          "#FEFEFE": 0.303
+        },
+        {
+          "#383838": 0.123
+        },
+        {
+          "#EAE9E4": 0.023
+        }
+      ]
+    },
+    "swiss-motion_000015": {
+      "mean_rgb": [
+        0.8419,
+        0.8396,
+        0.8308
+      ],
+      "brightness": 0.8374,
+      "std": 0.2547,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.532
+        },
+        {
+          "#FEFEFE": 0.309
+        },
+        {
+          "#393938": 0.118
+        },
+        {
+          "#EAE9E4": 0.022
+        }
+      ]
+    },
+    "swiss-motion_000016": {
+      "mean_rgb": [
+        0.8487,
+        0.8465,
+        0.8376
+      ],
+      "brightness": 0.8443,
+      "std": 0.253,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.532
+        },
+        {
+          "#FEFEFE": 0.316
+        },
+        {
+          "#3B3B3A": 0.111
+        },
+        {
+          "#EAE9E4": 0.022
+        }
+      ]
+    },
+    "swiss-motion_000017": {
+      "mean_rgb": [
+        0.8555,
+        0.8532,
+        0.8439
+      ],
+      "brightness": 0.8509,
+      "std": 0.2434,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.552
+        },
+        {
+          "#FEFEFE": 0.304
+        },
+        {
+          "#464545": 0.1
+        },
+        {
+          "#EAE9E4": 0.031
+        }
+      ]
+    },
+    "swiss-motion_000018": {
+      "mean_rgb": [
+        0.8491,
+        0.8467,
+        0.8372
+      ],
+      "brightness": 0.8443,
+      "std": 0.2453,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.545
+        },
+        {
+          "#FEFEFE": 0.289
+        },
+        {
+          "#555453": 0.104
+        },
+        {
+          "#EAE9E4": 0.048
+        }
+      ]
+    },
+    "swiss-motion_000019": {
+      "mean_rgb": [
+        0.8402,
+        0.8378,
+        0.8284
+      ],
+      "brightness": 0.8355,
+      "std": 0.2514,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.536
+        },
+        {
+          "#FEFEFE": 0.285
+        },
+        {
+          "#525150": 0.115
+        },
+        {
+          "#EAE9E4": 0.048
+        }
+      ]
+    },
+    "swiss-motion_000020": {
+      "mean_rgb": [
+        0.8302,
+        0.8278,
+        0.8186
+      ],
+      "brightness": 0.8256,
+      "std": 0.259,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.532
+        },
+        {
+          "#FEFEFE": 0.277
+        },
+        {
+          "#4B4B4A": 0.126
+        },
+        {
+          "#EAE9E4": 0.047
+        }
+      ]
+    },
+    "swiss-motion_000021": {
+      "mean_rgb": [
+        0.8319,
+        0.8186,
+        0.8099
+      ],
+      "brightness": 0.8201,
+      "std": 0.2682,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.546
+        },
+        {
+          "#FEFEFE": 0.271
+        },
+        {
+          "#4B3B3B": 0.136
+        },
+        {
+          "#EAE9E4": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000022": {
+      "mean_rgb": [
+        0.8283,
+        0.815,
+        0.8064
+      ],
+      "brightness": 0.8166,
+      "std": 0.269,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.536
+        },
+        {
+          "#FEFEFE": 0.272
+        },
+        {
+          "#4C3C3C": 0.141
+        },
+        {
+          "#EAE9E4": 0.035
+        }
+      ]
+    },
+    "swiss-motion_000023": {
+      "mean_rgb": [
+        0.8239,
+        0.8106,
+        0.802
+      ],
+      "brightness": 0.8122,
+      "std": 0.2782,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.534
+        },
+        {
+          "#FEFEFE": 0.272
+        },
+        {
+          "#483939": 0.146
+        },
+        {
+          "#EAE9E4": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000024": {
+      "mean_rgb": [
+        0.8171,
+        0.8039,
+        0.7954
+      ],
+      "brightness": 0.8055,
+      "std": 0.2821,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.521
+        },
+        {
+          "#FEFEFE": 0.272
+        },
+        {
+          "#473838": 0.154
+        },
+        {
+          "#EAE9E4": 0.036
+        }
+      ]
+    },
+    "swiss-motion_000025": {
+      "mean_rgb": [
+        0.9043,
+        0.8907,
+        0.8806
+      ],
+      "brightness": 0.8919,
+      "std": 0.1507,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.613
+        },
+        {
+          "#FDFDFC": 0.266
+        },
+        {
+          "#EAE9E4": 0.052
+        },
+        {
+          "#987E7D": 0.05
+        }
+      ]
+    },
+    "swiss-motion_000026": {
+      "mean_rgb": [
+        0.9037,
+        0.8736,
+        0.8644
+      ],
+      "brightness": 0.8806,
+      "std": 0.1728,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.607
+        },
+        {
+          "#FDFCFC": 0.25
+        },
+        {
+          "#A56D6E": 0.068
+        },
+        {
+          "#EAE9E4": 0.052
+        }
+      ]
+    },
+    "swiss-motion_000027": {
+      "mean_rgb": [
+        0.8955,
+        0.8592,
+        0.8504
+      ],
+      "brightness": 0.8683,
+      "std": 0.1981,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.606
+        },
+        {
+          "#FCFCFC": 0.237
+        },
+        {
+          "#9E6062": 0.084
+        },
+        {
+          "#EAE9E4": 0.049
+        }
+      ]
+    },
+    "swiss-motion_000028": {
+      "mean_rgb": [
+        0.8866,
+        0.8503,
+        0.8414
+      ],
+      "brightness": 0.8594,
+      "std": 0.2097,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.614
+        },
+        {
+          "#FCFCFC": 0.223
+        },
+        {
+          "#965B5D": 0.092
+        },
+        {
+          "#EAE9E4": 0.051
+        }
+      ]
+    },
+    "swiss-motion_000029": {
+      "mean_rgb": [
+        0.8884,
+        0.8529,
+        0.8439
+      ],
+      "brightness": 0.8617,
+      "std": 0.2096,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.645
+        },
+        {
+          "#FFFEFE": 0.23
+        },
+        {
+          "#833C3F": 0.091
+        },
+        {
+          "#EAE9E4": 0.025
+        }
+      ]
+    },
+    "swiss-motion_000030": {
+      "mean_rgb": [
+        0.887,
+        0.8496,
+        0.841
+      ],
+      "brightness": 0.8592,
+      "std": 0.2156,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.63
+        },
+        {
+          "#FFFEFE": 0.241
+        },
+        {
+          "#843C3F": 0.095
+        },
+        {
+          "#EAE9E4": 0.027
+        }
+      ]
+    },
+    "swiss-motion_000031": {
+      "mean_rgb": [
+        0.8655,
+        0.8046,
+        0.801
+      ],
+      "brightness": 0.8237,
+      "std": 0.2824,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.429
+        },
+        {
+          "#FFFFFF": 0.371
+        },
+        {
+          "#8A4749": 0.161
+        },
+        {
+          "#FEFEFE": 0.023
+        }
+      ]
+    },
+    "swiss-motion_000032": {
+      "mean_rgb": [
+        0.8641,
+        0.8033,
+        0.7997
+      ],
+      "brightness": 0.8224,
+      "std": 0.2822,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.432
+        },
+        {
+          "#FFFFFF": 0.35
+        },
+        {
+          "#8B494C": 0.162
+        },
+        {
+          "#FEFEFE": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000033": {
+      "mean_rgb": [
+        0.8751,
+        0.8005,
+        0.7976
+      ],
+      "brightness": 0.8244,
+      "std": 0.278,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.432
+        },
+        {
+          "#FFFFFF": 0.344
+        },
+        {
+          "#99494C": 0.164
+        },
+        {
+          "#FEFEFE": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000034": {
+      "mean_rgb": [
+        0.8659,
+        0.801,
+        0.7976
+      ],
+      "brightness": 0.8215,
+      "std": 0.2815,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.432
+        },
+        {
+          "#FFFFFF": 0.351
+        },
+        {
+          "#8E494C": 0.164
+        },
+        {
+          "#FEFEFE": 0.03
+        }
+      ]
+    },
+    "swiss-motion_000035": {
+      "mean_rgb": [
+        0.873,
+        0.8006,
+        0.7977
+      ],
+      "brightness": 0.8238,
+      "std": 0.2789,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.432
+        },
+        {
+          "#FFFFFF": 0.345
+        },
+        {
+          "#96494C": 0.164
+        },
+        {
+          "#FEFEFE": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000036": {
+      "mean_rgb": [
+        0.8771,
+        0.7994,
+        0.7967
+      ],
+      "brightness": 0.8244,
+      "std": 0.2778,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.432
+        },
+        {
+          "#FFFFFF": 0.345
+        },
+        {
+          "#9B484C": 0.166
+        },
+        {
+          "#FEFEFE": 0.032
+        }
+      ]
+    },
+    "swiss-motion_000037": {
+      "mean_rgb": [
+        0.8843,
+        0.8082,
+        0.8042
+      ],
+      "brightness": 0.8322,
+      "std": 0.2593,
+      "dominant_colors": [
+        {
+          "#FFFFFF": 0.351
+        },
+        {
+          "#ECEBE8": 0.266
+        },
+        {
+          "#DDDCD7": 0.205
+        },
+        {
+          "#901219": 0.145
+        }
+      ]
+    },
+    "swiss-motion_000038": {
+      "mean_rgb": [
+        0.8992,
+        0.8758,
+        0.8652
+      ],
+      "brightness": 0.8801,
+      "std": 0.152,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.563
+        },
+        {
+          "#FEFEFE": 0.224
+        },
+        {
+          "#EAE9E4": 0.145
+        },
+        {
+          "#BDA3A1": 0.06
+        }
+      ]
+    },
+    "swiss-motion_000039": {
+      "mean_rgb": [
+        0.8906,
+        0.8673,
+        0.8568
+      ],
+      "brightness": 0.8716,
+      "std": 0.161,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.547
+        },
+        {
+          "#FEFEFE": 0.224
+        },
+        {
+          "#EAE9E4": 0.147
+        },
+        {
+          "#B69E9C": 0.071
+        }
+      ]
+    },
+    "swiss-motion_000040": {
+      "mean_rgb": [
+        0.9,
+        0.8866,
+        0.8738
+      ],
+      "brightness": 0.8868,
+      "std": 0.1194,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.81
+        },
+        {
+          "#FDFDFD": 0.105
+        },
+        {
+          "#957373": 0.042
+        },
+        {
+          "#EAE9E4": 0.026
+        }
+      ]
+    },
+    "swiss-motion_000041": {
+      "mean_rgb": [
+        0.8755,
+        0.8387,
+        0.8301
+      ],
+      "brightness": 0.8481,
+      "std": 0.2189,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.609
+        },
+        {
+          "#FEFEFE": 0.23
+        },
+        {
+          "#7F4245": 0.108
+        },
+        {
+          "#EAE9E4": 0.033
+        }
+      ]
+    },
+    "swiss-motion_000042": {
+      "mean_rgb": [
+        0.8631,
+        0.8263,
+        0.818
+      ],
+      "brightness": 0.8358,
+      "std": 0.2258,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.573
+        },
+        {
+          "#FEFEFE": 0.23
+        },
+        {
+          "#7C484A": 0.123
+        },
+        {
+          "#EAE9E4": 0.04
+        }
+      ]
+    },
+    "swiss-motion_000043": {
+      "mean_rgb": [
+        0.8631,
+        0.8263,
+        0.818
+      ],
+      "brightness": 0.8358,
+      "std": 0.2258,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.573
+        },
+        {
+          "#FEFEFE": 0.23
+        },
+        {
+          "#7C484A": 0.123
+        },
+        {
+          "#EAE9E4": 0.04
+        }
+      ]
+    },
+    "swiss-motion_000044": {
+      "mean_rgb": [
+        0.8631,
+        0.8263,
+        0.818
+      ],
+      "brightness": 0.8358,
+      "std": 0.2258,
+      "dominant_colors": [
+        {
+          "#EAE9E5": 0.574
+        },
+        {
+          "#FEFEFE": 0.23
+        },
+        {
+          "#7C484A": 0.123
+        },
+        {
+          "#EAE9E4": 0.04
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0157
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0182
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0483
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0778
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0109
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0022
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0009
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0874
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.028
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0135
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0451
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0278
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0052
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0277
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0883
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0168
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0095
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0106
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0224
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0041
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0752
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0254
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.1902
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0321
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0575
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0439
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0043
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.052
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.2006
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0016
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0049
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0071
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0063
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0105
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.2062
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.1657
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0092
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0393
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.1248
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.0158
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.0
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.0
+    }
+  ]
+}

@@ -1,0 +1,1487 @@
+{
+  "stats": {
+    "assembly-line-diagram_000001": {
+      "mean_rgb": [
+        0.8354,
+        0.7967,
+        0.7389
+      ],
+      "brightness": 0.7904,
+      "std": 0.159,
+      "dominant_colors": [
+        {
+          "#E5DDCF": 0.254
+        },
+        {
+          "#EEE6D9": 0.169
+        },
+        {
+          "#8B7A65": 0.163
+        },
+        {
+          "#E8E1D4": 0.155
+        }
+      ]
+    },
+    "assembly-line-diagram_000002": {
+      "mean_rgb": [
+        0.8306,
+        0.7883,
+        0.7295
+      ],
+      "brightness": 0.7828,
+      "std": 0.164,
+      "dominant_colors": [
+        {
+          "#E4DCCF": 0.243
+        },
+        {
+          "#87725B": 0.179
+        },
+        {
+          "#EEE6D9": 0.163
+        },
+        {
+          "#E8E1D4": 0.153
+        }
+      ]
+    },
+    "assembly-line-diagram_000003": {
+      "mean_rgb": [
+        0.8385,
+        0.7928,
+        0.7331
+      ],
+      "brightness": 0.7881,
+      "std": 0.159,
+      "dominant_colors": [
+        {
+          "#E4DCD0": 0.243
+        },
+        {
+          "#90775F": 0.17
+        },
+        {
+          "#EEE6D9": 0.167
+        },
+        {
+          "#E8E1D4": 0.157
+        }
+      ]
+    },
+    "assembly-line-diagram_000004": {
+      "mean_rgb": [
+        0.837,
+        0.7917,
+        0.7348
+      ],
+      "brightness": 0.7878,
+      "std": 0.1683,
+      "dominant_colors": [
+        {
+          "#E4DCD0": 0.245
+        },
+        {
+          "#8E7560": 0.166
+        },
+        {
+          "#EEE6D9": 0.165
+        },
+        {
+          "#EBE3D7": 0.152
+        }
+      ]
+    },
+    "assembly-line-diagram_000005": {
+      "mean_rgb": [
+        0.7549,
+        0.7196,
+        0.6783
+      ],
+      "brightness": 0.7176,
+      "std": 0.2413,
+      "dominant_colors": [
+        {
+          "#E9E2D6": 0.351
+        },
+        {
+          "#41404D": 0.213
+        },
+        {
+          "#EFE7DA": 0.193
+        },
+        {
+          "#F4EFE4": 0.107
+        }
+      ]
+    },
+    "assembly-line-diagram_000006": {
+      "mean_rgb": [
+        0.7483,
+        0.7076,
+        0.6644
+      ],
+      "brightness": 0.7068,
+      "std": 0.2345,
+      "dominant_colors": [
+        {
+          "#E7E0D3": 0.229
+        },
+        {
+          "#363340": 0.22
+        },
+        {
+          "#D9BE9C": 0.146
+        },
+        {
+          "#F5F1E8": 0.143
+        }
+      ]
+    },
+    "assembly-line-diagram_000007": {
+      "mean_rgb": [
+        0.7475,
+        0.7056,
+        0.6615
+      ],
+      "brightness": 0.7049,
+      "std": 0.2347,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.304
+        },
+        {
+          "#373340": 0.221
+        },
+        {
+          "#F4EFE5": 0.171
+        },
+        {
+          "#EDE8DD": 0.15
+        }
+      ]
+    },
+    "assembly-line-diagram_000008": {
+      "mean_rgb": [
+        0.7474,
+        0.7056,
+        0.6606
+      ],
+      "brightness": 0.7046,
+      "std": 0.2343,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.303
+        },
+        {
+          "#373541": 0.221
+        },
+        {
+          "#EFE8DD": 0.177
+        },
+        {
+          "#F5F1E8": 0.142
+        }
+      ]
+    },
+    "assembly-line-diagram_000009": {
+      "mean_rgb": [
+        0.7472,
+        0.7057,
+        0.6603
+      ],
+      "brightness": 0.7044,
+      "std": 0.2344,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.301
+        },
+        {
+          "#373541": 0.221
+        },
+        {
+          "#F4EFE5": 0.169
+        },
+        {
+          "#EDE8DD": 0.152
+        }
+      ]
+    },
+    "assembly-line-diagram_000010": {
+      "mean_rgb": [
+        0.7483,
+        0.7058,
+        0.6611
+      ],
+      "brightness": 0.7051,
+      "std": 0.2338,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.297
+        },
+        {
+          "#383541": 0.221
+        },
+        {
+          "#F4EFE5": 0.173
+        },
+        {
+          "#EDE8DD": 0.15
+        }
+      ]
+    },
+    "assembly-line-diagram_000011": {
+      "mean_rgb": [
+        0.7482,
+        0.7058,
+        0.66
+      ],
+      "brightness": 0.7047,
+      "std": 0.2334,
+      "dominant_colors": [
+        {
+          "#E7E0D4": 0.226
+        },
+        {
+          "#373541": 0.222
+        },
+        {
+          "#DCBF9B": 0.154
+        },
+        {
+          "#F5F1E8": 0.145
+        }
+      ]
+    },
+    "assembly-line-diagram_000012": {
+      "mean_rgb": [
+        0.7118,
+        0.6356,
+        0.5844
+      ],
+      "brightness": 0.6439,
+      "std": 0.2743,
+      "dominant_colors": [
+        {
+          "#28324D": 0.264
+        },
+        {
+          "#EDE8DC": 0.246
+        },
+        {
+          "#E8A06B": 0.239
+        },
+        {
+          "#F5F0E6": 0.125
+        }
+      ]
+    },
+    "assembly-line-diagram_000013": {
+      "mean_rgb": [
+        0.608,
+        0.5735,
+        0.5626
+      ],
+      "brightness": 0.5813,
+      "std": 0.2879,
+      "dominant_colors": [
+        {
+          "#233357": 0.273
+        },
+        {
+          "#EDE9DE": 0.251
+        },
+        {
+          "#E4C8A8": 0.189
+        },
+        {
+          "#F5F1E6": 0.132
+        }
+      ]
+    },
+    "assembly-line-diagram_000014": {
+      "mean_rgb": [
+        0.6086,
+        0.5737,
+        0.5637
+      ],
+      "brightness": 0.582,
+      "std": 0.2881,
+      "dominant_colors": [
+        {
+          "#232D4B": 0.348
+        },
+        {
+          "#EEE9DE": 0.262
+        },
+        {
+          "#C1866E": 0.173
+        },
+        {
+          "#F5F1E7": 0.124
+        }
+      ]
+    },
+    "assembly-line-diagram_000015": {
+      "mean_rgb": [
+        0.6105,
+        0.5755,
+        0.5664
+      ],
+      "brightness": 0.5842,
+      "std": 0.2883,
+      "dominant_colors": [
+        {
+          "#232D4A": 0.345
+        },
+        {
+          "#EEEADF": 0.27
+        },
+        {
+          "#C3876F": 0.181
+        },
+        {
+          "#F6F1E8": 0.119
+        }
+      ]
+    },
+    "assembly-line-diagram_000016": {
+      "mean_rgb": [
+        0.6798,
+        0.6035,
+        0.5746
+      ],
+      "brightness": 0.6193,
+      "std": 0.2555,
+      "dominant_colors": [
+        {
+          "#B3846F": 0.275
+        },
+        {
+          "#433D55": 0.22
+        },
+        {
+          "#E8E2D8": 0.182
+        },
+        {
+          "#F2EDE2": 0.132
+        }
+      ]
+    },
+    "assembly-line-diagram_000017": {
+      "mean_rgb": [
+        0.6892,
+        0.6159,
+        0.5755
+      ],
+      "brightness": 0.6269,
+      "std": 0.2613,
+      "dominant_colors": [
+        {
+          "#EFECE2": 0.264
+        },
+        {
+          "#2E2D43": 0.245
+        },
+        {
+          "#E4947D": 0.207
+        },
+        {
+          "#F6F2E8": 0.132
+        }
+      ]
+    },
+    "assembly-line-diagram_000018": {
+      "mean_rgb": [
+        0.6898,
+        0.6154,
+        0.574
+      ],
+      "brightness": 0.6264,
+      "std": 0.2607,
+      "dominant_colors": [
+        {
+          "#EFECE2": 0.26
+        },
+        {
+          "#2E2D43": 0.242
+        },
+        {
+          "#E4947C": 0.212
+        },
+        {
+          "#F6F2E8": 0.134
+        }
+      ]
+    },
+    "assembly-line-diagram_000019": {
+      "mean_rgb": [
+        0.6902,
+        0.6146,
+        0.572
+      ],
+      "brightness": 0.6256,
+      "std": 0.2608,
+      "dominant_colors": [
+        {
+          "#EFECE2": 0.259
+        },
+        {
+          "#E38F77": 0.242
+        },
+        {
+          "#282C43": 0.241
+        },
+        {
+          "#F6F2E8": 0.133
+        }
+      ]
+    },
+    "assembly-line-diagram_000020": {
+      "mean_rgb": [
+        0.7256,
+        0.6492,
+        0.6138
+      ],
+      "brightness": 0.6628,
+      "std": 0.2643,
+      "dominant_colors": [
+        {
+          "#473141": 0.22
+        },
+        {
+          "#F0EBDF": 0.194
+        },
+        {
+          "#E7E1D4": 0.183
+        },
+        {
+          "#E79E78": 0.175
+        }
+      ]
+    },
+    "assembly-line-diagram_000021": {
+      "mean_rgb": [
+        0.7257,
+        0.6504,
+        0.6151
+      ],
+      "brightness": 0.6637,
+      "std": 0.2644,
+      "dominant_colors": [
+        {
+          "#463241": 0.227
+        },
+        {
+          "#F0EBDF": 0.195
+        },
+        {
+          "#E7E1D4": 0.183
+        },
+        {
+          "#E79E79": 0.173
+        }
+      ]
+    },
+    "assembly-line-diagram_000022": {
+      "mean_rgb": [
+        0.7251,
+        0.6491,
+        0.6137
+      ],
+      "brightness": 0.6626,
+      "std": 0.2644,
+      "dominant_colors": [
+        {
+          "#473141": 0.208
+        },
+        {
+          "#F0EBDF": 0.194
+        },
+        {
+          "#E7E1D4": 0.183
+        },
+        {
+          "#E79E79": 0.18
+        }
+      ]
+    },
+    "assembly-line-diagram_000023": {
+      "mean_rgb": [
+        0.7255,
+        0.649,
+        0.6123
+      ],
+      "brightness": 0.6622,
+      "std": 0.2629,
+      "dominant_colors": [
+        {
+          "#463141": 0.226
+        },
+        {
+          "#F0EADE": 0.195
+        },
+        {
+          "#E79E78": 0.176
+        },
+        {
+          "#E6E0D3": 0.176
+        }
+      ]
+    },
+    "assembly-line-diagram_000024": {
+      "mean_rgb": [
+        0.7087,
+        0.6331,
+        0.5978
+      ],
+      "brightness": 0.6465,
+      "std": 0.2809,
+      "dominant_colors": [
+        {
+          "#302D45": 0.254
+        },
+        {
+          "#F0EBDF": 0.198
+        },
+        {
+          "#E5DFD0": 0.162
+        },
+        {
+          "#F6F3E8": 0.149
+        }
+      ]
+    },
+    "assembly-line-diagram_000025": {
+      "mean_rgb": [
+        0.7071,
+        0.633,
+        0.5949
+      ],
+      "brightness": 0.645,
+      "std": 0.278,
+      "dominant_colors": [
+        {
+          "#2E2D44": 0.258
+        },
+        {
+          "#F0ECE2": 0.202
+        },
+        {
+          "#E5DECF": 0.182
+        },
+        {
+          "#E79F6F": 0.144
+        }
+      ]
+    },
+    "assembly-line-diagram_000026": {
+      "mean_rgb": [
+        0.7187,
+        0.6733,
+        0.6347
+      ],
+      "brightness": 0.6755,
+      "std": 0.2574,
+      "dominant_colors": [
+        {
+          "#363040": 0.249
+        },
+        {
+          "#EBE7DB": 0.244
+        },
+        {
+          "#F2EDE3": 0.175
+        },
+        {
+          "#F7F3E9": 0.138
+        }
+      ]
+    },
+    "assembly-line-diagram_000027": {
+      "mean_rgb": [
+        0.7187,
+        0.6718,
+        0.6324
+      ],
+      "brightness": 0.6743,
+      "std": 0.2563,
+      "dominant_colors": [
+        {
+          "#372F40": 0.23
+        },
+        {
+          "#EBE6DA": 0.224
+        },
+        {
+          "#F2EDE3": 0.196
+        },
+        {
+          "#E6AE7B": 0.139
+        }
+      ]
+    },
+    "assembly-line-diagram_000028": {
+      "mean_rgb": [
+        0.7202,
+        0.6732,
+        0.6326
+      ],
+      "brightness": 0.6753,
+      "std": 0.2542,
+      "dominant_colors": [
+        {
+          "#38303F": 0.228
+        },
+        {
+          "#EBE6DA": 0.224
+        },
+        {
+          "#F2EDE3": 0.199
+        },
+        {
+          "#E6AE7B": 0.137
+        }
+      ]
+    },
+    "assembly-line-diagram_000029": {
+      "mean_rgb": [
+        0.7191,
+        0.6722,
+        0.6313
+      ],
+      "brightness": 0.6742,
+      "std": 0.2531,
+      "dominant_colors": [
+        {
+          "#EAE6DA": 0.228
+        },
+        {
+          "#372F3F": 0.227
+        },
+        {
+          "#F2EDE3": 0.199
+        },
+        {
+          "#E6AE7B": 0.139
+        }
+      ]
+    },
+    "assembly-line-diagram_000030": {
+      "mean_rgb": [
+        0.7229,
+        0.6745,
+        0.631
+      ],
+      "brightness": 0.6761,
+      "std": 0.2509,
+      "dominant_colors": [
+        {
+          "#39303E": 0.229
+        },
+        {
+          "#EAE6DA": 0.226
+        },
+        {
+          "#F2EDE3": 0.199
+        },
+        {
+          "#E6AD79": 0.142
+        }
+      ]
+    },
+    "assembly-line-diagram_000031": {
+      "mean_rgb": [
+        0.7271,
+        0.6781,
+        0.6337
+      ],
+      "brightness": 0.6796,
+      "std": 0.2485,
+      "dominant_colors": [
+        {
+          "#3A303E": 0.24
+        },
+        {
+          "#EAE6DA": 0.228
+        },
+        {
+          "#F2EDE3": 0.197
+        },
+        {
+          "#E7AC76": 0.144
+        }
+      ]
+    },
+    "assembly-line-diagram_000032": {
+      "mean_rgb": [
+        0.7287,
+        0.6795,
+        0.6347
+      ],
+      "brightness": 0.681,
+      "std": 0.2468,
+      "dominant_colors": [
+        {
+          "#3B313E": 0.239
+        },
+        {
+          "#EAE6DA": 0.229
+        },
+        {
+          "#F2EDE3": 0.197
+        },
+        {
+          "#E7AC75": 0.147
+        }
+      ]
+    },
+    "assembly-line-diagram_000033": {
+      "mean_rgb": [
+        0.7195,
+        0.6724,
+        0.6297
+      ],
+      "brightness": 0.6739,
+      "std": 0.25,
+      "dominant_colors": [
+        {
+          "#39303F": 0.246
+        },
+        {
+          "#EAE6DA": 0.229
+        },
+        {
+          "#F2EDE3": 0.191
+        },
+        {
+          "#E7AC76": 0.147
+        }
+      ]
+    },
+    "assembly-line-diagram_000034": {
+      "mean_rgb": [
+        0.718,
+        0.6708,
+        0.6274
+      ],
+      "brightness": 0.6721,
+      "std": 0.2495,
+      "dominant_colors": [
+        {
+          "#39303E": 0.255
+        },
+        {
+          "#BFA07C": 0.19
+        },
+        {
+          "#EDE8DD": 0.147
+        },
+        {
+          "#F2EDE3": 0.139
+        }
+      ]
+    },
+    "assembly-line-diagram_000035": {
+      "mean_rgb": [
+        0.7181,
+        0.671,
+        0.6283
+      ],
+      "brightness": 0.6725,
+      "std": 0.2496,
+      "dominant_colors": [
+        {
+          "#38303E": 0.255
+        },
+        {
+          "#BFA07C": 0.188
+        },
+        {
+          "#EDE8DD": 0.148
+        },
+        {
+          "#F2EDE3": 0.138
+        }
+      ]
+    },
+    "assembly-line-diagram_000036": {
+      "mean_rgb": [
+        0.7019,
+        0.6582,
+        0.6202
+      ],
+      "brightness": 0.6601,
+      "std": 0.2577,
+      "dominant_colors": [
+        {
+          "#312D3F": 0.238
+        },
+        {
+          "#F0EBE0": 0.194
+        },
+        {
+          "#F6F2E8": 0.175
+        },
+        {
+          "#E8E3D6": 0.169
+        }
+      ]
+    },
+    "assembly-line-diagram_000037": {
+      "mean_rgb": [
+        0.6757,
+        0.5998,
+        0.5575
+      ],
+      "brightness": 0.611,
+      "std": 0.2691,
+      "dominant_colors": [
+        {
+          "#E28972": 0.27
+        },
+        {
+          "#232C47": 0.256
+        },
+        {
+          "#EDE9DE": 0.231
+        },
+        {
+          "#F4F0E6": 0.149
+        }
+      ]
+    },
+    "assembly-line-diagram_000038": {
+      "mean_rgb": [
+        0.7115,
+        0.6417,
+        0.5936
+      ],
+      "brightness": 0.649,
+      "std": 0.2694,
+      "dominant_colors": [
+        {
+          "#F1EEE4": 0.275
+        },
+        {
+          "#423040": 0.267
+        },
+        {
+          "#B38E6F": 0.259
+        },
+        {
+          "#F7F3E9": 0.126
+        }
+      ]
+    },
+    "assembly-line-diagram_000039": {
+      "mean_rgb": [
+        0.7174,
+        0.6447,
+        0.5911
+      ],
+      "brightness": 0.6511,
+      "std": 0.2677,
+      "dominant_colors": [
+        {
+          "#EFECE2": 0.268
+        },
+        {
+          "#E69D6E": 0.253
+        },
+        {
+          "#46303E": 0.206
+        },
+        {
+          "#F6F2E8": 0.153
+        }
+      ]
+    },
+    "assembly-line-diagram_000040": {
+      "mean_rgb": [
+        0.6534,
+        0.5923,
+        0.5707
+      ],
+      "brightness": 0.6055,
+      "std": 0.242,
+      "dominant_colors": [
+        {
+          "#E39078": 0.228
+        },
+        {
+          "#382F42": 0.224
+        },
+        {
+          "#D6D4CF": 0.197
+        },
+        {
+          "#F2EEE5": 0.146
+        }
+      ]
+    },
+    "assembly-line-diagram_000041": {
+      "mean_rgb": [
+        0.7041,
+        0.6371,
+        0.5971
+      ],
+      "brightness": 0.6461,
+      "std": 0.2639,
+      "dominant_colors": [
+        {
+          "#E5997F": 0.248
+        },
+        {
+          "#EFECE1": 0.245
+        },
+        {
+          "#44303F": 0.212
+        },
+        {
+          "#F6F1E7": 0.155
+        }
+      ]
+    },
+    "assembly-line-diagram_000042": {
+      "mean_rgb": [
+        0.7942,
+        0.7276,
+        0.6727
+      ],
+      "brightness": 0.7315,
+      "std": 0.2374,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.32
+        },
+        {
+          "#6F4748": 0.213
+        },
+        {
+          "#EFE7DB": 0.169
+        },
+        {
+          "#F4F0E6": 0.139
+        }
+      ]
+    },
+    "assembly-line-diagram_000043": {
+      "mean_rgb": [
+        0.7894,
+        0.7201,
+        0.6654
+      ],
+      "brightness": 0.725,
+      "std": 0.24,
+      "dominant_colors": [
+        {
+          "#E9E2D5": 0.31
+        },
+        {
+          "#6E4545": 0.224
+        },
+        {
+          "#EFE7DB": 0.167
+        },
+        {
+          "#F4F0E6": 0.141
+        }
+      ]
+    },
+    "assembly-line-diagram_000044": {
+      "mean_rgb": [
+        0.6849,
+        0.6267,
+        0.599
+      ],
+      "brightness": 0.6369,
+      "std": 0.2741,
+      "dominant_colors": [
+        {
+          "#EFEBE0": 0.244
+        },
+        {
+          "#272D48": 0.243
+        },
+        {
+          "#E59977": 0.163
+        },
+        {
+          "#F6F1E7": 0.137
+        }
+      ]
+    },
+    "assembly-line-diagram_000045": {
+      "mean_rgb": [
+        0.5701,
+        0.4927,
+        0.4986
+      ],
+      "brightness": 0.5205,
+      "std": 0.2986,
+      "dominant_colors": [
+        {
+          "#233256": 0.328
+        },
+        {
+          "#EDE9DE": 0.206
+        },
+        {
+          "#663842": 0.131
+        },
+        {
+          "#F5F1E7": 0.125
+        }
+      ]
+    },
+    "assembly-line-diagram_000046": {
+      "mean_rgb": [
+        0.578,
+        0.4961,
+        0.4993
+      ],
+      "brightness": 0.5244,
+      "std": 0.2979,
+      "dominant_colors": [
+        {
+          "#243154": 0.332
+        },
+        {
+          "#EDE9DE": 0.201
+        },
+        {
+          "#AA3F31": 0.138
+        },
+        {
+          "#F5F1E7": 0.13
+        }
+      ]
+    },
+    "assembly-line-diagram_000047": {
+      "mean_rgb": [
+        0.5873,
+        0.4994,
+        0.4972
+      ],
+      "brightness": 0.528,
+      "std": 0.2966,
+      "dominant_colors": [
+        {
+          "#243153": 0.33
+        },
+        {
+          "#EDE8DD": 0.187
+        },
+        {
+          "#F5F1E7": 0.146
+        },
+        {
+          "#AB4031": 0.144
+        }
+      ]
+    },
+    "assembly-line-diagram_000048": {
+      "mean_rgb": [
+        0.5841,
+        0.4982,
+        0.4972
+      ],
+      "brightness": 0.5265,
+      "std": 0.2957,
+      "dominant_colors": [
+        {
+          "#253152": 0.333
+        },
+        {
+          "#ECE7DC": 0.19
+        },
+        {
+          "#B64230": 0.154
+        },
+        {
+          "#F4F0E6": 0.141
+        }
+      ]
+    },
+    "assembly-line-diagram_000049": {
+      "mean_rgb": [
+        0.8426,
+        0.8116,
+        0.7741
+      ],
+      "brightness": 0.8094,
+      "std": 0.1767,
+      "dominant_colors": [
+        {
+          "#E5DDD0": 0.296
+        },
+        {
+          "#E9E2D5": 0.211
+        },
+        {
+          "#F3EBDF": 0.137
+        },
+        {
+          "#EFE6DA": 0.134
+        }
+      ]
+    },
+    "assembly-line-diagram_000050": {
+      "mean_rgb": [
+        0.8722,
+        0.837,
+        0.7905
+      ],
+      "brightness": 0.8332,
+      "std": 0.1319,
+      "dominant_colors": [
+        {
+          "#E6DED1": 0.353
+        },
+        {
+          "#E9E2D5": 0.154
+        },
+        {
+          "#ECE4D7": 0.153
+        },
+        {
+          "#EEE7DA": 0.134
+        }
+      ]
+    },
+    "assembly-line-diagram_000051": {
+      "mean_rgb": [
+        0.8711,
+        0.8359,
+        0.7885
+      ],
+      "brightness": 0.8318,
+      "std": 0.1294,
+      "dominant_colors": [
+        {
+          "#E6DED1": 0.352
+        },
+        {
+          "#E9E2D5": 0.154
+        },
+        {
+          "#ECE4D7": 0.152
+        },
+        {
+          "#EEE6DA": 0.132
+        }
+      ]
+    },
+    "assembly-line-diagram_000052": {
+      "mean_rgb": [
+        0.8618,
+        0.8239,
+        0.7764
+      ],
+      "brightness": 0.8207,
+      "std": 0.1429,
+      "dominant_colors": [
+        {
+          "#E4DCCF": 0.26
+        },
+        {
+          "#EBE3D6": 0.196
+        },
+        {
+          "#EEE7DA": 0.176
+        },
+        {
+          "#E7DFD2": 0.139
+        }
+      ]
+    },
+    "assembly-line-diagram_000053": {
+      "mean_rgb": [
+        0.8343,
+        0.7932,
+        0.7479
+      ],
+      "brightness": 0.7918,
+      "std": 0.1722,
+      "dominant_colors": [
+        {
+          "#E2DACC": 0.258
+        },
+        {
+          "#E8E0D3": 0.188
+        },
+        {
+          "#EEE6DA": 0.176
+        },
+        {
+          "#8C7770": 0.135
+        }
+      ]
+    },
+    "assembly-line-diagram_000054": {
+      "mean_rgb": [
+        0.8343,
+        0.7934,
+        0.7478
+      ],
+      "brightness": 0.7918,
+      "std": 0.1723,
+      "dominant_colors": [
+        {
+          "#E2DACC": 0.258
+        },
+        {
+          "#E8E0D3": 0.188
+        },
+        {
+          "#EEE6DA": 0.177
+        },
+        {
+          "#8C7870": 0.135
+        }
+      ]
+    },
+    "assembly-line-diagram_000055": {
+      "mean_rgb": [
+        0.8343,
+        0.7934,
+        0.7478
+      ],
+      "brightness": 0.7918,
+      "std": 0.1723,
+      "dominant_colors": [
+        {
+          "#E2DACC": 0.258
+        },
+        {
+          "#E8E0D3": 0.188
+        },
+        {
+          "#EEE6DA": 0.177
+        },
+        {
+          "#8C7870": 0.135
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0838
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0768
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0915
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.179
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0737
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0182
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0099
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0016
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0057
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0116
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.2811
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.3357
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0151
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.03
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.3502
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.2376
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.033
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0345
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.2445
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0084
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0078
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.1325
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.2504
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.2434
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.2997
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0128
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0203
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0302
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.0291
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.0253
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0223
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0246
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0097
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0082
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0205
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.2637
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.2748
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0459
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.188
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.1828
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.2315
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.0172
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.2709
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.3478
+    },
+    {
+      "timestamp_sec": 45.0,
+      "mean_abs_change": 0.0329
+    },
+    {
+      "timestamp_sec": 46.0,
+      "mean_abs_change": 0.053
+    },
+    {
+      "timestamp_sec": 47.0,
+      "mean_abs_change": 0.0281
+    },
+    {
+      "timestamp_sec": 48.0,
+      "mean_abs_change": 0.3748
+    },
+    {
+      "timestamp_sec": 49.0,
+      "mean_abs_change": 0.0625
+    },
+    {
+      "timestamp_sec": 50.0,
+      "mean_abs_change": 0.0241
+    },
+    {
+      "timestamp_sec": 51.0,
+      "mean_abs_change": 0.0253
+    },
+    {
+      "timestamp_sec": 52.0,
+      "mean_abs_change": 0.0627
+    },
+    {
+      "timestamp_sec": 53.0,
+      "mean_abs_change": 0.002
+    },
+    {
+      "timestamp_sec": 54.0,
+      "mean_abs_change": 0.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "repository_commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "repo_mode": "existing",
+  "styles": {
+    "watercolor": {
+      "slug": "watercolor",
+      "status": "ok",
+      "errors": [],
+      "browser_validation": {
+        "tier": "L1_browser",
+        "status": "ran",
+        "method": "upstream_one_session",
+        "deterministic": true,
+        "stills": [
+          {
+            "t": 5.0,
+            "pixel_sha256": "0ca387e5ebf3968a8e173dc4c7f5e00467105ca46c347925cf4fd6a8f7aeac03",
+            "source_compare": {
+              "tier": "L2_source_vs_render",
+              "mse_320x180": 6.862,
+              "psnr_approx_db": 39.77
+            },
+            "source_frame": "frame_000006.jpg"
+          },
+          {
+            "t": 2.0,
+            "pixel_sha256": "d222a3d801473b05577ea059c0b43ec269cd5be5a63bbad770c012e7ff973475"
+          },
+          {
+            "t": 5.0,
+            "pixel_sha256": "0ca387e5ebf3968a8e173dc4c7f5e00467105ca46c347925cf4fd6a8f7aeac03"
+          }
+        ]
+      },
+      "records": 12,
+      "frames": 114,
+      "film_tier": "release_1080p",
+      "probe_duration": 113.6,
+      "text_files": 31,
+      "binaries": 5
+    }
+  }
+}

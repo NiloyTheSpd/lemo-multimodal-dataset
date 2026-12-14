@@ -1,0 +1,8 @@
+PyYAML>=6
+Pillow>=10
+numpy>=1.26
+playwright>=1.44
+pytest>=8
+# optional: datasets>=2.20  (Arrow export; JSONL export works without it)
+# optional processor-smoke gate (scripts/processor_smoke.py):
+#   transformers tiktoken xgrammar torch(cpu)

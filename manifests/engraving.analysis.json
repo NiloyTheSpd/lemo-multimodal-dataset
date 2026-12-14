@@ -1,0 +1,1082 @@
+{
+  "stats": {
+    "engraving_000001": {
+      "mean_rgb": [
+        0.4964,
+        0.3201,
+        0.2158
+      ],
+      "brightness": 0.3441,
+      "std": 0.2281,
+      "dominant_colors": [
+        {
+          "#3D190B": 0.217
+        },
+        {
+          "#B07A53": 0.194
+        },
+        {
+          "#94603E": 0.166
+        },
+        {
+          "#572B17": 0.16
+        }
+      ]
+    },
+    "engraving_000002": {
+      "mean_rgb": [
+        0.5063,
+        0.3304,
+        0.225
+      ],
+      "brightness": 0.3539,
+      "std": 0.2299,
+      "dominant_colors": [
+        {
+          "#3D190B": 0.218
+        },
+        {
+          "#B27C55": 0.183
+        },
+        {
+          "#976341": 0.177
+        },
+        {
+          "#572C18": 0.157
+        }
+      ]
+    },
+    "engraving_000003": {
+      "mean_rgb": [
+        0.5095,
+        0.3335,
+        0.2282
+      ],
+      "brightness": 0.357,
+      "std": 0.2295,
+      "dominant_colors": [
+        {
+          "#3E190B": 0.224
+        },
+        {
+          "#996442": 0.183
+        },
+        {
+          "#B37E56": 0.177
+        },
+        {
+          "#592E19": 0.155
+        }
+      ]
+    },
+    "engraving_000004": {
+      "mean_rgb": [
+        0.8536,
+        0.798,
+        0.6621
+      ],
+      "brightness": 0.7712,
+      "std": 0.0869,
+      "dominant_colors": [
+        {
+          "#D9CBA8": 0.32
+        },
+        {
+          "#DFD1AE": 0.208
+        },
+        {
+          "#DCCEAB": 0.157
+        },
+        {
+          "#DBCDAA": 0.141
+        }
+      ]
+    },
+    "engraving_000005": {
+      "mean_rgb": [
+        0.8366,
+        0.7812,
+        0.6483
+      ],
+      "brightness": 0.7554,
+      "std": 0.0986,
+      "dominant_colors": [
+        {
+          "#D9CBA9": 0.339
+        },
+        {
+          "#DDCFAC": 0.22
+        },
+        {
+          "#DFD1AF": 0.145
+        },
+        {
+          "#DCCEAB": 0.135
+        }
+      ]
+    },
+    "engraving_000006": {
+      "mean_rgb": [
+        0.8405,
+        0.7856,
+        0.6539
+      ],
+      "brightness": 0.76,
+      "std": 0.0983,
+      "dominant_colors": [
+        {
+          "#DED0AD": 0.241
+        },
+        {
+          "#DDCFAC": 0.234
+        },
+        {
+          "#D8CBA8": 0.227
+        },
+        {
+          "#DBCCAA": 0.168
+        }
+      ]
+    },
+    "engraving_000007": {
+      "mean_rgb": [
+        0.8429,
+        0.7899,
+        0.6629
+      ],
+      "brightness": 0.7652,
+      "std": 0.101,
+      "dominant_colors": [
+        {
+          "#DACCAA": 0.315
+        },
+        {
+          "#DDCFAD": 0.209
+        },
+        {
+          "#DFD1B0": 0.202
+        },
+        {
+          "#E5D9BE": 0.112
+        }
+      ]
+    },
+    "engraving_000008": {
+      "mean_rgb": [
+        0.8415,
+        0.7887,
+        0.6623
+      ],
+      "brightness": 0.7642,
+      "std": 0.1038,
+      "dominant_colors": [
+        {
+          "#DACCAA": 0.315
+        },
+        {
+          "#DFD1B0": 0.21
+        },
+        {
+          "#DDCFAD": 0.207
+        },
+        {
+          "#E6DBC0": 0.104
+        }
+      ]
+    },
+    "engraving_000009": {
+      "mean_rgb": [
+        0.8415,
+        0.7888,
+        0.6623
+      ],
+      "brightness": 0.7642,
+      "std": 0.1039,
+      "dominant_colors": [
+        {
+          "#DACCAA": 0.314
+        },
+        {
+          "#DFD1B0": 0.21
+        },
+        {
+          "#DDCFAD": 0.208
+        },
+        {
+          "#E6DBC0": 0.104
+        }
+      ]
+    },
+    "engraving_000010": {
+      "mean_rgb": [
+        0.8412,
+        0.7881,
+        0.6616
+      ],
+      "brightness": 0.7636,
+      "std": 0.1035,
+      "dominant_colors": [
+        {
+          "#DACCAA": 0.303
+        },
+        {
+          "#DDCFAD": 0.215
+        },
+        {
+          "#DFD1B0": 0.2
+        },
+        {
+          "#E5DABF": 0.113
+        }
+      ]
+    },
+    "engraving_000011": {
+      "mean_rgb": [
+        0.7545,
+        0.7022,
+        0.5848
+      ],
+      "brightness": 0.6805,
+      "std": 0.1578,
+      "dominant_colors": [
+        {
+          "#DDCFAD": 0.295
+        },
+        {
+          "#DBCDAB": 0.2
+        },
+        {
+          "#D4C6A6": 0.168
+        },
+        {
+          "#605441": 0.157
+        }
+      ]
+    },
+    "engraving_000012": {
+      "mean_rgb": [
+        0.7463,
+        0.6937,
+        0.5781
+      ],
+      "brightness": 0.6727,
+      "std": 0.1573,
+      "dominant_colors": [
+        {
+          "#DDCFAD": 0.264
+        },
+        {
+          "#DBCDAB": 0.207
+        },
+        {
+          "#584B39": 0.169
+        },
+        {
+          "#D4C6A6": 0.162
+        }
+      ]
+    },
+    "engraving_000013": {
+      "mean_rgb": [
+        0.8065,
+        0.7528,
+        0.6273
+      ],
+      "brightness": 0.7288,
+      "std": 0.1315,
+      "dominant_colors": [
+        {
+          "#D9CBA9": 0.313
+        },
+        {
+          "#DED0AD": 0.214
+        },
+        {
+          "#DCCEAB": 0.2
+        },
+        {
+          "#DDCFAC": 0.108
+        }
+      ]
+    },
+    "engraving_000014": {
+      "mean_rgb": [
+        0.8076,
+        0.7544,
+        0.6293
+      ],
+      "brightness": 0.7305,
+      "std": 0.124,
+      "dominant_colors": [
+        {
+          "#DDCFAD": 0.316
+        },
+        {
+          "#D7C9A8": 0.188
+        },
+        {
+          "#DBCEAB": 0.186
+        },
+        {
+          "#DACBA9": 0.123
+        }
+      ]
+    },
+    "engraving_000015": {
+      "mean_rgb": [
+        0.8064,
+        0.7533,
+        0.6284
+      ],
+      "brightness": 0.7294,
+      "std": 0.124,
+      "dominant_colors": [
+        {
+          "#DDCFAD": 0.32
+        },
+        {
+          "#DBCEAB": 0.188
+        },
+        {
+          "#D7C9A8": 0.182
+        },
+        {
+          "#DACBA9": 0.122
+        }
+      ]
+    },
+    "engraving_000016": {
+      "mean_rgb": [
+        0.8089,
+        0.755,
+        0.6292
+      ],
+      "brightness": 0.7311,
+      "std": 0.1253,
+      "dominant_colors": [
+        {
+          "#D9CAA9": 0.305
+        },
+        {
+          "#DED0AE": 0.217
+        },
+        {
+          "#DCCEAB": 0.183
+        },
+        {
+          "#978A6F": 0.112
+        }
+      ]
+    },
+    "engraving_000017": {
+      "mean_rgb": [
+        0.8116,
+        0.7586,
+        0.6341
+      ],
+      "brightness": 0.7348,
+      "std": 0.125,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.257
+        },
+        {
+          "#D8CAA9": 0.211
+        },
+        {
+          "#DCCFAC": 0.196
+        },
+        {
+          "#DBCCAA": 0.136
+        }
+      ]
+    },
+    "engraving_000018": {
+      "mean_rgb": [
+        0.8049,
+        0.752,
+        0.6287
+      ],
+      "brightness": 0.7286,
+      "std": 0.1285,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.251
+        },
+        {
+          "#D8CAA9": 0.21
+        },
+        {
+          "#DCCFAC": 0.189
+        },
+        {
+          "#DBCCAA": 0.133
+        }
+      ]
+    },
+    "engraving_000019": {
+      "mean_rgb": [
+        0.8034,
+        0.7505,
+        0.6274
+      ],
+      "brightness": 0.7271,
+      "std": 0.1287,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.251
+        },
+        {
+          "#D8CAA9": 0.21
+        },
+        {
+          "#DCCFAC": 0.188
+        },
+        {
+          "#DBCCAA": 0.133
+        }
+      ]
+    },
+    "engraving_000020": {
+      "mean_rgb": [
+        0.804,
+        0.7506,
+        0.6266
+      ],
+      "brightness": 0.7271,
+      "std": 0.1284,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.239
+        },
+        {
+          "#D8CAA9": 0.213
+        },
+        {
+          "#DCCFAC": 0.187
+        },
+        {
+          "#DBCCAA": 0.131
+        }
+      ]
+    },
+    "engraving_000021": {
+      "mean_rgb": [
+        0.8269,
+        0.7747,
+        0.6507
+      ],
+      "brightness": 0.7508,
+      "std": 0.1148,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.268
+        },
+        {
+          "#DCCFAC": 0.187
+        },
+        {
+          "#D8CBA9": 0.183
+        },
+        {
+          "#DBCCAA": 0.143
+        }
+      ]
+    },
+    "engraving_000022": {
+      "mean_rgb": [
+        0.8228,
+        0.7706,
+        0.6474
+      ],
+      "brightness": 0.7469,
+      "std": 0.117,
+      "dominant_colors": [
+        {
+          "#DACCAA": 0.312
+        },
+        {
+          "#DFD1B0": 0.2
+        },
+        {
+          "#DECFAD": 0.16
+        },
+        {
+          "#DCCEAD": 0.118
+        }
+      ]
+    },
+    "engraving_000023": {
+      "mean_rgb": [
+        0.8205,
+        0.7679,
+        0.6448
+      ],
+      "brightness": 0.7444,
+      "std": 0.1174,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.271
+        },
+        {
+          "#DCCFAC": 0.188
+        },
+        {
+          "#D8CBA9": 0.174
+        },
+        {
+          "#DBCCAA": 0.137
+        }
+      ]
+    },
+    "engraving_000024": {
+      "mean_rgb": [
+        0.8142,
+        0.7611,
+        0.6366
+      ],
+      "brightness": 0.7373,
+      "std": 0.1244,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.253
+        },
+        {
+          "#D8CBA9": 0.201
+        },
+        {
+          "#DCCFAC": 0.196
+        },
+        {
+          "#DBCCAA": 0.145
+        }
+      ]
+    },
+    "engraving_000025": {
+      "mean_rgb": [
+        0.8138,
+        0.7603,
+        0.6349
+      ],
+      "brightness": 0.7363,
+      "std": 0.1219,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.231
+        },
+        {
+          "#DCCEAC": 0.216
+        },
+        {
+          "#D8CBA9": 0.189
+        },
+        {
+          "#DBCCAA": 0.147
+        }
+      ]
+    },
+    "engraving_000026": {
+      "mean_rgb": [
+        0.8199,
+        0.7672,
+        0.6433
+      ],
+      "brightness": 0.7435,
+      "std": 0.1181,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.278
+        },
+        {
+          "#DCCFAC": 0.19
+        },
+        {
+          "#D8CBA9": 0.161
+        },
+        {
+          "#DBCCAA": 0.132
+        }
+      ]
+    },
+    "engraving_000027": {
+      "mean_rgb": [
+        0.8193,
+        0.7662,
+        0.642
+      ],
+      "brightness": 0.7425,
+      "std": 0.1195,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.274
+        },
+        {
+          "#DCCFAC": 0.188
+        },
+        {
+          "#D8CBA9": 0.164
+        },
+        {
+          "#DBCCAA": 0.133
+        }
+      ]
+    },
+    "engraving_000028": {
+      "mean_rgb": [
+        0.8165,
+        0.7612,
+        0.6373
+      ],
+      "brightness": 0.7384,
+      "std": 0.1293,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.271
+        },
+        {
+          "#DDCFAC": 0.188
+        },
+        {
+          "#D8CAA9": 0.162
+        },
+        {
+          "#DBCCAA": 0.135
+        }
+      ]
+    },
+    "engraving_000029": {
+      "mean_rgb": [
+        0.8078,
+        0.753,
+        0.6292
+      ],
+      "brightness": 0.73,
+      "std": 0.1389,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.254
+        },
+        {
+          "#DCCFAC": 0.192
+        },
+        {
+          "#D8CAA9": 0.184
+        },
+        {
+          "#98896D": 0.135
+        }
+      ]
+    },
+    "engraving_000030": {
+      "mean_rgb": [
+        0.7995,
+        0.7447,
+        0.6216
+      ],
+      "brightness": 0.7219,
+      "std": 0.149,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.247
+        },
+        {
+          "#D8CAA8": 0.193
+        },
+        {
+          "#DDCFAC": 0.182
+        },
+        {
+          "#8F8065": 0.146
+        }
+      ]
+    },
+    "engraving_000031": {
+      "mean_rgb": [
+        0.8022,
+        0.7477,
+        0.6252
+      ],
+      "brightness": 0.725,
+      "std": 0.1486,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.247
+        },
+        {
+          "#D8CAA8": 0.186
+        },
+        {
+          "#DDCFAC": 0.17
+        },
+        {
+          "#928267": 0.143
+        }
+      ]
+    },
+    "engraving_000032": {
+      "mean_rgb": [
+        0.8014,
+        0.747,
+        0.6226
+      ],
+      "brightness": 0.7236,
+      "std": 0.1484,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.237
+        },
+        {
+          "#D8CAA8": 0.196
+        },
+        {
+          "#DCCFAC": 0.172
+        },
+        {
+          "#928267": 0.142
+        }
+      ]
+    },
+    "engraving_000033": {
+      "mean_rgb": [
+        0.8012,
+        0.7466,
+        0.6225
+      ],
+      "brightness": 0.7234,
+      "std": 0.1482,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.239
+        },
+        {
+          "#D8CAA8": 0.194
+        },
+        {
+          "#DCCFAC": 0.172
+        },
+        {
+          "#918267": 0.142
+        }
+      ]
+    },
+    "engraving_000034": {
+      "mean_rgb": [
+        0.8011,
+        0.7465,
+        0.6224
+      ],
+      "brightness": 0.7233,
+      "std": 0.1482,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.238
+        },
+        {
+          "#D8CAA8": 0.194
+        },
+        {
+          "#DCCFAC": 0.173
+        },
+        {
+          "#918267": 0.142
+        }
+      ]
+    },
+    "engraving_000035": {
+      "mean_rgb": [
+        0.8011,
+        0.7466,
+        0.6224
+      ],
+      "brightness": 0.7233,
+      "std": 0.1482,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.238
+        },
+        {
+          "#D8CAA8": 0.194
+        },
+        {
+          "#DCCFAC": 0.172
+        },
+        {
+          "#918267": 0.142
+        }
+      ]
+    },
+    "engraving_000036": {
+      "mean_rgb": [
+        0.8011,
+        0.7466,
+        0.6225
+      ],
+      "brightness": 0.7234,
+      "std": 0.1482,
+      "dominant_colors": [
+        {
+          "#DED0AE": 0.238
+        },
+        {
+          "#D8CAA8": 0.193
+        },
+        {
+          "#DCCFAC": 0.173
+        },
+        {
+          "#918267": 0.142
+        }
+      ]
+    },
+    "engraving_000037": {
+      "mean_rgb": [
+        0.9351,
+        0.9109,
+        0.8509
+      ],
+      "brightness": 0.899,
+      "std": 0.0478,
+      "dominant_colors": [
+        {
+          "#F2ECDC": 0.235
+        },
+        {
+          "#F1EBDB": 0.198
+        },
+        {
+          "#F3EEDE": 0.182
+        },
+        {
+          "#EFE9D9": 0.163
+        }
+      ]
+    },
+    "engraving_000038": {
+      "mean_rgb": [
+        0.9351,
+        0.9108,
+        0.8509
+      ],
+      "brightness": 0.8989,
+      "std": 0.0478,
+      "dominant_colors": [
+        {
+          "#F3EDDE": 0.216
+        },
+        {
+          "#F1EBDB": 0.202
+        },
+        {
+          "#F2ECDC": 0.201
+        },
+        {
+          "#EFE9D9": 0.158
+        }
+      ]
+    },
+    "engraving_000039": {
+      "mean_rgb": [
+        0.9351,
+        0.9108,
+        0.8509
+      ],
+      "brightness": 0.8989,
+      "std": 0.0478,
+      "dominant_colors": [
+        {
+          "#F3EDDE": 0.216
+        },
+        {
+          "#F1EBDB": 0.203
+        },
+        {
+          "#F2ECDC": 0.2
+        },
+        {
+          "#EFE9D9": 0.158
+        }
+      ]
+    },
+    "engraving_000040": {
+      "mean_rgb": [
+        0.9351,
+        0.9108,
+        0.8509
+      ],
+      "brightness": 0.8989,
+      "std": 0.0478,
+      "dominant_colors": [
+        {
+          "#F3EDDE": 0.216
+        },
+        {
+          "#F1EBDB": 0.202
+        },
+        {
+          "#F2ECDC": 0.2
+        },
+        {
+          "#EFE9D9": 0.159
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0291
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0225
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.4257
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0298
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0424
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0264
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0038
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0004
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0021
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.1133
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0943
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.1286
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0775
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0021
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.058
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0603
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0099
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.0021
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0034
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0851
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.005
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0134
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0856
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0865
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0592
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0013
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0138
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0144
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.0108
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.0145
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0056
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0009
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0006
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.0004
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.0005
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.1628
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.0005
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0005
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0005
+    }
+  ]
+}

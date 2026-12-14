@@ -1,0 +1,19 @@
+per_style_targets:
+  original_reconstruction: 1
+  multimodal_visual_reconstruction: 2
+  style_understanding: 2
+  timeline_understanding: 1
+  code_understanding: 1
+  style_transfer_new_subject: 1
+  synthetic_new_subject: 3
+  synthetic_mutation: 2
+new_subjects:
+  - "The Lighthouse Keeper"
+  - "A Night Train Through the Alps"
+  - "The Last Bookshop on Earth"
+  - "How a River Remembers"
+  - "The Clockmaker's Apprentice"
+  - "A Garden That Moves at Night"
+  - "The Salt Road"
+  - "One Hundred Paper Boats"
+seed: 42

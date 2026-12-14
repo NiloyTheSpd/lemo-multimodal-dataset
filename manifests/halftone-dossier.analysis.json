@@ -1,0 +1,812 @@
+{
+  "stats": {
+    "halftone-dossier_000001": {
+      "mean_rgb": [
+        0.2116,
+        0.2957,
+        0.5818
+      ],
+      "brightness": 0.363,
+      "std": 0.2503,
+      "dominant_colors": [
+        {
+          "#2C53CA": 0.383
+        },
+        {
+          "#181933": 0.198
+        },
+        {
+          "#2C51C7": 0.175
+        },
+        {
+          "#182342": 0.115
+        }
+      ]
+    },
+    "halftone-dossier_000002": {
+      "mean_rgb": [
+        0.2673,
+        0.3293,
+        0.5662
+      ],
+      "brightness": 0.3876,
+      "std": 0.2645,
+      "dominant_colors": [
+        {
+          "#2C52C9": 0.425
+        },
+        {
+          "#191E36": 0.258
+        },
+        {
+          "#EBD5A8": 0.154
+        },
+        {
+          "#3757C3": 0.057
+        }
+      ]
+    },
+    "halftone-dossier_000003": {
+      "mean_rgb": [
+        0.8617,
+        0.8003,
+        0.6512
+      ],
+      "brightness": 0.7711,
+      "std": 0.1823,
+      "dominant_colors": [
+        {
+          "#B38F41": 0.225
+        },
+        {
+          "#E7E0CD": 0.196
+        },
+        {
+          "#E6DCC1": 0.178
+        },
+        {
+          "#F1EAD7": 0.165
+        }
+      ]
+    },
+    "halftone-dossier_000004": {
+      "mean_rgb": [
+        0.8496,
+        0.7749,
+        0.6433
+      ],
+      "brightness": 0.7559,
+      "std": 0.1908,
+      "dominant_colors": [
+        {
+          "#EFE8D5": 0.217
+        },
+        {
+          "#E6DDC3": 0.19
+        },
+        {
+          "#E8E1CF": 0.18
+        },
+        {
+          "#A57544": 0.173
+        }
+      ]
+    },
+    "halftone-dossier_000005": {
+      "mean_rgb": [
+        0.8077,
+        0.7767,
+        0.7299
+      ],
+      "brightness": 0.7714,
+      "std": 0.159,
+      "dominant_colors": [
+        {
+          "#D7D0BE": 0.177
+        },
+        {
+          "#E0D8C5": 0.174
+        },
+        {
+          "#83777F": 0.169
+        },
+        {
+          "#E6E0CF": 0.162
+        }
+      ]
+    },
+    "halftone-dossier_000006": {
+      "mean_rgb": [
+        0.7985,
+        0.7637,
+        0.719
+      ],
+      "brightness": 0.7604,
+      "std": 0.1659,
+      "dominant_colors": [
+        {
+          "#D7D0BD": 0.209
+        },
+        {
+          "#EFE9D7": 0.202
+        },
+        {
+          "#72616E": 0.18
+        },
+        {
+          "#E9E2CF": 0.157
+        }
+      ]
+    },
+    "halftone-dossier_000007": {
+      "mean_rgb": [
+        0.7931,
+        0.7577,
+        0.7148
+      ],
+      "brightness": 0.7552,
+      "std": 0.1691,
+      "dominant_colors": [
+        {
+          "#D7CFBC": 0.207
+        },
+        {
+          "#EFE9D7": 0.196
+        },
+        {
+          "#6E5C6A": 0.184
+        },
+        {
+          "#E0DAC8": 0.16
+        }
+      ]
+    },
+    "halftone-dossier_000008": {
+      "mean_rgb": [
+        0.7918,
+        0.7568,
+        0.7125
+      ],
+      "brightness": 0.7537,
+      "std": 0.1711,
+      "dominant_colors": [
+        {
+          "#D7CFBC": 0.206
+        },
+        {
+          "#EFE9D7": 0.198
+        },
+        {
+          "#6C5B69": 0.184
+        },
+        {
+          "#E0DAC8": 0.163
+        }
+      ]
+    },
+    "halftone-dossier_000009": {
+      "mean_rgb": [
+        0.8424,
+        0.7724,
+        0.6731
+      ],
+      "brightness": 0.7626,
+      "std": 0.2029,
+      "dominant_colors": [
+        {
+          "#A6754B": 0.228
+        },
+        {
+          "#E7E0CD": 0.224
+        },
+        {
+          "#ECE5D2": 0.155
+        },
+        {
+          "#F1EAD7": 0.154
+        }
+      ]
+    },
+    "halftone-dossier_000010": {
+      "mean_rgb": [
+        0.8233,
+        0.7513,
+        0.6555
+      ],
+      "brightness": 0.7434,
+      "std": 0.2157,
+      "dominant_colors": [
+        {
+          "#E5DECB": 0.274
+        },
+        {
+          "#916148": 0.22
+        },
+        {
+          "#F1EAD7": 0.172
+        },
+        {
+          "#EBE4D1": 0.149
+        }
+      ]
+    },
+    "halftone-dossier_000011": {
+      "mean_rgb": [
+        0.8236,
+        0.7513,
+        0.6551
+      ],
+      "brightness": 0.7433,
+      "std": 0.2155,
+      "dominant_colors": [
+        {
+          "#E5DECB": 0.274
+        },
+        {
+          "#916248": 0.221
+        },
+        {
+          "#F1EAD7": 0.172
+        },
+        {
+          "#EBE4D1": 0.149
+        }
+      ]
+    },
+    "halftone-dossier_000012": {
+      "mean_rgb": [
+        0.8251,
+        0.7473,
+        0.6387
+      ],
+      "brightness": 0.737,
+      "std": 0.222,
+      "dominant_colors": [
+        {
+          "#E3DCC9": 0.287
+        },
+        {
+          "#8E5D48": 0.196
+        },
+        {
+          "#F2EBD8": 0.141
+        },
+        {
+          "#ECE5D2": 0.138
+        }
+      ]
+    },
+    "halftone-dossier_000013": {
+      "mean_rgb": [
+        0.1784,
+        0.1967,
+        0.3011
+      ],
+      "brightness": 0.2254,
+      "std": 0.1658,
+      "dominant_colors": [
+        {
+          "#27335F": 0.254
+        },
+        {
+          "#0F162C": 0.204
+        },
+        {
+          "#161F3B": 0.163
+        },
+        {
+          "#181E3A": 0.152
+        }
+      ]
+    },
+    "halftone-dossier_000014": {
+      "mean_rgb": [
+        0.1841,
+        0.2022,
+        0.3051
+      ],
+      "brightness": 0.2305,
+      "std": 0.1664,
+      "dominant_colors": [
+        {
+          "#27335F": 0.256
+        },
+        {
+          "#161F3B": 0.209
+        },
+        {
+          "#0F162C": 0.171
+        },
+        {
+          "#252E56": 0.144
+        }
+      ]
+    },
+    "halftone-dossier_000015": {
+      "mean_rgb": [
+        0.1844,
+        0.2021,
+        0.3049
+      ],
+      "brightness": 0.2305,
+      "std": 0.1664,
+      "dominant_colors": [
+        {
+          "#27335F": 0.255
+        },
+        {
+          "#161F3B": 0.213
+        },
+        {
+          "#0F162C": 0.171
+        },
+        {
+          "#252E56": 0.144
+        }
+      ]
+    },
+    "halftone-dossier_000016": {
+      "mean_rgb": [
+        0.2004,
+        0.2102,
+        0.3055
+      ],
+      "brightness": 0.2387,
+      "std": 0.1728,
+      "dominant_colors": [
+        {
+          "#161F3B": 0.24
+        },
+        {
+          "#283360": 0.207
+        },
+        {
+          "#262F58": 0.193
+        },
+        {
+          "#0F162C": 0.172
+        }
+      ]
+    },
+    "halftone-dossier_000017": {
+      "mean_rgb": [
+        0.8102,
+        0.7609,
+        0.7198
+      ],
+      "brightness": 0.7636,
+      "std": 0.207,
+      "dominant_colors": [
+        {
+          "#EEE7D3": 0.196
+        },
+        {
+          "#E7E0CD": 0.185
+        },
+        {
+          "#795C6F": 0.166
+        },
+        {
+          "#D5CEBB": 0.162
+        }
+      ]
+    },
+    "halftone-dossier_000018": {
+      "mean_rgb": [
+        0.8232,
+        0.7632,
+        0.7141
+      ],
+      "brightness": 0.7668,
+      "std": 0.1962,
+      "dominant_colors": [
+        {
+          "#EEE7D3": 0.191
+        },
+        {
+          "#E7E0CD": 0.185
+        },
+        {
+          "#8D656D": 0.182
+        },
+        {
+          "#E1D7C5": 0.162
+        }
+      ]
+    },
+    "halftone-dossier_000019": {
+      "mean_rgb": [
+        0.8036,
+        0.7434,
+        0.6982
+      ],
+      "brightness": 0.7484,
+      "std": 0.2083,
+      "dominant_colors": [
+        {
+          "#DACFBA": 0.207
+        },
+        {
+          "#775161": 0.195
+        },
+        {
+          "#EEE7D3": 0.179
+        },
+        {
+          "#E3DCC9": 0.171
+        }
+      ]
+    },
+    "halftone-dossier_000020": {
+      "mean_rgb": [
+        0.8015,
+        0.741,
+        0.6961
+      ],
+      "brightness": 0.7462,
+      "std": 0.2081,
+      "dominant_colors": [
+        {
+          "#DACFBA": 0.208
+        },
+        {
+          "#775060": 0.198
+        },
+        {
+          "#EEE7D3": 0.177
+        },
+        {
+          "#E3DCC9": 0.171
+        }
+      ]
+    },
+    "halftone-dossier_000021": {
+      "mean_rgb": [
+        0.5925,
+        0.6258,
+        0.726
+      ],
+      "brightness": 0.6481,
+      "std": 0.2438,
+      "dominant_colors": [
+        {
+          "#2A49A5": 0.278
+        },
+        {
+          "#E6E0D1": 0.256
+        },
+        {
+          "#EEE6D4": 0.168
+        },
+        {
+          "#274293": 0.138
+        }
+      ]
+    },
+    "halftone-dossier_000022": {
+      "mean_rgb": [
+        0.5838,
+        0.6005,
+        0.707
+      ],
+      "brightness": 0.6304,
+      "std": 0.2382,
+      "dominant_colors": [
+        {
+          "#2B49A4": 0.34
+        },
+        {
+          "#ECE7D7": 0.249
+        },
+        {
+          "#E4DCC5": 0.178
+        },
+        {
+          "#F5F0E1": 0.106
+        }
+      ]
+    },
+    "halftone-dossier_000023": {
+      "mean_rgb": [
+        0.1304,
+        0.1672,
+        0.3076
+      ],
+      "brightness": 0.2017,
+      "std": 0.0935,
+      "dominant_colors": [
+        {
+          "#26325D": 0.334
+        },
+        {
+          "#171F3B": 0.208
+        },
+        {
+          "#262F58": 0.199
+        },
+        {
+          "#151F3B": 0.185
+        }
+      ]
+    },
+    "halftone-dossier_000024": {
+      "mean_rgb": [
+        0.1776,
+        0.1827,
+        0.3267
+      ],
+      "brightness": 0.229,
+      "std": 0.1107,
+      "dominant_colors": [
+        {
+          "#27305A": 0.258
+        },
+        {
+          "#161F3C": 0.23
+        },
+        {
+          "#28325F": 0.229
+        },
+        {
+          "#19213F": 0.12
+        }
+      ]
+    },
+    "halftone-dossier_000025": {
+      "mean_rgb": [
+        0.8727,
+        0.3052,
+        0.3274
+      ],
+      "brightness": 0.5018,
+      "std": 0.2938,
+      "dominant_colors": [
+        {
+          "#F3567D": 0.318
+        },
+        {
+          "#D6172A": 0.267
+        },
+        {
+          "#EF913B": 0.197
+        },
+        {
+          "#EE4E72": 0.102
+        }
+      ]
+    },
+    "halftone-dossier_000026": {
+      "mean_rgb": [
+        0.8539,
+        0.3333,
+        0.3351
+      ],
+      "brightness": 0.5074,
+      "std": 0.2883,
+      "dominant_colors": [
+        {
+          "#F85881": 0.245
+        },
+        {
+          "#E2324D": 0.205
+        },
+        {
+          "#E87B40": 0.169
+        },
+        {
+          "#EB5775": 0.147
+        }
+      ]
+    },
+    "halftone-dossier_000027": {
+      "mean_rgb": [
+        0.8606,
+        0.795,
+        0.6446
+      ],
+      "brightness": 0.7667,
+      "std": 0.1965,
+      "dominant_colors": [
+        {
+          "#E5DECB": 0.267
+        },
+        {
+          "#B89144": 0.259
+        },
+        {
+          "#D5CEBB": 0.169
+        },
+        {
+          "#F1EAD7": 0.152
+        }
+      ]
+    },
+    "halftone-dossier_000028": {
+      "mean_rgb": [
+        0.8432,
+        0.7716,
+        0.6344
+      ],
+      "brightness": 0.7497,
+      "std": 0.2027,
+      "dominant_colors": [
+        {
+          "#E3DCC9": 0.308
+        },
+        {
+          "#9F7648": 0.182
+        },
+        {
+          "#F2EAD7": 0.15
+        },
+        {
+          "#E1CC93": 0.135
+        }
+      ]
+    },
+    "halftone-dossier_000029": {
+      "mean_rgb": [
+        0.8443,
+        0.7735,
+        0.6356
+      ],
+      "brightness": 0.7511,
+      "std": 0.2003,
+      "dominant_colors": [
+        {
+          "#E1DAC6": 0.269
+        },
+        {
+          "#A07748": 0.184
+        },
+        {
+          "#F1EAD7": 0.166
+        },
+        {
+          "#E9E3D3": 0.13
+        }
+      ]
+    },
+    "halftone-dossier_000030": {
+      "mean_rgb": [
+        0.6172,
+        0.574,
+        0.5093
+      ],
+      "brightness": 0.5668,
+      "std": 0.133,
+      "dominant_colors": [
+        {
+          "#A7A49E": 0.24
+        },
+        {
+          "#9B9791": 0.165
+        },
+        {
+          "#ACA8A3": 0.164
+        },
+        {
+          "#AC9760": 0.156
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0576
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.4952
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0372
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.1197
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.0305
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0158
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0111
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.1476
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0299
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0058
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0184
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.5634
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0146
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.0054
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0154
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.5724
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.0293
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.037
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.0048
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.284
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0564
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.4395
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0271
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.2842
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0335
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.3132
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0287
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.0149
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.1998
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+processor: Qwen4VLProcessor
+processor_source: "checkpoint processing_qwen4.py (trust_remote_code=True)"
+message_image_part: {"type": "image", "image": "<path-or-PIL>"}
+image_placeholder: "<|vision_start|><|image_pad|><|vision_end|>"
+patch_size: 16
+merge_size: 2
+temporal_patch_size: 2
+loss_masking: assistant_only  # Qwen4 encoder: trainable segments = assistant content
+split_ratios: {train: 0.90, validation: 0.05, test: 0.05}
+heldout_styles: []

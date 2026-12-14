@@ -1,0 +1,1595 @@
+{
+  "stats": {
+    "iso-infographic_000001": {
+      "mean_rgb": [
+        0.5086,
+        0.5906,
+        0.3462
+      ],
+      "brightness": 0.4818,
+      "std": 0.1359,
+      "dominant_colors": [
+        {
+          "#7BA65E": 0.733
+        },
+        {
+          "#976445": 0.189
+        },
+        {
+          "#78A65E": 0.03
+        },
+        {
+          "#7BA65F": 0.022
+        }
+      ]
+    },
+    "iso-infographic_000002": {
+      "mean_rgb": [
+        0.5197,
+        0.5722,
+        0.3404
+      ],
+      "brightness": 0.4774,
+      "std": 0.1414,
+      "dominant_colors": [
+        {
+          "#7BA65E": 0.69
+        },
+        {
+          "#9C6045": 0.245
+        },
+        {
+          "#79A75E": 0.024
+        },
+        {
+          "#7FA861": 0.021
+        }
+      ]
+    },
+    "iso-infographic_000003": {
+      "mean_rgb": [
+        0.5069,
+        0.5924,
+        0.3463
+      ],
+      "brightness": 0.4818,
+      "std": 0.1359,
+      "dominant_colors": [
+        {
+          "#7BA65E": 0.749
+        },
+        {
+          "#966244": 0.177
+        },
+        {
+          "#78A65E": 0.03
+        },
+        {
+          "#7DA65F": 0.025
+        }
+      ]
+    },
+    "iso-infographic_000004": {
+      "mean_rgb": [
+        0.5144,
+        0.5989,
+        0.3577
+      ],
+      "brightness": 0.4903,
+      "std": 0.1429,
+      "dominant_colors": [
+        {
+          "#7BA65E": 0.724
+        },
+        {
+          "#926344": 0.175
+        },
+        {
+          "#7DA65F": 0.036
+        },
+        {
+          "#B0C595": 0.033
+        }
+      ]
+    },
+    "iso-infographic_000005": {
+      "mean_rgb": [
+        0.5091,
+        0.6066,
+        0.3596
+      ],
+      "brightness": 0.4918,
+      "std": 0.1412,
+      "dominant_colors": [
+        {
+          "#7BA65E": 0.757
+        },
+        {
+          "#906041": 0.143
+        },
+        {
+          "#7DA65F": 0.036
+        },
+        {
+          "#78A65E": 0.03
+        }
+      ]
+    },
+    "iso-infographic_000006": {
+      "mean_rgb": [
+        0.5478,
+        0.5608,
+        0.3684
+      ],
+      "brightness": 0.4924,
+      "std": 0.1904,
+      "dominant_colors": [
+        {
+          "#8B5B3F": 0.369
+        },
+        {
+          "#7CA75F": 0.279
+        },
+        {
+          "#7DA661": 0.123
+        },
+        {
+          "#767142": 0.108
+        }
+      ]
+    },
+    "iso-infographic_000007": {
+      "mean_rgb": [
+        0.5416,
+        0.6336,
+        0.4053
+      ],
+      "brightness": 0.5268,
+      "std": 0.1748,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.542
+        },
+        {
+          "#787345": 0.203
+        },
+        {
+          "#C1CEA3": 0.126
+        },
+        {
+          "#80A760": 0.082
+        }
+      ]
+    },
+    "iso-infographic_000008": {
+      "mean_rgb": [
+        0.559,
+        0.6495,
+        0.4255
+      ],
+      "brightness": 0.5447,
+      "std": 0.1823,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.518
+        },
+        {
+          "#777547": 0.18
+        },
+        {
+          "#C9D2AB": 0.165
+        },
+        {
+          "#7FA760": 0.09
+        }
+      ]
+    },
+    "iso-infographic_000009": {
+      "mean_rgb": [
+        0.5335,
+        0.6429,
+        0.4046
+      ],
+      "brightness": 0.527,
+      "std": 0.1694,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.552
+        },
+        {
+          "#727B49": 0.178
+        },
+        {
+          "#BBCA9B": 0.121
+        },
+        {
+          "#7FA760": 0.107
+        }
+      ]
+    },
+    "iso-infographic_000010": {
+      "mean_rgb": [
+        0.5696,
+        0.6508,
+        0.432
+      ],
+      "brightness": 0.5508,
+      "std": 0.1895,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.471
+        },
+        {
+          "#767346": 0.191
+        },
+        {
+          "#CBD3AB": 0.189
+        },
+        {
+          "#7FA760": 0.099
+        }
+      ]
+    },
+    "iso-infographic_000011": {
+      "mean_rgb": [
+        0.5728,
+        0.6543,
+        0.4347
+      ],
+      "brightness": 0.5539,
+      "std": 0.1867,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.466
+        },
+        {
+          "#CBD2A9": 0.2
+        },
+        {
+          "#767547": 0.188
+        },
+        {
+          "#7FA760": 0.096
+        }
+      ]
+    },
+    "iso-infographic_000012": {
+      "mean_rgb": [
+        0.5156,
+        0.6141,
+        0.3738
+      ],
+      "brightness": 0.5012,
+      "std": 0.1461,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.591
+        },
+        {
+          "#787246": 0.213
+        },
+        {
+          "#AFC18B": 0.078
+        },
+        {
+          "#81A761": 0.074
+        }
+      ]
+    },
+    "iso-infographic_000013": {
+      "mean_rgb": [
+        0.5317,
+        0.6276,
+        0.3889
+      ],
+      "brightness": 0.5161,
+      "std": 0.1505,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.639
+        },
+        {
+          "#7B6D45": 0.155
+        },
+        {
+          "#BEC494": 0.118
+        },
+        {
+          "#82A761": 0.055
+        }
+      ]
+    },
+    "iso-infographic_000014": {
+      "mean_rgb": [
+        0.5316,
+        0.6267,
+        0.389
+      ],
+      "brightness": 0.5158,
+      "std": 0.1528,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.636
+        },
+        {
+          "#776A42": 0.157
+        },
+        {
+          "#C2C597": 0.125
+        },
+        {
+          "#83A761": 0.051
+        }
+      ]
+    },
+    "iso-infographic_000015": {
+      "mean_rgb": [
+        0.5294,
+        0.6242,
+        0.388
+      ],
+      "brightness": 0.5139,
+      "std": 0.156,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.627
+        },
+        {
+          "#716841": 0.162
+        },
+        {
+          "#C2C596": 0.132
+        },
+        {
+          "#85A761": 0.051
+        }
+      ]
+    },
+    "iso-infographic_000016": {
+      "mean_rgb": [
+        0.5276,
+        0.6224,
+        0.3886
+      ],
+      "brightness": 0.5129,
+      "std": 0.1585,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.607
+        },
+        {
+          "#6D6740": 0.167
+        },
+        {
+          "#C3C597": 0.139
+        },
+        {
+          "#84A761": 0.054
+        }
+      ]
+    },
+    "iso-infographic_000017": {
+      "mean_rgb": [
+        0.494,
+        0.6309,
+        0.4857
+      ],
+      "brightness": 0.5369,
+      "std": 0.1628,
+      "dominant_colors": [
+        {
+          "#7CA75F": 0.479
+        },
+        {
+          "#60878F": 0.221
+        },
+        {
+          "#C4C89F": 0.123
+        },
+        {
+          "#7CA758": 0.104
+        }
+      ]
+    },
+    "iso-infographic_000018": {
+      "mean_rgb": [
+        0.6476,
+        0.6795,
+        0.6243
+      ],
+      "brightness": 0.6505,
+      "std": 0.2063,
+      "dominant_colors": [
+        {
+          "#E8DECB": 0.325
+        },
+        {
+          "#B9B36C": 0.235
+        },
+        {
+          "#5B9BCB": 0.233
+        },
+        {
+          "#A0A497": 0.106
+        }
+      ]
+    },
+    "iso-infographic_000019": {
+      "mean_rgb": [
+        0.6017,
+        0.6721,
+        0.6776
+      ],
+      "brightness": 0.6505,
+      "std": 0.206,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.368
+        },
+        {
+          "#E8DECB": 0.323
+        },
+        {
+          "#B2AF81": 0.141
+        },
+        {
+          "#666362": 0.094
+        }
+      ]
+    },
+    "iso-infographic_000020": {
+      "mean_rgb": [
+        0.6031,
+        0.6748,
+        0.6811
+      ],
+      "brightness": 0.653,
+      "std": 0.2019,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.367
+        },
+        {
+          "#E8DECB": 0.324
+        },
+        {
+          "#B2AE82": 0.127
+        },
+        {
+          "#696968": 0.102
+        }
+      ]
+    },
+    "iso-infographic_000021": {
+      "mean_rgb": [
+        0.6063,
+        0.6751,
+        0.6804
+      ],
+      "brightness": 0.6539,
+      "std": 0.2002,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.366
+        },
+        {
+          "#E8DECB": 0.326
+        },
+        {
+          "#8DA09C": 0.109
+        },
+        {
+          "#696867": 0.105
+        }
+      ]
+    },
+    "iso-infographic_000022": {
+      "mean_rgb": [
+        0.6014,
+        0.6667,
+        0.6689
+      ],
+      "brightness": 0.6457,
+      "std": 0.2067,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.357
+        },
+        {
+          "#F2E6D0": 0.252
+        },
+        {
+          "#C6BE91": 0.146
+        },
+        {
+          "#6C6661": 0.138
+        }
+      ]
+    },
+    "iso-infographic_000023": {
+      "mean_rgb": [
+        0.624,
+        0.6939,
+        0.6806
+      ],
+      "brightness": 0.6662,
+      "std": 0.2074,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.353
+        },
+        {
+          "#5B9BCB": 0.326
+        },
+        {
+          "#6A6863": 0.174
+        },
+        {
+          "#B9BD8F": 0.1
+        }
+      ]
+    },
+    "iso-infographic_000024": {
+      "mean_rgb": [
+        0.6669,
+        0.7215,
+        0.6757
+      ],
+      "brightness": 0.688,
+      "std": 0.2033,
+      "dominant_colors": [
+        {
+          "#F2E7D2": 0.371
+        },
+        {
+          "#5B9BCB": 0.241
+        },
+        {
+          "#80A570": 0.162
+        },
+        {
+          "#D1C8AC": 0.134
+        }
+      ]
+    },
+    "iso-infographic_000025": {
+      "mean_rgb": [
+        0.6188,
+        0.6905,
+        0.6515
+      ],
+      "brightness": 0.6536,
+      "std": 0.2011,
+      "dominant_colors": [
+        {
+          "#F1E5D0": 0.348
+        },
+        {
+          "#5B9BCB": 0.277
+        },
+        {
+          "#A5B483": 0.231
+        },
+        {
+          "#6C6859": 0.108
+        }
+      ]
+    },
+    "iso-infographic_000026": {
+      "mean_rgb": [
+        0.5624,
+        0.659,
+        0.631
+      ],
+      "brightness": 0.6175,
+      "std": 0.1882,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.334
+        },
+        {
+          "#E4DBC5": 0.285
+        },
+        {
+          "#92AB6F": 0.24
+        },
+        {
+          "#6D6A5B": 0.104
+        }
+      ]
+    },
+    "iso-infographic_000027": {
+      "mean_rgb": [
+        0.5015,
+        0.6255,
+        0.6343
+      ],
+      "brightness": 0.5871,
+      "std": 0.1674,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.433
+        },
+        {
+          "#CDC6AD": 0.221
+        },
+        {
+          "#83A66E": 0.21
+        },
+        {
+          "#726F65": 0.101
+        }
+      ]
+    },
+    "iso-infographic_000028": {
+      "mean_rgb": [
+        0.5061,
+        0.6265,
+        0.6648
+      ],
+      "brightness": 0.5991,
+      "std": 0.1672,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.47
+        },
+        {
+          "#B5BA9A": 0.29
+        },
+        {
+          "#76706B": 0.194
+        },
+        {
+          "#6E9AB8": 0.028
+        }
+      ]
+    },
+    "iso-infographic_000029": {
+      "mean_rgb": [
+        0.4857,
+        0.5411,
+        0.5622
+      ],
+      "brightness": 0.5297,
+      "std": 0.2048,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.326
+        },
+        {
+          "#6E7F6B": 0.295
+        },
+        {
+          "#CAC1A9": 0.197
+        },
+        {
+          "#6F4A4A": 0.151
+        }
+      ]
+    },
+    "iso-infographic_000030": {
+      "mean_rgb": [
+        0.607,
+        0.5244,
+        0.4122
+      ],
+      "brightness": 0.5145,
+      "std": 0.1317,
+      "dominant_colors": [
+        {
+          "#A78A62": 0.563
+        },
+        {
+          "#736D6C": 0.187
+        },
+        {
+          "#AA8A62": 0.098
+        },
+        {
+          "#B5A07C": 0.081
+        }
+      ]
+    },
+    "iso-infographic_000031": {
+      "mean_rgb": [
+        0.7275,
+        0.7117,
+        0.6755
+      ],
+      "brightness": 0.7049,
+      "std": 0.0639,
+      "dominant_colors": [
+        {
+          "#A09C93": 0.228
+        },
+        {
+          "#CCC8BF": 0.174
+        },
+        {
+          "#B4AFA7": 0.158
+        },
+        {
+          "#D1CDC3": 0.155
+        }
+      ]
+    },
+    "iso-infographic_000032": {
+      "mean_rgb": [
+        0.7292,
+        0.7136,
+        0.6756
+      ],
+      "brightness": 0.7061,
+      "std": 0.0716,
+      "dominant_colors": [
+        {
+          "#9D9990": 0.23
+        },
+        {
+          "#CDC9C0": 0.206
+        },
+        {
+          "#C6C2B8": 0.167
+        },
+        {
+          "#B4B0A7": 0.15
+        }
+      ]
+    },
+    "iso-infographic_000033": {
+      "mean_rgb": [
+        0.7262,
+        0.7113,
+        0.6706
+      ],
+      "brightness": 0.7027,
+      "std": 0.076,
+      "dominant_colors": [
+        {
+          "#9C998E": 0.223
+        },
+        {
+          "#CCC8BF": 0.187
+        },
+        {
+          "#C5C1B7": 0.182
+        },
+        {
+          "#ADA99F": 0.16
+        }
+      ]
+    },
+    "iso-infographic_000034": {
+      "mean_rgb": [
+        0.7225,
+        0.7084,
+        0.6648
+      ],
+      "brightness": 0.6986,
+      "std": 0.08,
+      "dominant_colors": [
+        {
+          "#ACA89F": 0.264
+        },
+        {
+          "#CCC8BF": 0.199
+        },
+        {
+          "#C3C0B5": 0.161
+        },
+        {
+          "#B3AFA6": 0.134
+        }
+      ]
+    },
+    "iso-infographic_000035": {
+      "mean_rgb": [
+        0.6093,
+        0.6364,
+        0.5884
+      ],
+      "brightness": 0.6114,
+      "std": 0.1796,
+      "dominant_colors": [
+        {
+          "#D2D3AC": 0.299
+        },
+        {
+          "#5B9BCB": 0.246
+        },
+        {
+          "#7F7164": 0.228
+        },
+        {
+          "#D1BF97": 0.107
+        }
+      ]
+    },
+    "iso-infographic_000036": {
+      "mean_rgb": [
+        0.592,
+        0.6344,
+        0.6071
+      ],
+      "brightness": 0.6112,
+      "std": 0.1842,
+      "dominant_colors": [
+        {
+          "#5B9BCB": 0.299
+        },
+        {
+          "#D3D3AD": 0.292
+        },
+        {
+          "#7B695D": 0.189
+        },
+        {
+          "#D1C19E": 0.105
+        }
+      ]
+    },
+    "iso-infographic_000037": {
+      "mean_rgb": [
+        0.7455,
+        0.695,
+        0.6042
+      ],
+      "brightness": 0.6815,
+      "std": 0.1552,
+      "dominant_colors": [
+        {
+          "#BBA894": 0.27
+        },
+        {
+          "#C9CFA1": 0.245
+        },
+        {
+          "#CDC5B3": 0.195
+        },
+        {
+          "#8F7067": 0.173
+        }
+      ]
+    },
+    "iso-infographic_000038": {
+      "mean_rgb": [
+        0.7773,
+        0.7479,
+        0.6588
+      ],
+      "brightness": 0.728,
+      "std": 0.169,
+      "dominant_colors": [
+        {
+          "#C9CFA1": 0.234
+        },
+        {
+          "#C6BBA9": 0.234
+        },
+        {
+          "#DCD0BB": 0.149
+        },
+        {
+          "#EFE4D0": 0.141
+        }
+      ]
+    },
+    "iso-infographic_000039": {
+      "mean_rgb": [
+        0.7677,
+        0.7345,
+        0.6568
+      ],
+      "brightness": 0.7197,
+      "std": 0.194,
+      "dominant_colors": [
+        {
+          "#F1E8D4": 0.273
+        },
+        {
+          "#C5BCAB": 0.228
+        },
+        {
+          "#6F615A": 0.164
+        },
+        {
+          "#CACFA3": 0.155
+        }
+      ]
+    },
+    "iso-infographic_000040": {
+      "mean_rgb": [
+        0.7545,
+        0.7212,
+        0.6556
+      ],
+      "brightness": 0.7104,
+      "std": 0.2097,
+      "dominant_colors": [
+        {
+          "#D3CEB4": 0.262
+        },
+        {
+          "#C4BAAA": 0.243
+        },
+        {
+          "#EFE4D0": 0.221
+        },
+        {
+          "#5E5452": 0.182
+        }
+      ]
+    },
+    "iso-infographic_000041": {
+      "mean_rgb": [
+        0.7702,
+        0.7411,
+        0.655
+      ],
+      "brightness": 0.7221,
+      "std": 0.1632,
+      "dominant_colors": [
+        {
+          "#B4B9B2": 0.216
+        },
+        {
+          "#D9CDB6": 0.209
+        },
+        {
+          "#F3EAD7": 0.168
+        },
+        {
+          "#837C71": 0.151
+        }
+      ]
+    },
+    "iso-infographic_000042": {
+      "mean_rgb": [
+        0.7888,
+        0.7458,
+        0.6368
+      ],
+      "brightness": 0.7238,
+      "std": 0.1604,
+      "dominant_colors": [
+        {
+          "#D0D0A7": 0.228
+        },
+        {
+          "#94846D": 0.206
+        },
+        {
+          "#D7BB97": 0.165
+        },
+        {
+          "#F0E4CE": 0.145
+        }
+      ]
+    },
+    "iso-infographic_000043": {
+      "mean_rgb": [
+        0.8031,
+        0.7581,
+        0.6518
+      ],
+      "brightness": 0.7377,
+      "std": 0.1567,
+      "dominant_colors": [
+        {
+          "#D4D2AB": 0.237
+        },
+        {
+          "#978872": 0.194
+        },
+        {
+          "#D8BB97": 0.17
+        },
+        {
+          "#F5EEDD": 0.155
+        }
+      ]
+    },
+    "iso-infographic_000044": {
+      "mean_rgb": [
+        0.8157,
+        0.7698,
+        0.666
+      ],
+      "brightness": 0.7505,
+      "std": 0.1538,
+      "dominant_colors": [
+        {
+          "#D3D2AB": 0.233
+        },
+        {
+          "#D8C2A0": 0.177
+        },
+        {
+          "#A08C73": 0.173
+        },
+        {
+          "#F5EEDD": 0.165
+        }
+      ]
+    },
+    "iso-infographic_000045": {
+      "mean_rgb": [
+        0.8221,
+        0.7761,
+        0.6729
+      ],
+      "brightness": 0.757,
+      "std": 0.1538,
+      "dominant_colors": [
+        {
+          "#D3D2AB": 0.232
+        },
+        {
+          "#D8C4A2": 0.178
+        },
+        {
+          "#F5EEDD": 0.166
+        },
+        {
+          "#A79177": 0.156
+        }
+      ]
+    },
+    "iso-infographic_000046": {
+      "mean_rgb": [
+        0.6017,
+        0.5217,
+        0.4332
+      ],
+      "brightness": 0.5189,
+      "std": 0.2157,
+      "dominant_colors": [
+        {
+          "#D4B48B": 0.299
+        },
+        {
+          "#896C54": 0.286
+        },
+        {
+          "#3B3633": 0.215
+        },
+        {
+          "#C3BEB2": 0.165
+        }
+      ]
+    },
+    "iso-infographic_000047": {
+      "mean_rgb": [
+        0.5947,
+        0.5156,
+        0.4287
+      ],
+      "brightness": 0.513,
+      "std": 0.2135,
+      "dominant_colors": [
+        {
+          "#D4B48B": 0.317
+        },
+        {
+          "#89684E": 0.234
+        },
+        {
+          "#3C3633": 0.224
+        },
+        {
+          "#C0BBB0": 0.159
+        }
+      ]
+    },
+    "iso-infographic_000048": {
+      "mean_rgb": [
+        0.5916,
+        0.5147,
+        0.4297
+      ],
+      "brightness": 0.512,
+      "std": 0.2149,
+      "dominant_colors": [
+        {
+          "#D4B48B": 0.312
+        },
+        {
+          "#3B3533": 0.229
+        },
+        {
+          "#88684F": 0.225
+        },
+        {
+          "#BEBAAF": 0.164
+        }
+      ]
+    },
+    "iso-infographic_000049": {
+      "mean_rgb": [
+        0.7816,
+        0.7024,
+        0.6023
+      ],
+      "brightness": 0.6955,
+      "std": 0.2134,
+      "dominant_colors": [
+        {
+          "#F2E7D3": 0.295
+        },
+        {
+          "#D2B590": 0.272
+        },
+        {
+          "#9A7659": 0.157
+        },
+        {
+          "#DCCCAF": 0.155
+        }
+      ]
+    },
+    "iso-infographic_000050": {
+      "mean_rgb": [
+        0.7662,
+        0.6402,
+        0.4667
+      ],
+      "brightness": 0.6244,
+      "std": 0.1482,
+      "dominant_colors": [
+        {
+          "#C9A573": 0.757
+        },
+        {
+          "#C9A571": 0.103
+        },
+        {
+          "#DFBEA3": 0.076
+        },
+        {
+          "#9B8D74": 0.043
+        }
+      ]
+    },
+    "iso-infographic_000051": {
+      "mean_rgb": [
+        0.7792,
+        0.6533,
+        0.4842
+      ],
+      "brightness": 0.6389,
+      "std": 0.1486,
+      "dominant_colors": [
+        {
+          "#C9A573": 0.732
+        },
+        {
+          "#E5CCB4": 0.133
+        },
+        {
+          "#C9A571": 0.069
+        },
+        {
+          "#96856C": 0.039
+        }
+      ]
+    },
+    "iso-infographic_000052": {
+      "mean_rgb": [
+        0.7787,
+        0.653,
+        0.4837
+      ],
+      "brightness": 0.6385,
+      "std": 0.1486,
+      "dominant_colors": [
+        {
+          "#C9A573": 0.732
+        },
+        {
+          "#E5CCB4": 0.13
+        },
+        {
+          "#C9A571": 0.07
+        },
+        {
+          "#96866C": 0.039
+        }
+      ]
+    },
+    "iso-infographic_000053": {
+      "mean_rgb": [
+        0.7819,
+        0.6526,
+        0.4777
+      ],
+      "brightness": 0.6374,
+      "std": 0.1468,
+      "dominant_colors": [
+        {
+          "#C9A573": 0.776
+        },
+        {
+          "#E7CFB7": 0.107
+        },
+        {
+          "#C9A571": 0.061
+        },
+        {
+          "#988468": 0.032
+        }
+      ]
+    },
+    "iso-infographic_000054": {
+      "mean_rgb": [
+        0.6557,
+        0.6804,
+        0.661
+      ],
+      "brightness": 0.6657,
+      "std": 0.1401,
+      "dominant_colors": [
+        {
+          "#C2BBA9": 0.299
+        },
+        {
+          "#E0D1B2": 0.219
+        },
+        {
+          "#5B9BCB": 0.21
+        },
+        {
+          "#858482": 0.17
+        }
+      ]
+    },
+    "iso-infographic_000055": {
+      "mean_rgb": [
+        0.7676,
+        0.7809,
+        0.7089
+      ],
+      "brightness": 0.7525,
+      "std": 0.1846,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.457
+        },
+        {
+          "#678794": 0.29
+        },
+        {
+          "#B5BE94": 0.115
+        },
+        {
+          "#F1E5CE": 0.09
+        }
+      ]
+    },
+    "iso-infographic_000056": {
+      "mean_rgb": [
+        0.7842,
+        0.7924,
+        0.721
+      ],
+      "brightness": 0.7659,
+      "std": 0.1807,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.473
+        },
+        {
+          "#67858F": 0.275
+        },
+        {
+          "#BEC49D": 0.106
+        },
+        {
+          "#FAF2E3": 0.095
+        }
+      ]
+    },
+    "iso-infographic_000057": {
+      "mean_rgb": [
+        0.7837,
+        0.7922,
+        0.7208
+      ],
+      "brightness": 0.7656,
+      "std": 0.1811,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.473
+        },
+        {
+          "#66858E": 0.274
+        },
+        {
+          "#BDC39C": 0.105
+        },
+        {
+          "#FAF3E3": 0.097
+        }
+      ]
+    },
+    "iso-infographic_000058": {
+      "mean_rgb": [
+        0.7837,
+        0.7922,
+        0.7208
+      ],
+      "brightness": 0.7656,
+      "std": 0.1811,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.473
+        },
+        {
+          "#66858E": 0.274
+        },
+        {
+          "#BDC39C": 0.105
+        },
+        {
+          "#FAF3E3": 0.097
+        }
+      ]
+    },
+    "iso-infographic_000059": {
+      "mean_rgb": [
+        0.7837,
+        0.7922,
+        0.7208
+      ],
+      "brightness": 0.7656,
+      "std": 0.1811,
+      "dominant_colors": [
+        {
+          "#F2E6D0": 0.473
+        },
+        {
+          "#66858E": 0.274
+        },
+        {
+          "#BDC39C": 0.105
+        },
+        {
+          "#FAF3E3": 0.097
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "timestamp_sec": 1.0,
+      "mean_abs_change": 0.0144
+    },
+    {
+      "timestamp_sec": 2.0,
+      "mean_abs_change": 0.0178
+    },
+    {
+      "timestamp_sec": 3.0,
+      "mean_abs_change": 0.0135
+    },
+    {
+      "timestamp_sec": 4.0,
+      "mean_abs_change": 0.0276
+    },
+    {
+      "timestamp_sec": 5.0,
+      "mean_abs_change": 0.1189
+    },
+    {
+      "timestamp_sec": 6.0,
+      "mean_abs_change": 0.0918
+    },
+    {
+      "timestamp_sec": 7.0,
+      "mean_abs_change": 0.0508
+    },
+    {
+      "timestamp_sec": 8.0,
+      "mean_abs_change": 0.0524
+    },
+    {
+      "timestamp_sec": 9.0,
+      "mean_abs_change": 0.0396
+    },
+    {
+      "timestamp_sec": 10.0,
+      "mean_abs_change": 0.0207
+    },
+    {
+      "timestamp_sec": 11.0,
+      "mean_abs_change": 0.0975
+    },
+    {
+      "timestamp_sec": 12.0,
+      "mean_abs_change": 0.0636
+    },
+    {
+      "timestamp_sec": 13.0,
+      "mean_abs_change": 0.0335
+    },
+    {
+      "timestamp_sec": 14.0,
+      "mean_abs_change": 0.036
+    },
+    {
+      "timestamp_sec": 15.0,
+      "mean_abs_change": 0.0257
+    },
+    {
+      "timestamp_sec": 16.0,
+      "mean_abs_change": 0.0744
+    },
+    {
+      "timestamp_sec": 17.0,
+      "mean_abs_change": 0.1618
+    },
+    {
+      "timestamp_sec": 18.0,
+      "mean_abs_change": 0.1016
+    },
+    {
+      "timestamp_sec": 19.0,
+      "mean_abs_change": 0.018
+    },
+    {
+      "timestamp_sec": 20.0,
+      "mean_abs_change": 0.0097
+    },
+    {
+      "timestamp_sec": 21.0,
+      "mean_abs_change": 0.0189
+    },
+    {
+      "timestamp_sec": 22.0,
+      "mean_abs_change": 0.0969
+    },
+    {
+      "timestamp_sec": 23.0,
+      "mean_abs_change": 0.0859
+    },
+    {
+      "timestamp_sec": 24.0,
+      "mean_abs_change": 0.0803
+    },
+    {
+      "timestamp_sec": 25.0,
+      "mean_abs_change": 0.0905
+    },
+    {
+      "timestamp_sec": 26.0,
+      "mean_abs_change": 0.0964
+    },
+    {
+      "timestamp_sec": 27.0,
+      "mean_abs_change": 0.0613
+    },
+    {
+      "timestamp_sec": 28.0,
+      "mean_abs_change": 0.1385
+    },
+    {
+      "timestamp_sec": 29.0,
+      "mean_abs_change": 0.1317
+    },
+    {
+      "timestamp_sec": 30.0,
+      "mean_abs_change": 0.1778
+    },
+    {
+      "timestamp_sec": 31.0,
+      "mean_abs_change": 0.0667
+    },
+    {
+      "timestamp_sec": 32.0,
+      "mean_abs_change": 0.0685
+    },
+    {
+      "timestamp_sec": 33.0,
+      "mean_abs_change": 0.0687
+    },
+    {
+      "timestamp_sec": 34.0,
+      "mean_abs_change": 0.1316
+    },
+    {
+      "timestamp_sec": 35.0,
+      "mean_abs_change": 0.1019
+    },
+    {
+      "timestamp_sec": 36.0,
+      "mean_abs_change": 0.169
+    },
+    {
+      "timestamp_sec": 37.0,
+      "mean_abs_change": 0.1112
+    },
+    {
+      "timestamp_sec": 38.0,
+      "mean_abs_change": 0.0984
+    },
+    {
+      "timestamp_sec": 39.0,
+      "mean_abs_change": 0.0697
+    },
+    {
+      "timestamp_sec": 40.0,
+      "mean_abs_change": 0.2018
+    },
+    {
+      "timestamp_sec": 41.0,
+      "mean_abs_change": 0.1428
+    },
+    {
+      "timestamp_sec": 42.0,
+      "mean_abs_change": 0.0741
+    },
+    {
+      "timestamp_sec": 43.0,
+      "mean_abs_change": 0.0717
+    },
+    {
+      "timestamp_sec": 44.0,
+      "mean_abs_change": 0.0414
+    },
+    {
+      "timestamp_sec": 45.0,
+      "mean_abs_change": 0.2797
+    },
+    {
+      "timestamp_sec": 46.0,
+      "mean_abs_change": 0.021
+    },
+    {
+      "timestamp_sec": 47.0,
+      "mean_abs_change": 0.0275
+    },
+    {
+      "timestamp_sec": 48.0,
+      "mean_abs_change": 0.3076
+    },
+    {
+      "timestamp_sec": 49.0,
+      "mean_abs_change": 0.1919
+    },
+    {
+      "timestamp_sec": 50.0,
+      "mean_abs_change": 0.0191
+    },
+    {
+      "timestamp_sec": 51.0,
+      "mean_abs_change": 0.0015
+    },
+    {
+      "timestamp_sec": 52.0,
+      "mean_abs_change": 0.0112
+    },
+    {
+      "timestamp_sec": 53.0,
+      "mean_abs_change": 0.0881
+    },
+    {
+      "timestamp_sec": 54.0,
+      "mean_abs_change": 0.1966
+    },
+    {
+      "timestamp_sec": 55.0,
+      "mean_abs_change": 0.0441
+    },
+    {
+      "timestamp_sec": 56.0,
+      "mean_abs_change": 0.0009
+    },
+    {
+      "timestamp_sec": 57.0,
+      "mean_abs_change": 0.0004
+    },
+    {
+      "timestamp_sec": 58.0,
+      "mean_abs_change": 0.0004
+    }
+  ]
+}

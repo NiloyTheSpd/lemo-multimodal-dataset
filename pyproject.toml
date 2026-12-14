@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lemo-multimodal-dataset"
+version = "0.1.0"
+description = "Multimodal SFT dataset pipeline for Lemo-Opuscar stateless render(t) filmmaking"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6", "Pillow>=10", "numpy>=1.26"]
+
+[project.optional-dependencies]
+render = ["playwright>=1.44"]
+hf = ["datasets>=2.20"]
+smoke = ["transformers>=5.26", "tiktoken", "xgrammar"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["lemo_dataset*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
