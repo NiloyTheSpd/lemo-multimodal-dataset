@@ -24,6 +24,16 @@ cells = [
          "import unsloth, transformers, torch\n"
          "print('unsloth', unsloth.__version__, '| transformers', transformers.__version__, '| torch', torch.__version__)\n"
          "print('gpu:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'NONE — training impossible here')"),
+    code("# 1a) GOOGLE DRIVE AUTO-MOUNT (Colab Pro: persistent storage for model/runs/exports)\n"
+         "# First time only: browser e ekta 'Allow access' click lagte pare (Google security), tarpor automatic.\n"
+         "import os\n"
+         "if not os.path.exists('/content/drive/MyDrive'):\n"
+         "    from google.colab import drive\n"
+         "    drive.mount('/content/drive', force_remount=False)\n"
+         "WORK = '/content/drive/MyDrive/lemo-qwen4-work'\n"
+         "os.makedirs(WORK + '/runs', exist_ok=True); os.makedirs(WORK + '/final_model', exist_ok=True)\n"
+         "os.makedirs(WORK + '/base-bf16', exist_ok=True)\n"
+         "print('Drive ok:', WORK, os.path.exists(WORK))"),
     code("# 1b) HF AUTH — permanent storage. Token from Colab Secrets (never hardcoded/printed).\n"
          "from google.colab import userdata\n"
          "from huggingface_hub import login\n"
@@ -32,10 +42,18 @@ cells = [
          "login(token=_tok, add_to_git_credential=False)\n"
          "from huggingface_hub import HfApi; _api = HfApi(token=_tok)\n"
          "print('HF user:', _api.whoami()['name'])  # token itself never printed"),
-    code("# 1c) STORAGE PREFLIGHT — BF16 safetensors is 113.6GB; GGUF Q8_0 is 59.4GB. Check before downloading.\n"
-         "import shutil; free = shutil.disk_usage('/content').free\n"
-         "print(f'free disk: {free/1e9:.0f} GB')\n"
-         "assert free > 130e9, 'need >130GB free for Workflow B (BF16 113.6GB + workspace); use Workflow A text stage or a bigger disk'"),
+    code("# 1c) STORAGE PREFLIGHT + symlinks: big artifacts on Drive (persistent), workspace local (fast).\n"
+         "import shutil, os\n"
+         "local_free = shutil.disk_usage('/content').free\n"
+         "drive_free = shutil.disk_usage(WORK).free\n"
+         "print(f'local free: {local_free/1e9:.0f} GB | Drive free: {drive_free/1e9:.0f} GB (Drive quota: Pro/Workspace planning)')\n"
+         "assert local_free > 30e9, 'need >30GB local for dataset build (films+frames); free Colab space or mount bigger runtime'\n"
+         "if drive_free < 160e9:\n"
+         "    print('WARNING: Drive free <160GB — BF16 (113.6GB) may not fit; free space or use Workflow A (Q8 59.4GB)')\n"
+         "# PROJECT cwd-te symlink: runs/, final_model/, base-bf16/ -> Drive (porer shob cell unchanged thakbe)\n"
+         "for link, target in [('runs', WORK + '/runs'), ('final_model', WORK + '/final_model'), ('base-bf16', WORK + '/base-bf16')]:\n"
+         "    if not os.path.lexists(link):\n"
+         "        os.symlink(target, link); print('linked', link, '->', target)"),
     code("# 2) Get THIS project (code only — dataset is NOT in git; see 2b). Replace YOUR_GITHUB_USERNAME.\n"
          "# You only upload THIS notebook to Colab; everything else downloads from the internet.\n"
          "REPO_URL = 'https://github.com/YOUR_GITHUB_USERNAME/lemo-multimodal-dataset.git'  # <-- EDIT ME\n"
@@ -62,7 +80,7 @@ cells = [
          "# Workflow A (text stage) skips this entirely — Q8_0 GGUF (59.4GB) is enough for LM LoRA.\n"
          "# Do NOT convert Q8->BF16 and pretend precision was recovered.\n"
          "from huggingface_hub import snapshot_download\n"
-         "snapshot_download('OpenUncensored/Qwen4-35B-A3B-Uncensored', local_dir='/content/base-bf16')  # resumable; ~113.6GB"),
+         "snapshot_download('OpenUncensored/Qwen4-35B-A3B-Uncensored', local_dir='base-bf16')  # via symlink -> Drive; resumable; ~113.6GB"),
     code("# 4) GATE: dataset + processor smoke (data path, no model load)\n"
          "!python scripts/check_export.py\n"
          "!python scripts/processor_smoke.py"),
@@ -76,7 +94,7 @@ cells = [
        "Memory preflight prints trainable/frozen counts and refuses engram-trainable configs."),
     code("# 6) TRAIN (edit flags to your GPU; A100-80GB/H100 recommended)\n"
          "# Workflow B (multimodal, default): safetensors + FastVisionModel, periodic checkpoints saved (--save-steps)\n"
-         "!python training/train_sft.py --dataset data/hf_export/train_raw.jsonl \\\n"
+         "!python training/train_sft.py --dataset data/hf_export/train_raw.jsonl --model base-bf16 \\\n"
          "    --out runs/sft1 --load-in-4bit --epochs 2 --max-len 32768 --lr 1e-4 --save-steps 200\n"
          "# Workflow A (OPTIONAL text-only pre-stage from Q8_0 GGUF, NO vision training):\n"
          "# !python training/train_sft.py --backend gguf --model OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF \\\n"
